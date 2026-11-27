@@ -701,7 +701,7 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 | No | Keputusan | Pilihan pemilik |
 |---|---|---|
 | 1 | Tokoh pemandu | **A. Lumo** (robot kecil dari barang bekas) |
-| 4 | Model di video demonstrasi | **Guru/dewasa** (tidak perlu izin orang tua) |
+| 4 | Model di video demonstrasi | **Gabungan:** guru/dewasa untuk video demonstrasi gerak (akurat, tanpa izin orang tua); **animasi Lumo** untuk pembuka, cerita, dan contoh gerak "salah" |
 | 5 | Suara narasi | **ElevenLabs (AI)** — setiap generate memakai kredit dan wajib minta izin pemilik dulu; tandai sebagai suara AI |
 | 9 | Prioritas prototipe | **Pertemuan 1–2 dulu** |
 | 2 | Jumlah pertemuan | Mengikuti rekomendasi: 6 pertemuan (belum dikonfirmasi eksplisit) |
