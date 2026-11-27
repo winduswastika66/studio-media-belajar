@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A (kelas 1–2) yang mendengar narasi di TV kelas; dokumen ini untuk pemilik (yang menyetujui pemakaian kredit) dan tim produksi
 - **Tahap:** 3. Pengembangan (ADDIE) — bagian video & audio
 - **Versi:** v1
-- **Status:** menunggu approval — **belum ada audio yang dibuat, belum ada kredit yang dipakai**
+- **Status:** disetujui (27 November 2026) — **belum ada audio yang dibuat, belum ada kredit yang dipakai**
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain instruksional (disetujui) bagian 4 (narasi tokoh ≤ 15 dtk), 8 (storyboard P1), 11.3 (A-NAR), 13 no. 5 (suara narasi = ElevenLabs, wajib izin sebelum generate, ditandai sebagai suara AI); naskah `03-materi/2026-11-27_naskah-narasi-lumo-p1-p2_v1.md` (penulis-materi, **menunggu approval**)
 - **Disusun oleh:** agent `produser-video` (dibuat dengan bantuan AI)

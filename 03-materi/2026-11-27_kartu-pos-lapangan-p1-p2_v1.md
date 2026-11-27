@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A kelas 1–2 (sisi depan, dibaca lewat gambar) dan guru PJOK (sisi belakang). 5 pos × 2 pertemuan = **10 kartu**.
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain bagian 5.2, 5.3, 5.4, 11.4; analisis bagian 4.4 (alat modifikasi)
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)

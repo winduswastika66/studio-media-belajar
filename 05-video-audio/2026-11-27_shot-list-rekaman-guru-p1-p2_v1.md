@@ -3,7 +3,7 @@
 - **Sasaran:** Pemilik proyek/rekan guru PJOK sebagai **model gerak** dan juru kamera (bukan videografer). Video akhirnya ditonton siswa SD Fase A (kelas 1–2) di TV kelas.
 - **Tahap:** 3. Pengembangan (ADDIE) — bagian video & audio
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** `02-desain/2026-11-27_desain-instruksional-lokomotor-fase-a_v1.md` (disetujui) — storyboard bagian 8, bank pos 5.3–5.4, rubrik 10.2, daftar aset 11.1, keputusan pemilik bagian 13.
 - **Disusun oleh:** agent `produser-video` (dibuat dengan bantuan AI; teknik gerak wajib dicek pemilik sebagai guru PJOK)

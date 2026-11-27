@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A (kelas 1–2) yang menonton di TV kelas; dokumen ini untuk pemilik, `desainer-visual` (04-visual), dan penyunting/pengembang animasi
 - **Tahap:** 3. Pengembangan (ADDIE) — bagian video & audio
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain instruksional (disetujui) bagian 6 Opsi A, 8 (storyboard P1), 9 (game), 11.1–11.2 (V-08, V-12, G-TK, G-TBH), 13 (keputusan pemilik: animasi Lumo untuk pembuka, cerita, dan contoh gerak "salah")
 - **Disusun oleh:** agent `produser-video` (dibuat dengan bantuan AI)

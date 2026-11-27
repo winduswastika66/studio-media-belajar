@@ -3,7 +3,7 @@
 - **Sasaran:** Guru PJOK kelas 1–2 SD (Fase A), kelas 24–30 siswa. Sesi materi 35 menit di ruangan (TV layar sentuh) + praktik 70 menit di lapangan.
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain bagian 4, 5, 8; file `03-materi/` lain dengan tanggal yang sama
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)

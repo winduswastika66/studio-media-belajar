@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A, kelas 1 dan kelas 2 (belum lancar membaca), dimainkan klasikal per tim (5 tim) di TV layar sentuh.
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain bagian 1.5 (K1–K5), 8 (storyboard), 9 (5 jenis game), 10.4; naskah `03-materi/2026-11-27_naskah-narasi-lumo-p1-p2_v1.md`
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)

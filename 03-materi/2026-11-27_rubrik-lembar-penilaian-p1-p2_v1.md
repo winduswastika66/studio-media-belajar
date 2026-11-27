@@ -3,7 +3,7 @@
 - **Sasaran:** Guru PJOK kelas 1–2 SD (Fase A), menilai 24–30 siswa di Pos Amatan Guru. Format tabel siap cetak A4 atau dipindah ke HP (layar L-05 / spreadsheet).
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain bagian 10.1–10.5 dan 10.7
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)

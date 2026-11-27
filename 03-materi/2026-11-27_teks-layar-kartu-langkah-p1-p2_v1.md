@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A, kelas 1 dan kelas 2 (belum lancar membaca). Pengguna: guru (TV layar sentuh 1920×1080) dan desainer visual (tahap 4).
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain bagian 7.2, 7.4, 8, 11.2; naskah `03-materi/2026-11-27_naskah-narasi-lumo-p1-p2_v1.md`
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)

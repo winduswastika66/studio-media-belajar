@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A, kelas 1 dan kelas 2 (usia 6–8 tahun, belum lancar membaca), 24–30 siswa per kelas. Dipakai di Mode Kelas (TV layar sentuh), sesi materi 35 menit.
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** `02-desain/2026-11-27_desain-instruksional-lokomotor-fase-a_v1.md` (disetujui; bagian 4, 8, 9, 13)
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)

@@ -3,7 +3,7 @@
 - **Sasaran:** Video untuk siswa SD Fase A (kelas 1–2) di TV kelas lewat aplikasi PWA yang harus bisa **offline**; dokumen ini untuk pemilik, penyunting, dan pengembang aplikasi
 - **Tahap:** 3. Pengembangan (ADDIE) — bagian video & audio
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain instruksional (disetujui) bagian 4 (prinsip ≤ 60 dtk, tombol Ulang/Lambat/Sudut), 7.2 (K-VID, K-KRT, K-TIR, K-LVL), 7.4 (aksesibilitas, offline), 11 (aset); analisis bagian 4.2 (720p, ukuran video dikendalikan)
 - **Disusun oleh:** agent `produser-video` (dibuat dengan bantuan AI)

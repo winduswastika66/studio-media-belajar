@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A (kelas 1–2) di Mode Kelas (TV layar sentuh 1920×1080), sesi materi 35 menit. Pembaca dokumen: pemilik (guru PJOK) dan dosen pembimbing (validasi ahli media).
 - **Tahap:** 4. Visual (ADDIE)
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Disusun oleh:** agent `desainer-visual` (dibuat dengan bantuan AI; sketsa digambar dengan SVG, tanpa Canva, tanpa generator gambar AI, tanpa kredit)
 
