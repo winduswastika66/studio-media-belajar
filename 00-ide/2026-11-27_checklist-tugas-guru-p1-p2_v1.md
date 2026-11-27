@@ -10,11 +10,11 @@ Centang `[x]` saat selesai. Urutan sudah disusun dari yang paling dulu dikerjaka
 ---
 
 ## 1. Keputusan kecil yang masih menunggu jawabanmu
-- [ ] **Storyboard visual**: periksa, lalu setujui atau beri revisi.
-- [ ] **Klip "melompat kecil di tempat" (P2-S10)**: tambah 1 rekaman, atau cukup animasi Lumo + guru memperagakan langsung di kelas?
-- [ ] **Rekaman lengkap (45 klip, ±4 jam dalam 2 sesi) atau minimum (24 klip, ±2,5 jam)?**
+- [ ] **Storyboard visual**: periksa, lalu setujui atau beri revisi. (jempol 3D dan P2-S10 sudah diperbarui)
+- [x] **Klip "melompat kecil di tempat" (P2-S10)**: tanpa video, guru memperagakan langsung di kelas.
+- [x] **Rekaman lengkap**: 45 klip, ±4 jam dalam 2 sesi.
 - [ ] **Siapa model dan siapa yang memegang HP?** Bila rekan guru menjadi model, siapkan izin tertulis sederhana.
-- [ ] **Bentuk Lumo**: lanjut dengan sketsa sekarang, atau minta 2 alternatif dulu?
+- [x] **Gaya Lumo**: gaya A (kartun vektor datar); ikon jempol 3D.
 - [ ] **Izin contoh suara ElevenLabs**: 5–6 kalimat dulu untuk memilih suara Lumo dan narator (memakai sedikit kredit).
 - [ ] Detail soal (boleh nanti): apakah "siku" diterima di soal TB-3; soal GM3-3/GM3-4 tetap atau diganti; apakah meloncat juga diterima untuk melewati genangan (GM5-3).
 - [ ] Nama tim (sementara: Matahari, Daun, Ombak, Bunga, Batu), nama level (sementara: bintang), nama aplikasi (sementara: "PJOK Gerak Ceria").
