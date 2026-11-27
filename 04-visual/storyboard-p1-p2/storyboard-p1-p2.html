@@ -771,7 +771,7 @@ function summary(key){
   stat(String(moves.length),"Jeda gerak","1 jeda gerak 90 dtk + 2 tiru di tempat 2×20 dtk ("+list(moves)+")");
   stat(String(games.length),"Game sentuh",games.map(function(x){return x.scr;}).join(" + ")+" ("+list(games)+"); plus "+touch.length+" aktivitas sentuh pendukung ("+list(touch)+")");
   var u=cnt("UPS"),c=cnt("CABANG"),df=cnt("DEF");
-  stat(String(u.length+c.length+df.length),"Scene berlabel","UPS "+u.length+(u.length?" ("+list(u)+")":"")+" · CABANG "+c.length+(c.length?" ("+list(c)+")":"")+" · DEF "+df.length+(df.length?" ("+list(df)+")":""));
+  stat(String(d.filter(function(x){return x.tags.some(function(t){return t!=="PITA";});}).length),"Scene berlabel","UPS "+u.length+(u.length?" ("+list(u)+")":"")+" · CABANG "+c.length+(c.length?" ("+list(c)+")":"")+" · DEF "+df.length+(df.length?" ("+list(df)+")":""));
   var tl=H("div","timeline",null,box);
   var bar=H("div","tl-bar",null,tl);bar.setAttribute("role","group");bar.setAttribute("aria-label","Pita waktu 35 menit; pilih segmen untuk menuju scene");
   d.forEach(function(x){var b=H("button","seg "+CAT[x.lay],String(x.n),bar);b.type="button";b.style.flex=x.dur+" 1 0";b.title="S"+x.n+" "+x.name+" ("+mmss(x.start)+"–"+mmss(x.end)+")";b.setAttribute("aria-label",b.title);b.addEventListener("click",function(){var el=document.getElementById(x.id);if(!el){return;}var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;el.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});el.classList.add("flash");setTimeout(function(){el.classList.remove("flash");},1400);});});

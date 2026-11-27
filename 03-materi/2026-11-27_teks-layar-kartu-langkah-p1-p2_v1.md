@@ -88,7 +88,7 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 
 ## C. Kartu Langkah Gerak (4 gerak × 3 langkah)
 
-Dipakai di layar K-KRT (TV), game GM3 (kartu yang diseret), dan **versi cetak** (lihat bagian D). Setiap kartu: angka langkah + **satu gambar pose** + kata kunci. Model gambar = **guru/orang dewasa** sesuai keputusan pemilik (gambar ilustrasi digambar dari foto video demonstrasi), **bukan Lumo**, karena kartu menunjukkan gerak yang benar. Semua kartu digambar **tampak samping** (acuan utama). Model memakai **pita berwarna** (mis. oranye) di pergelangan kaki dan pergelangan tangan **sisi yang sama**; kartu dan narasi **tidak memakai kata kanan/kiri** (keputusan pemilik 27-11-2026), karena siswa meniru seperti cermin.
+Dipakai di layar K-KRT (TV), game GM3 (kartu yang diseret), dan **versi cetak** (lihat bagian D). Setiap kartu: angka langkah + **satu gambar pose** + kata kunci. Model gambar = **guru/orang dewasa** sesuai keputusan pemilik (gambar ilustrasi digambar dari foto video demonstrasi), **bukan Lumo**, karena kartu menunjukkan gerak yang benar. Semua kartu digambar **tampak samping** (acuan utama). Model memakai **pita merah** (bergaris putih bila perlu) di pergelangan kaki dan pergelangan tangan **sisi yang sama**; kartu dan narasi **tidak memakai kata kanan/kiri** (keputusan pemilik 27-11-2026), karena siswa meniru seperti cermin.
 
 Kata kunci sengaja **sejajar** antara melompat dan meloncat (langkah tolakan memuat jumlah kaki; langkah akhir sama-sama "Mendarat") agar perbedaannya menonjol (signaling). Definisi melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki (dikonfirmasi pemilik 27-11-2026).
 
@@ -97,7 +97,7 @@ Kata kunci sengaja **sejajar** antara melompat dan meloncat (langkah tolakan mem
 | Kode | No | Kata kunci | Deskripsi gambar untuk desainer | Penanda visual (signaling) | Alt text |
 |---|---|---|---|---|---|
 | KL-JLN-1 | 1 | **Tegak** | Orang dewasa berdiri dari samping, badan lurus, kepala tegak, mata melihat lurus ke depan, satu kaki mulai melangkah | Garis putus-putus vertikal lurus dari kepala ke kaki | Langkah 1, Tegak: badan lurus dan mata melihat ke depan. |
-| KL-JLN-2 | 2 | **Ayun** | Tampak samping saat melangkah: kaki berpita di depan, tangan tanpa pita di depan (berlawanan) | Pita oranye di pergelangan kaki dan tangan sisi yang sama terlihat jelas; panah lengkung di tangan tanpa pita yang maju | Langkah 2, Ayun: kaki berpita maju, tangan tanpa pita ikut maju. |
+| KL-JLN-2 | 2 | **Ayun** | Tampak samping saat melangkah: kaki berpita di depan, tangan tanpa pita di depan (berlawanan) | Pita merah di pergelangan kaki dan tangan sisi yang sama terlihat jelas; panah lengkung di tangan tanpa pita yang maju | Langkah 2, Ayun: kaki berpita maju, tangan tanpa pita ikut maju. |
 | KL-JLN-3 | 3 | **Tapak** | Close-up kaki tampak samping: tumit menyentuh tanah dulu, inset kecil ujung kaki menapak | Titik tanda di tumit (1) lalu di ujung kaki (2) | Langkah 3, Tapak: tumit menapak dulu, lalu ujung kaki. |
 
 ### C.2 Berlari (P1)
