@@ -50,7 +50,7 @@ Naskah 03-materi **sudah** dipotong mengikuti aturan ini; aturan dipakai lagi un
 6. Angka ditulis dengan huruf (sudah diterapkan di naskah). Kata di kamus cara baca (naskah A.2) dicek pada uji coba; bila salah lafal, pakai fitur kamus lafal (*pronunciation dictionary*) **[perlu verifikasi fitur di paket akun]** sebelum mengubah teks.
 7. Baris bertanda **[DEF]**: definisi **melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki** sudah **dikonfirmasi pemilik** sesuai buku/ATP sekolah (27 November 2026), jadi baris [DEF] tidak lagi tertahan.
 8. Teks subtitle = kolom Teks yang sama persis (lihat rencana pascaproduksi).
-9. **Tanpa kanan/kiri (keputusan pemilik):** instruksi untuk siswa tidak memakai kata kanan/kiri; acuannya **pita merah** di tangan dan kaki model ("tangan berpita", "kaki berpita"). Baris naskah yang masih memakai kanan/kiri (saat dokumen ini dibuat: P1-S06-L03 dan P1-S09-L03, serta P2-S06-L03 yang memakai ulang P1-S06-L03) **direvisi penulis-materi sebelum generate**. Bila teks berubah, hitungan karakter di bagian 5 dihitung ulang.
+9. **Tanpa kanan/kiri (keputusan pemilik) — SUDAH DIREVISI di naskah:** instruksi untuk siswa tidak memakai kata kanan/kiri; acuannya **pita merah** di tangan dan kaki model. Penulis-materi telah merevisi P1-S06-L03 (kini hitungan "satu, dua"), P1-S09-L03 dan P1-S08-N03 (kini merujuk "kaki berpita" dan "tangan tanpa pita"); P2-S06-L03 ikut karena memakai ulang P1-S06-L03. Hitungan karakter di bagian 5 sudah memakai naskah hasil revisi. Pada uji coba suara, pastikan frasa "kaki berpita" dan "tangan tanpa pita" terdengar jelas.
 
 ## 4. Penamaan file audio
 
@@ -64,22 +64,22 @@ P1-S10-L02_v2.mp3     ← generate ulang (hanya bila disetujui)
 - Versi aplikasi (sudah dirapikan & dikecilkan) → `03-audio-narasi/aplikasi/` dengan nama tanpa versi (`P1-S10-L02.mp3`) agar cocok dengan data modul.
 - Setiap generate dicatat di **log audio** (bagian 6).
 
-## 5. Jumlah karakter teks (dihitung dari naskah 03-materi v1)
+## 5. Jumlah karakter teks (dihitung dari naskah 03-materi v1 setelah revisi pita)
 
 Dihitung otomatis dari kolom Teks naskah, **tanpa** baris SISWA/GURU dan **tanpa** baris [PAKAI ULANG]. Termasuk spasi dan tanda baca.
 
 | | Baris baru | Karakter Lumo | Karakter Narator | **Total karakter** |
 |---|---|---|---|---|
-| **Pertemuan 1** | 121 | 4.491 | 197 | **4.688** |
+| **Pertemuan 1** | 121 | 4.495 | 245 | **4.740** |
 | **Pertemuan 2** | 85 | 3.351 | 270 | **3.621** |
-| **P1 + P2** | **206** | 7.842 | 467 | **8.309** |
+| **P1 + P2** | **206** | 7.846 | 515 | **8.361** |
 
 | Perkiraan pemakaian | Karakter |
 |---|---|
-| Naskah P1 + P2 (sekali generate) | 8.309 |
+| Naskah P1 + P2 (sekali generate; ±908 dtk audio) | 8.361 |
 | Uji coba suara (±6 baris contoh × 2 kandidat × 2 peran) | ±1.000 |
 | Cadangan generate ulang baris yang gagal QC (±25%) | ±2.100 |
-| **Perkiraan total** | **±11.400 karakter** |
+| **Perkiraan total** | **±11.500 karakter** |
 
 ElevenLabs menghitung pemakaian dari **jumlah karakter teks**; besar kredit per karakter bergantung pada **model** dan **paket** akun **[perlu verifikasi di halaman harga/akun pemilik sebelum generate]**. Angka di atas harus **dihitung ulang** bila naskah direvisi.
 
@@ -88,7 +88,7 @@ ElevenLabs menghitung pemakaian dari **jumlah karakter teks**; besar kredit per 
 - **Google Sheets:** teks di kolom B → `=LEN(B2)`, total `=SUM(C:C)`.
 - **Komputer:** `wc -m` pada file berisi kolom Teks saja.
 
-**Catatan durasi narasi video:** narasi Narator per video demonstrasi hanya ±10–15 dtk (mis. P1-S08-N01 s.d. N04), sedangkan video 30–45 dtk. Sisa waktu diisi gerak tanpa narasi + kata kunci di layar (lihat rencana pascaproduksi). Bila pemilik ingin narasi lebih penuh, minta `penulis-materi` menambah baris **sebelum** generate.
+**Catatan durasi narasi video:** narasi Narator per video demonstrasi hanya ±10–18 dtk (mis. P1-S08-N01 s.d. N04), sedangkan video 30–45 dtk. Sisa waktu diisi gerak tanpa narasi + kata kunci di layar (lihat rencana pascaproduksi). Bila pemilik ingin narasi lebih penuh, minta `penulis-materi` menambah baris **sebelum** generate.
 
 ## 6. Langkah persetujuan pemilik sebelum generate
 
@@ -101,7 +101,7 @@ Tidak ada langkah yang memakai kredit tanpa **balasan setuju yang eksplisit dari
 | 3 | Melihat **daftar suara di akun** dan contoh bawaannya; menyusun **2 kandidat per peran**; cek sisa kredit akun | Tidak **[perlu verifikasi bahwa melihat daftar/pratinjau bawaan tidak memotong kredit]** | Cukup dilaporkan |
 | 4 | **Uji coba kecil:** baris contoh yang disarankan naskah (P1-S02-L01 s.d. L04 dan P1-S08-N01 s.d. N04) × 2 kandidat (±1.000 karakter); atau *voice design* suara baru bila tidak ada yang cocok | **Ya** | **Ya — izin #1** (sebutkan jumlah karakter) |
 | 5 | Pemilik memilih suara + pengaturan (model, stabilitas, kecepatan). Dicatat di log agar semua baris konsisten | Tidak | Ya (pilihan suara) |
-| 6 | Generate **semua baris baru P1** (4.688 karakter, atau angka terbaru) | **Ya** | **Ya — izin #2** |
+| 6 | Generate **semua baris baru P1** (4.740 karakter, atau angka terbaru) | **Ya** | **Ya — izin #2** |
 | 7 | QC: dengarkan semua file (lafal, tempo, salah baca, melompat vs meloncat jelas, durasi ≤ 15 dtk). Buat daftar baris yang harus diulang | Tidak | — |
 | 8 | Generate ulang **hanya baris yang gagal QC**, dalam satu daftar | **Ya** | **Ya — izin #3** |
 | 9 | Ulangi langkah 6–8 untuk P2 (3.621 karakter) | Ya | Ya |
@@ -123,4 +123,4 @@ Tidak ada langkah yang memakai kredit tanpa **balasan setuju yang eksplisit dari
 
 ---
 
-> ✅ **Butuh approval:** Rencana voice-over — 2 peran (Lumo muda-ringan netral gender; Narator dewasa hangat lebih lambat), aturan memotong naskah per ID baris (≤ 15 dtk, satu penutur per file, [PAKAI ULANG] tidak di-generate, definisi melompat/meloncat sudah dikonfirmasi; baris kanan/kiri direvisi dulu), penamaan file, hitungan dari naskah: **206 baris baru, 8.309 karakter (P1 4.688; P2 3.621), perkiraan total ±11.400 karakter** termasuk uji coba dan cadangan, 9 langkah dengan 3 titik izin kredit, dan rencana label suara AI. **Belum ada kredit yang dipakai** — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Rencana voice-over — 2 peran (Lumo muda-ringan netral gender; Narator dewasa hangat lebih lambat), aturan memotong naskah per ID baris (≤ 15 dtk, satu penutur per file, [PAKAI ULANG] tidak di-generate, definisi melompat/meloncat sudah dikonfirmasi; baris kanan/kiri direvisi dulu), penamaan file, hitungan dari naskah: **206 baris baru, 8.361 karakter (P1 4.740; P2 3.621), perkiraan total ±11.500 karakter** termasuk uji coba dan cadangan, 9 langkah dengan 3 titik izin kredit, dan rencana label suara AI. **Belum ada kredit yang dipakai** — balas "lanjut", "revisi: ...", atau "stop".

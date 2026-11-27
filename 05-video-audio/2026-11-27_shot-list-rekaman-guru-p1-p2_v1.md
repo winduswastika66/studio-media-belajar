@@ -45,6 +45,8 @@
 
 **Arah gerak tetap:** pada semua shot **samping**, model selalu bergerak **dari kiri ke kanan layar HP**. Ini membuat semua video konsisten dan anak tidak bingung.
 
+**Pita wajib di semua shot V-01 dan V-02** (dan seluruh sesi): narasi P1-S08-N03 dan kartu langkah P1-S09-L03 kini menyebut "kaki berpita" dan "tangan tanpa pita", jadi shot tanpa pita terlihat tidak bisa dipakai.
+
 **Pita penanda:** dengan arah kiri ke kanan layar, sisi tubuh model yang menghadap HP adalah **sisi kiri** — jadi pasang pita merah di **pergelangan tangan kiri dan pergelangan kaki kiri** (sisi yang menghadap kamera), dan **jangan dipindah** sepanjang Sesi 1 dan 2. Pada shot samping, pita memperlihatkan **ayunan berlawanan**: saat kaki berpita maju, tangan berpita ke belakang. Pada shot depan dan gerak di tempat, pita tetap terlihat sehingga guru/narasi cukup menyebut "tangan berpita" atau "kaki berpita".
 
 **Kecepatan peragaan:** di semua shot, gerakkan tubuh **sedikit lebih jelas dari biasanya** (lengan berayun lebih nyata, lutut menekuk saat mendarat lebih terlihat), tetapi **tetap wajar** — jangan seperti gerak lambat buatan, karena gerak lambat dibuat oleh kamera/penyunting.
@@ -61,7 +63,7 @@ Siapkan lintasan lurus 15 m dengan garis start, garis "masuk gambar", titik teng
 
 | No | Kode klip | Gerakan | Sudut kamera | Durasi (rekam / dipakai) | Kecepatan peragaan | Catatan teknik gerak yang harus terlihat | Contoh kesalahan yang harus dihindari |
 |---|---|---|---|---|---|---|---|
-| 1 | **V-01-1** | Berjalan lurus melintas | Samping, HP setinggi pinggang, jarak ±5 m (terlihat seluruh badan + 3–4 langkah) | 15 dtk / 8–10 dtk | Jalan biasa, langkah sedang | Badan tegak, pandangan lurus ke depan; lengan berayun **berlawanan** dengan kaki; tumit menapak dulu lalu ujung kaki | Menunduk melihat lantai atau menoleh ke kamera; tangan diam/di saku; langkah diseret; menghentak kaki |
+| 1 | **V-01-1** | Berjalan lurus melintas | Samping, HP setinggi pinggang, jarak ±5 m (terlihat seluruh badan + 3–4 langkah) | 15 dtk / 8–10 dtk | Jalan biasa, langkah sedang | Badan tegak, pandangan lurus ke depan; lengan berayun **berlawanan** dengan kaki; tumit menapak dulu lalu ujung kaki; **pita merah wajib terlihat**: saat **kaki berpita maju, tangan tanpa pita yang maju** (narasi P1-S08-N03 merujuk pita ini) | Menunduk melihat lantai atau menoleh ke kamera; tangan diam/di saku; langkah diseret; menghentak kaki |
 | 2 | **V-01-2** | Berjalan lurus melintas | Samping, sama dengan no 1, **mode gerak lambat** | 15 dtk / 6–8 dtk | Jalan biasa | Sama dengan no 1; urutan tumit → ujung kaki harus jelas | Sama dengan no 1 |
 | 3 | **V-02-1** | Berlari lurus melintas | Samping, jarak ±6–7 m (lebih lebar dari berjalan) | 12 dtk / 6–8 dtk | **Lari sedang** (±70% kecepatan, bukan lari secepatnya); mulai lari 5 m **sebelum** garis masuk gambar agar sudah stabil saat lewat | Lengan **menekuk** (±90°) dan berayun berlawanan dengan kaki; ada saat **kedua kaki melayang**; menapak dengan telapak depan/tengah; kaki belakang menekuk ke arah pantat | Lengan lurus/kaku atau menyilang di depan badan; menapak keras dengan tumit; badan terlalu condong atau tegak kaku; melambat/menoleh saat lewat kamera |
 | 4 | **V-02-2** | Berlari lurus melintas | Samping, **mode gerak lambat** | 12 dtk / 8–10 dtk | Lari sedang | Saat "kaki terbang" (kedua kaki melayang) harus tampak jelas di tengah gambar — bahan sorot lingkaran di video | Sama dengan no 3; jangan melompat-lompat dibuat-buat agar "terbang" |
