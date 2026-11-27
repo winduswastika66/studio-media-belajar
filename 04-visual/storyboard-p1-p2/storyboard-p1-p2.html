@@ -282,7 +282,7 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
         <li>Label scene: <span class="tag UPS">UPS</span> Lumo memperagakan gerak salah · <span class="tag CABANG">CABANG</span> baris diputar sesuai jawaban benar/belum tepat · <span class="tag DEF">DEF</span> bergantung definisi lompat/loncat · <span class="tag PITA">PITA</span> memakai penanda pita.</li>
         <li>Ucapan dikutip ringkas dari naskah (ID baris dicantumkan); daftar lengkap tetap di naskah 03-materi.</li>
         <li>Storyboard P2 mengikuti storyboard ringkas di naskah bagian C.1.</li>
-        <li><b>Celah aset:</b> P2-S10 (tiru melompat di tempat) belum punya klip video guru di shot list. Ditandai <span class="tag GAP">ASET?</span>.</li>
+        <li><b>P2-S10 (tiru melompat di tempat):</b> tanpa klip video guru. Keputusan pemilik: cukup animasi Lumo (ANI-21), lalu guru memperagakan langsung di kelas. Ditandai <span class="tag GAP">GURU LANGSUNG</span>.</li>
       </ul>
     </section>
   </div>
@@ -565,7 +565,7 @@ var L={
    else{T(g,270,78,"samping (acuan utama)","sk-note",6.5);T(g,270,88,"→ depan → 0,5×","sk-note",6.5);}
    T(g,270,30,"Ulang · Lambat · Sudut","sk-note",6.5);},
  kartu:function(g,sc){lumoCorner(g,"senang","tunjuk",null);T(g,160,40,"sentuh kartu → Lumo membaca + klip 3 dtk","sk-note",7);sc.p.cards.forEach(function(c,i){var x=14+i*100;btn(g,x,66,92,96);S("circle",{cx:x+14,cy:80,r:10},g,"sk-panel");T(g,x+14,84.5,String(i+1),"sk-big",13);fig(g,x+50,138,c[1]==="foot"?50:60,c[1]);T(g,x+46,156,c[0],"sk-big",c[0].length>6?11:13);T(g,x+86,76,c[2],"sk-note",5.8,"end");});if(sc.p.pitaNote){T(g,160,52,sc.p.pitaNote,"sk-note",6.5);}},
- tiru:function(g,sc){var p=sc.p;media(g,28,20,196,142,p.code,p.gap?"o":"v",p.note);fig(g,126,150,96,p.fig);lumo(g,276,160,0.48,p.lexpr,p.lpose,{tilt:p.tilt||0,legs:p.legs});chip(g,250,96,p.ani,"a");if(p.gap){T(g,126,90,"klip video belum ada","sk-note",8);}},
+ tiru:function(g,sc){var p=sc.p;media(g,28,20,196,142,p.code,p.gap?"o":"v",p.note);fig(g,126,150,96,p.fig);lumo(g,276,160,0.48,p.lexpr,p.lpose,{tilt:p.tilt||0,legs:p.legs});chip(g,250,96,p.ani,"a");if(p.gap){T(g,126,90,"tanpa video: guru memperagakan di depan kelas","sk-note",7);}},
  keping:function(g,sc){T(g,160,40,sc.text.replace(" ✓",""),"sk-big",22,"end",{dx:-6});P(g,"M166,30 l6,7 l12,-15","sk-arrow");lumo(g,160,164,0.86,"bangga","pinggang",{glow:1,lamp:"yellow"});gear(g,250,74,11,"lit");arrow(g,"M238,82 Q200,100 172,124");T(g,256,94,"kepingan terbang","sk-note",6.5,"start");T(g,256,103,"masuk ke dada","sk-note",6.5,"start");chip(g,96,140,sc.media[0].split(" ")[0],"a");},
  tubuh:function(g,sc){lumo(g,160,176,1.28,"penasaran","diri");var z=[[146,150,20,"kaki"],[175,154,10,"lutut"],[110,118,14,"lengan"]];z.forEach(function(q){S("circle",{cx:q[0],cy:q[1],r:q[2]},g,"sk-hl");tap(g,q[0]+q[2]-2,q[1]-q[2]+2);});T(g,78,118,"lengan","sk-note",7,"end");T(g,120,160,"kaki","sk-note",7,"end");T(g,192,160,"lutut","sk-note",7,"start");T(g,248,110,"Lumo besar =","sk-note",7);T(g,248,120,"area sentuh","sk-note",7);chip(g,232,130,"ANI-11","a");},
  gm1:function(g,sc){lumoCorner(g,"penasaran","tunjuk","ANI-12");media(g,96,20,120,40,"V-11","v","siluet 5 dtk");smallFig(g,156,56,30,"run");var c=sc.p.choices;var w=c.length===3?88:120,gap=c.length===3?12:22,x0=(320-(w*c.length+gap*(c.length-1)))/2;c.forEach(function(ch,i){var x=x0+i*(w+gap);btn(g,x,68,w,92,i===2);smallFig(g,x+w/2,136,44,ch[1]);T(g,x+w/2,154,ch[0],"sk-big",12);});if(c.length===3){T(g,x0+2*(w+gap)+w/2,64.5,"butir 3–4","sk-note",6.5);}},
@@ -578,7 +578,7 @@ var L={
    else if(ic[i]==="antre"){S("line",{x1:cx-30,y1:142,x2:cx+30,y2:142},g,"sk-line");smallFig(g,cx-14,140,40,"stand");smallFig(g,cx+18,132,36,"air");}
    else if(ic[i]==="mendarat"){smallFig(g,cx,140,52,"land");S("circle",{cx:cx+5,cy:124,r:7},g,"sk-hl");}
    else{whistleIcon(g,cx-14,98);smallFig(g,cx+16,140,44,"stand");}}},
- tutup:function(g,sc){lumoCorner(g,"bangga","jempol","ANI-17",{glow:1,lamp:"yellow"});for(var i=0;i<6;i++){gear(g,108+i*24,34,9,i<sc.p.lit?"lit":"off");}T(g,262,40,sc.text,"sk-big",18);T(g,168,56,"kepingan menyala dari 6","sk-note",6.5);[[0,"paham","sk-okc"],[90,"sedikit","sk-warnc"],[180,"belum","sk-upsc"]].forEach(function(t,i){var x=26+i*96;btn(g,x,70,84,88);S("circle",{cx:x+42,cy:110,r:24},g,t[2]);thumb(g,x+42,112,t[0],1.25);T(g,x+42,150,t[1],"sk-note",7);});T(g,160,64.5,"hitungan cepat jempol (opsional)","sk-note",6.5);},
+ tutup:function(g,sc){lumoCorner(g,"bangga","jempol","ANI-17",{glow:1,lamp:"yellow"});for(var i=0;i<6;i++){gear(g,108+i*24,34,9,i<sc.p.lit?"lit":"off");}T(g,262,40,sc.text,"sk-big",18);T(g,168,56,"kepingan menyala dari 6","sk-note",6.5);[[0,"paham","sk-okc"],[90,"sedikit","sk-warnc"],[180,"belum","sk-upsc"]].forEach(function(t,i){var x=26+i*96;btn(g,x,70,84,88);S("circle",{cx:x+42,cy:110,r:24},g,t[2]);thumb(g,x+41,110,t[0],0.95);T(g,x+42,150,t[1],"sk-note",7);});T(g,160,64.5,"hitungan cepat jempol (opsional)","sk-note",6.5);},
  transisi:function(g,sc){lumoCorner(g,"senang","lambai","ANI-17");for(var i=0;i<5;i++){var x=40+i*60;teamIcon(g,x,76,i,8);for(var k=0;k<3;k++){smallFig(g,x,112+k*18,16,"stand");}}T(g,160,40,"baris per tim, musik pendek","sk-note",7);},
  jejak:function(g,sc){lumoCorner(g,"senang","tunjuk","ANI-24");jejakCard(g,28,70,124,88,"12",true);jejakCard(g,168,70,124,88,"22",true);T(g,90,66,"bingkai bulat","sk-note",6.5);T(g,230,66,"bingkai persegi","sk-note",6.5);},
  gm4:function(g,sc){lumoCorner(g,"penasaran","dagu","ANI-25");media(g,96,18,128,44,"V-03 / V-04","v","klip 5 dtk");smallFig(g,160,58,32,"hop1");jejakCard(g,28,82,118,76,"12",true);jejakCard(g,174,82,118,76,"22",true);arrow(g,"M160,64 Q120,70 96,80");T(g,160,76,"seret klip ke jejak","sk-note",6.5);},
@@ -699,8 +699,8 @@ var P2=[
   p:{cards:[["Satu Kaki","hop1","KL-LMP-1"],["Ayun","air","KL-LMP-2"],["Mendarat","land","KL-LMP-3"]]},
   lines:[["P2-S09-L01","Ada tiga langkah melompat. Sentuh kartunya!"],["P2-S09-L02","Satu: Satu Kaki. Satu kaki mendorong tanah.","DEF"],["P2-S09-L03","Dua: Ayun. Lengan ayun ke depan, ke atas!"],["P2-S09-L04","Tiga: Mendarat. Dua kaki, lutut menekuk."]],
   act:"Siswa maju menyentuh kartu.",inter:"Sentuh kartu → Lumo membacakan + klip 3 dtk.",alt:"Tiga kartu langkah melompat berdampingan."},
- {scr:"K-TIR",name:"Tiru di Tempat: Melompat",dur:90,lay:"tiru",text:"0:20 (timer)",media:["GAP:klip lompat kecil di tempat (belum ada di shot list)","ANI-21 (V-12)"],timer:"0:20",guru:"Timer",move:1,gap:1,
-  p:{code:"V-??",gap:1,fig:"hop1",note:"lompat kecil di tempat",ani:"ANI-21",lexpr:"kaget",lpose:"angkat",tilt:12,legs:"satu"},
+ {scr:"K-TIR",name:"Tiru di Tempat: Melompat",dur:90,lay:"tiru",text:"0:20 (timer)",media:["GAP:guru memperagakan langsung (tanpa klip video)","ANI-21 (V-12)"],timer:"0:20",guru:"Timer",move:1,gap:1,
+  p:{code:"GURU",gap:1,fig:"hop1",note:"guru memperagakan langsung",ani:"ANI-21",lexpr:"kaget",lpose:"angkat",tilt:12,legs:"satu"},
   lines:[["P2-S10-L01","Ayo melompat kecil di tempat. Kecil saja, ya!"],["P2-S10-L03","Aku coba, ya! Hop... eh, eh, eh!","UPS"],["P2-S10-L04","Ups! Aku mendarat dengan satu kaki. Jadi goyang. Harusnya berapa kaki?","UPS","jeda 3 dtk"],["P2-S10-R01","Dua!"],["P2-S10-L05","Dua kaki! Hop... Bip! Aku tidak goyang lagi!"]],
   act:"Kelas melompat kecil di tempat 2 × 20 dtk (tolak satu kaki, mendarat dua kaki). Meja/kursi dijauhkan.",inter:"Timer 0:20.",alt:"Video lompatan kecil di tempat; Lumo mencoba, mendarat satu kaki dan oleng, lalu mendarat dua kaki."},
  {scr:"K-MIS",name:"Kepingan Lompat",dur:30,lay:"keping",text:"Lompat ✓",media:["ANI-22"],points:1,guru:"Poin",
@@ -766,7 +766,7 @@ function card(sc){
   H("span","sc-dur","durasi "+ms(sc.dur),hd);
   var tg=H("span","tags",null,hd);
   sceneTagsOrder(sc.tags).forEach(function(t){var e=H("span","tag "+t,t,tg);e.title={UPS:"Lumo memperagakan gerak salah",CABANG:"Baris diputar sesuai jawaban",DEF:"Bergantung definisi lompat/loncat",PITA:"Memakai penanda pita (tanpa kanan/kiri)"}[t];});
-  if(sc.gap){var gp=H("span","tag GAP","ASET?",tg);gp.title="Klip video belum ada di shot list";}
+  if(sc.gap){var gp=H("span","tag GAP","GURU LANGSUNG",tg);gp.title="Tanpa klip video; guru memperagakan langsung di kelas";}
   var scr=H("div","sc-scr",null,hd);H("code",null,sc.scr,scr);scr.appendChild(document.createTextNode(sc.name));
   var fg=H("figure","sk",null,a);
   var fr=frame(sc);(L[sc.lay]||function(){})(fr.g,sc);chrome(fr.g,sc);fg.appendChild(fr.svg);

@@ -707,6 +707,8 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 | 2 | Jumlah pertemuan | Mengikuti rekomendasi: 6 pertemuan (belum dikonfirmasi eksplisit) |
 | 6 | Definisi melompat vs meloncat | **Dikonfirmasi pemilik** sesuai buku/ATP sekolah: melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki |
 | — | Instruksi kanan/kiri (efek cermin) | Diserahkan ke tim: hindari kata kanan/kiri dalam instruksi siswa; pakai penanda visual (pita berwarna di satu kaki/tangan model) dan sudut samping sebagai acuan utama. Pemilik meminta **draf daftar hal yang harus ia siapkan/buat** |
+| — | Gaya visual | **Gaya A: kartun vektor datar** untuk Lumo dan aplikasi; **ikon jempol bergaya 3D** (tetap di dalam lingkaran latar) |
+| — | Layar P2-S10 (tiru melompat di tempat) | **Tanpa klip video**: animasi Lumo (ANI-21) lalu guru memperagakan langsung di kelas |
 | 3, 7, 8, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
 
 ---

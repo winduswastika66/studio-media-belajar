@@ -57,6 +57,8 @@
 
 Kolom "Durasi" = **lama merekam satu take** / **bagian yang kira-kira dipakai** di video akhir.
 
+> **Keputusan pemilik (27-11-2026):** layar P2-S10 (tiru melompat kecil di tempat) **tidak memakai klip video**; guru memperagakan langsung di kelas setelah animasi Lumo ANI-21. Tidak perlu shot tambahan.
+
 ### Blok A — Lintasan lurus: berjalan & berlari (Sesi 1, P1) · ±35 menit
 
 Siapkan lintasan lurus 15 m dengan garis start, garis "masuk gambar", titik tengah, dan garis berhenti (lihat panduan rekam). Urutan: rekam semua shot **samping** dulu, baru pindah HP ke **depan**, lalu **dekat kaki** — supaya HP hanya dipindah 3 kali.
