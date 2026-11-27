@@ -1,0 +1,249 @@
+<title>Kantor Tim PJOK</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Layout: lantai gedung olahraga (parket + garis lapangan) berisi meja-meja kerja pixel, lalu papan tahap ADDIE dan catatan aktivitas */
+:root{
+  --bg:#f3ead9; --floor:#e2bf86; --floor-line:#d3ab6c; --court:#c8452f; --court2:#2f62a8;
+  --ink:#2b2118; --muted:#6d5b47; --card:#fffaf1; --card-edge:#3a2c1f;
+  --wall:#355b4c; --wall-ink:#f6efe0;
+  --ok:#2f8a4e; --work:#d98a12; --wait:#8a7a68; --need:#c8452f;
+  --display:"Pixelify Sans", "Courier New", monospace;
+  --body:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1d1814; --floor:#5a4127; --floor-line:#4c3720; --court:#e0644b; --court2:#6f9be0;
+  --ink:#f4eadb; --muted:#bfae98; --card:#2a221b; --card-edge:#0e0b08;
+  --wall:#1f3a30; --wall-ink:#f6efe0;
+  --ok:#5cc47f; --work:#f0a83a; --wait:#a8977f; --need:#f07a62; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1d1814; --floor:#5a4127; --floor-line:#4c3720; --court:#e0644b; --court2:#6f9be0;
+  --ink:#f4eadb; --muted:#bfae98; --card:#2a221b; --card-edge:#0e0b08;
+  --wall:#1f3a30; --wall-ink:#f6efe0;
+  --ok:#5cc47f; --work:#f0a83a; --wait:#a8977f; --need:#f07a62; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+header.wall{background:var(--wall);color:var(--wall-ink);border:3px solid var(--card-edge);padding:18px 20px;display:grid;gap:6px;box-shadow:0 6px 0 var(--card-edge)}
+.eyebrow{font-family:var(--display);font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(26px,5vw,40px);line-height:1.1;margin:0;text-wrap:balance}
+header p{margin:0;max-width:65ch;opacity:.92}
+.banner{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border:3px solid var(--card-edge);background:var(--card);padding:12px 16px;font-weight:600}
+.banner .dot{width:14px;height:14px;background:var(--need);box-shadow:0 0 0 3px var(--card-edge);animation:blink 1s steps(2) infinite}
+.banner.calm .dot{background:var(--ok);animation:none}
+h2{font-family:var(--display);font-size:20px;margin:0 0 10px;letter-spacing:.02em}
+.floor{position:relative;border:3px solid var(--card-edge);padding:22px 16px;background:
+  repeating-linear-gradient(90deg,var(--floor) 0 46px,var(--floor-line) 46px 48px);overflow:hidden}
+.floor::before{content:"";position:absolute;left:50%;top:-40px;width:220px;height:220px;transform:translateX(-50%);border:4px solid var(--court);border-radius:50%;opacity:.55;pointer-events:none}
+.floor::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:4px solid var(--court2);opacity:.45;pointer-events:none}
+.desks{position:relative;z-index:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.desk{background:var(--card);border:3px solid var(--card-edge);box-shadow:0 5px 0 var(--card-edge);padding:12px;display:grid;gap:8px;min-width:0}
+.desk.lead{border-color:var(--court2)}
+.desk canvas{width:100%;max-width:240px;aspect-ratio:48/32;image-rendering:pixelated;justify-self:center;display:block}
+.who{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.who b{font-family:var(--display);font-size:17px;font-weight:600}
+.who span{font-size:12px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-family:var(--display);font-size:13px;padding:2px 8px;border:2px solid currentColor;width:max-content}
+.pill::before{content:"";width:8px;height:8px;background:currentColor}
+.s-selesai{color:var(--ok)} .s-bekerja{color:var(--work)} .s-menunggu{color:var(--wait)} .s-approval{color:var(--need)}
+.task{margin:0;font-size:14px;min-height:2.6em}
+.task a{color:inherit}
+.stages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;counter-reset:st}
+.stages li{background:var(--card);border:3px solid var(--card-edge);padding:10px;display:grid;gap:4px;min-width:0}
+.stages .num{font-family:var(--display);font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.stages .lbl{font-weight:700;font-size:14px}
+.stages li.st-selesai{background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.stages li.st-bekerja{background:color-mix(in srgb,var(--work) 18%,var(--card))}
+.stages li.st-approval{background:color-mix(in srgb,var(--need) 16%,var(--card))}
+.log{list-style:none;margin:0;padding:0;border:3px solid var(--card-edge);background:var(--card)}
+.log li{display:grid;grid-template-columns:88px 1fr;gap:10px;padding:8px 12px;border-bottom:2px dashed var(--floor-line)}
+.log li:last-child{border-bottom:0}
+.log time{font-family:var(--display);font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.note{font-size:13px;color:var(--muted);margin:0}
+.empty{padding:12px;color:var(--muted)}
+@keyframes blink{50%{opacity:.2}}
+@media (prefers-reduced-motion:reduce){.banner .dot{animation:none}}
+</style>
+
+<div class="wrap">
+  <header class="wall">
+    <div class="eyebrow">Studio Media Belajar · Kantor Tim AI</div>
+    <h1>Kantor Tim PJOK</h1>
+    <p>Proyek: media &amp; aplikasi pembelajaran PJOK SD, mulai Fase A (kelas 1–2), gerak dasar lokomotor. Kamu direkturnya: setiap tahap menunggu persetujuanmu.</p>
+  </header>
+
+  <div class="banner calm" id="banner"><span class="dot" aria-hidden="true"></span><span id="bannerText">Memuat status tim…</span></div>
+
+  <section aria-labelledby="h-floor">
+    <h2 id="h-floor">Lantai kerja</h2>
+    <div class="floor"><div class="desks" id="desks"></div></div>
+  </section>
+
+  <section aria-labelledby="h-stage">
+    <h2 id="h-stage">Tahap ADDIE</h2>
+    <ol class="stages" id="stages"></ol>
+  </section>
+
+  <section aria-labelledby="h-log">
+    <h2 id="h-log">Catatan aktivitas</h2>
+    <ul class="log" id="log"><li class="empty">Belum ada catatan.</li></ul>
+  </section>
+
+  <p class="note">Status diperbarui oleh Claude setiap kali tim mulai atau selesai bekerja. Dokumen lengkap ada di repository GitHub proyek.</p>
+</div>
+
+<script>
+const REPO="https://github.com/winduswastika66/studio-media-belajar/blob/main/";
+// Tim: identitas tetap; status datang dari database
+const TEAM=[
+  {id:"manajer",name:"Manajer Proyek",role:"Claude · pembagi tugas",lead:true,hair:"#2b2118",shirt:"#2f62a8",style:"short",prop:"clipboard"},
+  {id:"analis-kebutuhan",name:"Analis",role:"Analisis kebutuhan",hair:"#5b3a1e",shirt:"#2f8a4e",style:"hijab",hijab:"#7aa57c",prop:"magnifier"},
+  {id:"perancang-instruksional",name:"Perancang",role:"Desain instruksional",hair:"#1f1712",shirt:"#d98a12",style:"short",glasses:true,prop:"blueprint"},
+  {id:"penulis-materi",name:"Penulis",role:"Modul, LKPD, soal",hair:"#3c2a1a",shirt:"#8e4fa8",style:"long",prop:"book"},
+  {id:"desainer-visual",name:"Desainer",role:"Visual & Canva",hair:"#c8452f",shirt:"#e2bf86",style:"bun",prop:"palette"},
+  {id:"produser-video",name:"Produser",role:"Video & suara",hair:"#1f1712",shirt:"#355b4c",style:"cap",cap:"#c8452f",prop:"camera"},
+  {id:"kreator-konten-ai",name:"Kreator",role:"Konten media sosial",hair:"#2b2118",shirt:"#e0644b",style:"hijab",hijab:"#2f62a8",prop:"phone"},
+  {id:"penjamin-mutu",name:"Penjamin Mutu",role:"Validasi & QA",hair:"#6d6d6d",shirt:"#3a2c1f",style:"short",glasses:true,prop:"check"},
+  {id:"peneliti-akademik",name:"Peneliti",role:"Literatur & APA 7",hair:"#4a3020",shirt:"#6f9be0",style:"long",glasses:true,prop:"stack"}
+];
+const STATUS_LABEL={selesai:"Selesai",bekerja:"Sedang bekerja",menunggu:"Menunggu giliran",approval:"Menunggu approval-mu"};
+const SKIN="#e8b98c", OUT="#2b2118";
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let agents={}, stages=[], logs=[];
+
+function safeLink(path){return typeof path==="string" && /^[\w\-./]+$/.test(path) ? REPO+path : null}
+
+// ---------- pixel sprite ----------
+function px(c,x,y,w,h,col){c.fillStyle=col;c.fillRect(x,y,w,h)}
+function drawDesk(cv,a,st,t){
+  const c=cv.getContext("2d"); c.clearRect(0,0,48,32);
+  const bob=(st==="bekerja" && !reduce && t%2)?1:0;
+  const ox=18, oy=5+bob;
+  // chair back
+  px(c,ox-1,oy+9,14,12,"#4a3a2c");
+  // body
+  px(c,ox,oy+11,12,8,a.shirt); px(c,ox-1,oy+13,1,6,SKIN); px(c,ox+12,oy+13,1,6,SKIN);
+  // head
+  if(a.style==="hijab"){ px(c,ox+1,oy,10,11,a.hijab); px(c,ox+3,oy+3,6,5,SKIN); px(c,ox,oy+8,12,4,a.hijab); }
+  else {
+    px(c,ox+2,oy+2,8,8,SKIN);
+    px(c,ox+2,oy,8,3,a.hair); px(c,ox+1,oy+1,1,5,a.hair); px(c,ox+10,oy+1,1,5,a.hair);
+    if(a.style==="long"){px(c,ox+1,oy+1,1,10,a.hair);px(c,ox+10,oy+1,1,10,a.hair)}
+    if(a.style==="bun"){px(c,ox+4,oy-2,4,2,a.hair)}
+    if(a.style==="cap"){px(c,ox+1,oy-1,10,3,a.cap);px(c,ox+9,oy+1,4,1,a.cap)}
+  }
+  // eyes (blink sometimes)
+  const ey=(a.style==="hijab")?oy+5:oy+5;
+  if(st==="menunggu"&&!reduce){px(c,ox+4,ey,2,1,OUT);px(c,ox+7,ey,2,1,OUT)}
+  else {px(c,ox+4,ey,1,2,OUT);px(c,ox+7,ey,1,2,OUT)}
+  if(a.glasses){c.strokeStyle=OUT;c.lineWidth=1;c.strokeRect(ox+3.5,ey-.5,3,3);c.strokeRect(ox+6.5,ey-.5,3,3)}
+  // desk
+  px(c,2,22,44,4,"#8a5a32"); px(c,2,26,44,2,"#5e3c20"); px(c,4,28,3,4,"#5e3c20"); px(c,41,28,3,4,"#5e3c20");
+  // monitor
+  px(c,4,11,13,10,OUT);
+  const scr = st==="bekerja"?"#9be7b0": st==="approval"?"#ffd27a": st==="selesai"?"#b7d7ff":"#3d4a52";
+  px(c,5,12,11,8,scr);
+  if(st==="bekerja"){ for(let i=0;i<3;i++){ const w=3+((t+i*3)%6); px(c,6,13+i*2,w,1,"#2f6b45"); } }
+  if(st==="selesai"){ px(c,8,16,1,1,"#2f62a8");px(c,9,17,1,1,"#2f62a8");px(c,10,16,1,1,"#2f62a8");px(c,11,15,1,1,"#2f62a8");px(c,12,14,1,1,"#2f62a8") }
+  px(c,9,21,3,1,OUT);
+  // hands typing
+  if(st==="bekerja"){ px(c,ox+(t%2?1:2),21,3,1,SKIN); px(c,ox+(t%2?8:7),21,3,1,SKIN) }
+  // prop
+  drawProp(c,a.prop,34,15);
+  // bubble
+  if(st==="approval"){ px(c,40,1,7,9,"#fffaf1"); px(c,40,1,7,1,OUT);px(c,40,9,7,1,OUT);px(c,40,1,1,9,OUT);px(c,46,1,1,9,OUT); if(reduce||t%2){px(c,43,3,1,4,"#c8452f");px(c,43,8,1,1,"#c8452f")} }
+  if(st==="menunggu"){ c.fillStyle=getComputedStyle(document.body).color; c.font="6px monospace"; const z=reduce?0:t%3; c.fillText("z",33+z,6-z); }
+}
+function drawProp(c,p,x,y){
+  switch(p){
+    case "clipboard": px(c,x,y,7,7,"#c99b5c");px(c,x+1,y+1,5,5,"#fffaf1");px(c,x+2,y,3,1,OUT);break;
+    case "magnifier": px(c,x+1,y,4,4,OUT);px(c,x+2,y+1,2,2,"#b7d7ff");px(c,x+4,y+4,1,1,OUT);px(c,x+5,y+5,2,2,OUT);break;
+    case "blueprint": px(c,x,y+1,8,6,"#2f62a8");px(c,x+1,y+3,6,1,"#b7d7ff");px(c,x+3,y+2,1,4,"#b7d7ff");break;
+    case "book": px(c,x,y+2,8,5,"#8e4fa8");px(c,x+1,y+3,6,3,"#fffaf1");px(c,x+4,y+2,1,5,OUT);break;
+    case "palette": px(c,x,y+2,7,5,"#e2bf86");px(c,x+1,y+3,1,1,"#c8452f");px(c,x+3,y+3,1,1,"#2f62a8");px(c,x+5,y+4,1,1,"#2f8a4e");break;
+    case "camera": px(c,x,y+2,8,5,OUT);px(c,x+3,y+3,3,3,"#6f9be0");px(c,x+1,y+1,2,1,OUT);break;
+    case "phone": px(c,x+2,y,4,7,OUT);px(c,x+3,y+1,2,4,"#ffd27a");break;
+    case "check": px(c,x,y+1,7,6,"#fffaf1");px(c,x+1,y+4,1,1,"#2f8a4e");px(c,x+2,y+5,1,1,"#2f8a4e");px(c,x+3,y+4,1,1,"#2f8a4e");px(c,x+4,y+3,1,1,"#2f8a4e");break;
+    case "stack": px(c,x,y+5,8,2,"#c8452f");px(c,x+1,y+3,7,2,"#2f62a8");px(c,x,y+1,8,2,"#2f8a4e");break;
+  }
+  // ball, it's a PJOK office
+  px(c,x+8,y+4,3,3,"#d98a12");px(c,x+9,y+4,1,3,OUT);
+}
+
+// ---------- render ----------
+const desksEl=document.getElementById("desks");
+const canvases={};
+TEAM.forEach(a=>{
+  const d=document.createElement("article"); d.className="desk"+(a.lead?" lead":"");
+  const cv=document.createElement("canvas"); cv.width=48; cv.height=32; cv.setAttribute("role","img");
+  const who=document.createElement("div"); who.className="who";
+  const b=document.createElement("b"); b.textContent=a.name;
+  const r=document.createElement("span"); r.textContent=a.role;
+  who.append(b,r);
+  const pill=document.createElement("span"); pill.className="pill s-menunggu";
+  const task=document.createElement("p"); task.className="task";
+  d.append(cv,who,pill,task); desksEl.append(d);
+  canvases[a.id]={cv,pill,task,a};
+});
+function renderAgents(){
+  let need=[], busy=[];
+  for(const id in canvases){
+    const {cv,pill,task,a}=canvases[id];
+    const s=agents[id]||{}; const st=STATUS_LABEL[s.status]?s.status:"menunggu";
+    pill.className="pill s-"+st; pill.textContent=STATUS_LABEL[st];
+    cv.setAttribute("aria-label",a.name+": "+STATUS_LABEL[st]);
+    task.textContent="";
+    const txt=typeof s.task==="string"&&s.task?s.task:(st==="menunggu"?"Belum ada tugas.":"");
+    const href=safeLink(s.doc);
+    if(href){const l=document.createElement("a");l.href=href;l.target="_blank";l.rel="noopener";l.textContent=txt||"Lihat dokumen";task.append(l)}
+    else task.textContent=txt;
+    if(st==="approval")need.push(a.name); if(st==="bekerja")busy.push(a.name);
+  }
+  const ban=document.getElementById("banner"), bt=document.getElementById("bannerText");
+  if(need.length){ban.className="banner";bt.textContent="Menunggu keputusanmu: "+need.join(", ")+". Balas \"lanjut\" atau \"revisi\" di percakapan dengan Claude."}
+  else if(busy.length){ban.className="banner calm";bt.textContent="Sedang bekerja: "+busy.join(", ")+"."}
+  else {ban.className="banner calm";bt.textContent="Tim sedang santai. Berikan tugas baru lewat percakapan dengan Claude."}
+}
+function renderStages(){
+  const el=document.getElementById("stages"); el.textContent="";
+  stages.slice().sort((x,y)=>(x.order||0)-(y.order||0)).forEach(s=>{
+    const st=STATUS_LABEL[s.status]?s.status:"menunggu";
+    const li=document.createElement("li"); li.className="st-"+st;
+    const n=document.createElement("span"); n.className="num"; n.textContent="Tahap "+(s.order??"");
+    const l=document.createElement("span"); l.className="lbl"; l.textContent=s.label||"";
+    const p=document.createElement("span"); p.className="pill s-"+st; p.textContent=STATUS_LABEL[st];
+    li.append(n,l,p);
+    const href=safeLink(s.doc); if(href){const a=document.createElement("a");a.href=href;a.target="_blank";a.rel="noopener";a.textContent="Buka dokumen";a.style.fontSize="13px";li.append(a)}
+    el.append(li);
+  });
+  if(!stages.length){const li=document.createElement("li");li.className="empty";li.textContent="Tahap akan muncul di sini.";el.append(li)}
+}
+function renderLog(){
+  const el=document.getElementById("log"); el.textContent="";
+  const items=logs.slice().sort((a,b)=>String(b.at).localeCompare(String(a.at))).slice(0,12);
+  if(!items.length){const li=document.createElement("li");li.className="empty";li.textContent="Belum ada catatan.";el.append(li);return}
+  items.forEach(g=>{
+    const li=document.createElement("li"); const t=document.createElement("time");
+    const d=new Date(g.at); t.textContent=isNaN(d)?"":d.toLocaleDateString("id-ID",{day:"numeric",month:"short"})+" "+d.toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"});
+    const s=document.createElement("span"); s.textContent=g.text||"";
+    li.append(t,s); el.append(li);
+  });
+}
+let tick=0;
+function frame(){ for(const id in canvases){const s=agents[id]||{}; drawDesk(canvases[id].cv,canvases[id].a,STATUS_LABEL[s.status]?s.status:"menunggu",tick)} tick++ }
+frame(); renderAgents(); renderStages();
+if(!reduce) setInterval(frame,450);
+
+// ---------- data ----------
+(async()=>{
+  const timer=setTimeout(()=>{document.getElementById("bannerText").textContent="Status tim belum bisa dimuat. Buka halaman ini saat masuk ke akun Claude."},10000);
+  const db=await claude.use("db");
+  if(!db){clearTimeout(timer);document.getElementById("bannerText").textContent="Status tim hanya tampil saat kamu masuk ke akun Claude.";return}
+  const done=()=>clearTimeout(timer);
+  const err=()=>{done();document.getElementById("bannerText").textContent="Status tim gagal dimuat. Muat ulang halaman sebentar lagi."};
+  db.collection("agents").onSnapshot(s=>{done();agents={};s.docs.forEach(d=>agents[d.id]=d.data()||{});renderAgents();frame()},err);
+  db.collection("stages").onSnapshot(s=>{done();stages=s.docs.map(d=>d.data()||{});renderStages()},err);
+  db.collection("log").onSnapshot(s=>{done();logs=s.docs.map(d=>d.data()||{});renderLog()},err);
+})();
+</script>
