@@ -93,7 +93,7 @@ Catatan desain: storyboard P1 butir (c) "jalan sambil kedua kaki melompat-lompat
 | JJ-2 | "Sentuh jejak meloncat!" | Sama | 2 → 2 | "Ya! Meloncat: dua, lalu dua." | Sama | C1 | L06, L07, L08 |
 
 Jawaban dengan tubuh: kelas mengangkat **1 jari** (melompat) atau **2 jari** (meloncat) sebelum perwakilan menyentuh.
-**[perlu verifikasi: definisi melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki — cocokkan dengan buku/ATP sekolah]**
+Definisi melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki (dikonfirmasi pemilik 27-11-2026).
 
 ### C.2 GM4 Pasangkan Jejak — K2, C2
 
@@ -108,7 +108,7 @@ Mekanik: klip **guru** 5 dtk (dari V-03/V-04/V-10) di atas → perwakilan **meny
 | GM4-5 (cadangan / pengganti GM4-4 untuk kelas 1) | Guru meloncat ke depan dari garis kapur dengan **dua kaki** | Sama | 2 → 2 | "Betul! Dua kaki dari garis. Dua, lalu dua." | Sama | C2 | L02, L07, L08 |
 
 Target K2 (desain): kelas 1 minimal 2 dari 3 butir; kelas 2 minimal 3 dari 4 butir. Untuk kelas 1, pakai GM4-1, 2, 3 (+ GM4-5 sebagai butir ke-4 bila waktu cukup); untuk kelas 2, GM4-1 s.d. 4.
-**[perlu verifikasi definisi melompat/meloncat]** — bila buku sekolah memakai arti lain, kunci GM4 dan JJ ikut berubah.
+Kunci GM4 dan JJ memakai definisi yang sudah dikonfirmasi pemilik 27-11-2026.
 
 ### C.3 GM3 Susun Langkah — K3, C2
 

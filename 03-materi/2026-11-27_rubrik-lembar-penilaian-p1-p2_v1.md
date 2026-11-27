@@ -56,7 +56,7 @@ Catatan: aturan "2 kriteria **yang sama** tampak di kedua percobaan" adalah penj
 | K2 | Ada saat kedua kaki melayang | Sesaat kedua kaki tidak menyentuh tanah (paling jelas dilihat dari samping) | Selalu ada kaki di tanah (seperti jalan cepat) |
 | K3 | Menapak dengan bagian depan/tengah telapak; kaki belakang menekuk ke arah pantat | Tidak menghentak dengan tumit; tumit kaki belakang naik ke arah pantat | Kaki "menampar" tanah dengan telapak rata/tumit; kaki belakang tetap lurus |
 
-### C.2 Meloncat — tolakan dua kaki (P2) [perlu verifikasi definisi]
+### C.2 Meloncat — tolakan dua kaki (P2) (definisi dikonfirmasi pemilik 27-11-2026)
 
 | Kode | Kriteria | Yang dilihat (tanda cepat) | Belum tampak bila… |
 |---|---|---|---|
@@ -64,7 +64,7 @@ Catatan: aturan "2 kriteria **yang sama** tampak di kedua percobaan" adalah penj
 | K2 | Lengan mengayun kuat ke depan-atas, kedua kaki menolak bersamaan | Lengan terayun ke depan-atas; kedua kaki lepas dari tanah pada saat yang sama | Satu kaki lepas lebih dulu; lengan tidak ikut mengayun |
 | K3 | Mendarat dua kaki bersamaan, lutut menekuk, seimbang | Kedua kaki menyentuh tanah bersamaan; lutut menekuk; tidak jatuh/melangkah tambahan | Mendarat satu kaki dulu, kaki lurus kaku, atau jatuh/oleng |
 
-### C.3 Melompat — tolakan satu kaki (P2, bila waktu cukup) [perlu verifikasi definisi]
+### C.3 Melompat — tolakan satu kaki (P2, bila waktu cukup) (definisi dikonfirmasi pemilik 27-11-2026)
 
 | Kode | Kriteria | Yang dilihat (tanda cepat) | Belum tampak bila… |
 |---|---|---|---|

@@ -39,7 +39,8 @@ Pos disusun melingkar searah jarum jam, jarak antar-pos minimal ±3 m. Pos Guru 
 
 **Kalimat kunci yang perlu guru ulangi sendiri:**
 - P1: "Berjalan: **satu kaki selalu di tanah**. Berlari: **ada saat kaki terbang**."
-- P2: "Melompat: **mulai satu kaki**. Meloncat: **mulai dua kaki**. Mendarat: **dua kaki, lutut menekuk**." **[perlu verifikasi definisi dengan buku/ATP sekolah]**
+- P2: "Melompat: **mulai satu kaki**. Meloncat: **mulai dua kaki**. Mendarat: **dua kaki, lutut menekuk**." (definisi dikonfirmasi pemilik 27-11-2026)
+- **Hindari kata kanan/kiri saat memberi instruksi ke siswa** — anak yang menghadap guru meniru seperti cermin (kanan guru = kiri anak). Pakai "kaki/tangan yang ada pitanya" (pasang pita berwarna di pergelangan kaki dan tangan sisi yang sama saat memperagakan), atau peragakan **dari samping**.
 
 ---
 

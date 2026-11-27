@@ -128,7 +128,8 @@
 ## C. PERTEMUAN 2 — Melompat & Meloncat
 
 > Semua pos P2 sebaiknya di **rumput atau tanah rata yang tidak keras**; hindari semen licin, kerikil, dan genangan. **[perlu cek kondisi lapangan sekolah]**
-> Definisi kerja: **melompat** = tolakan 1 kaki, **meloncat** = tolakan 2 kaki **[perlu verifikasi dengan buku/ATP sekolah]**.
+> Definisi kerja: **melompat** = tolakan 1 kaki, **meloncat** = tolakan 2 kaki (dikonfirmasi pemilik 27-11-2026).
+> Gambar gerak di kartu: **tampak samping**, model memakai **pita berwarna** di kaki dan tangan sisi yang sama; tidak ada kata kanan/kiri di sisi depan kartu.
 
 ### Kartu P2-POS1 · Lompat Sungai
 

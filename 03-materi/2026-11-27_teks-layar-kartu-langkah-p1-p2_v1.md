@@ -36,7 +36,7 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 | P1-S04 | K-TIM | **1 2 3 4 5** (di bawah ikon tim) | Bintang di bawah angka | Lima ikon tim bernomor: matahari, daun, ombak, bunga, batu, masing-masing dengan kolom bintang. |
 | P1-S05 | K-MIS | **Misi 1** | 2 kepingan berkedip | Peta Pulau Gerak dengan enam kepingan roda gigi; dua kepingan bergambar kaki berjalan dan kaki berlari berkedip. |
 | P1-S06 | K-JDA | **1:30** (timer) | Timer besar di kanan atas area anak | Lumo bergerak: tepuk tangan, angkat lutut, putar lengan, jinjit; timer hitung mundur. |
-| P1-S07 | Ingat-ingat | **?** | Dua gambar berdampingan | Kiri: anak berjalan ke sekolah membawa tas. Kanan: anak-anak berlari bermain kejar-kejaran di halaman. |
+| P1-S07 | Ingat-ingat | **?** | Dua gambar berdampingan | Gambar pertama: anak berjalan ke sekolah membawa tas. Gambar kedua: anak-anak berlari bermain kejar-kejaran di halaman. |
 | P1-S08 | K-VID | **Berjalan** | Judul hilang setelah 3 dtk; panah ke lengan dan tumit | Video guru berjalan lurus dilihat dari samping lalu dari depan; panah kecil menunjuk lengan dan tumit. |
 | P1-S09 | K-KRT | **1 Tegak · 2 Ayun · 3 Tapak** | Lihat kartu KL-JLN-1 s.d. 3 | Tiga kartu langkah berjalan berdampingan. |
 | P1-S10 | K-TIR | **0:20** (timer) | Lumo di pojok kanan bawah | Video berjalan diulang; Lumo kecil di pojok mencoba berjalan, awalnya lengan kaku lalu berayun. |
@@ -65,7 +65,7 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 | P2-S04 | K-TIM | **1 2 3 4 5** | Bintang mulai dari 0 | Lima ikon tim bernomor dengan kolom bintang kosong. |
 | P2-S05 | K-MIS | **Misi 2** | 2 kepingan menyala, 2 berkedip | Peta Pulau Gerak; kepingan jalan dan lari menyala, kepingan bergambar kaki melompat dan kaki meloncat berkedip. |
 | P2-S06 | K-JDA | **1:30** | Sama dengan P1 | Sama dengan P1-S06. |
-| P2-S07 | Ingat-ingat | **?** | Dua gambar | Kiri: genangan air kecil di jalan menuju sekolah. Kanan: katak di atas daun teratai. |
+| P2-S07 | Ingat-ingat | **?** | Dua gambar | Gambar pertama: genangan air kecil di jalan menuju sekolah. Gambar kedua: katak di atas daun teratai. |
 | P2-S08 | K-VID | **Melompat** | Jejak **1 → 2** muncul di tanah setelah pendaratan | Video guru melompati dua tali di tanah dengan tolakan satu kaki, dilihat dari samping lalu diperlambat; jejak satu kaki lalu dua kaki muncul. |
 | P2-S09 | K-KRT | **1 Satu Kaki · 2 Ayun · 3 Mendarat** | Lihat KL-LMP-1 s.d. 3 | Tiga kartu langkah melompat berdampingan. |
 | P2-S10 | K-TIR | **0:20** | — | Video lompatan kecil di tempat; Lumo mencoba, mendarat satu kaki dan oleng, lalu mendarat dua kaki. |
@@ -74,7 +74,7 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 | P2-S13 | K-KRT | **1 Tekuk · 2 Dua Kaki · 3 Mendarat** | Lihat KL-LNC-1 s.d. 3 | Tiga kartu langkah meloncat berdampingan. |
 | P2-S14 | K-TIR | **0:20** | — | Video loncatan kecil di tempat; Lumo ikut meloncat. |
 | P2-S15 | K-SIN | **1 · 2 · 3** | — | Sama dengan P1-S01. |
-| P2-S16 | K-JJK | (tanpa teks; grafis **1 → 2** dan **2 → 2**) | Angka di jejak = grafis besar | Dua kartu jejak kaki besar: kiri satu jejak lalu dua jejak; kanan dua jejak lalu dua jejak. |
+| P2-S16 | K-JJK | (tanpa teks; grafis **1 → 2** dan **2 → 2**) | Angka di jejak = grafis besar | Dua kartu jejak kaki besar: kartu bingkai bulat berisi satu jejak lalu dua jejak; kartu bingkai persegi berisi dua jejak lalu dua jejak. |
 | P2-S17 | K-GM4 | **1 → 2 · 2 → 2** (grafis jejak) | Lihat bank soal GM4 | Klip gerak pendek di atas, dua kartu jejak di bawah sebagai tempat menyeret. |
 | P2-S18 | K-GM3 | **1 · 2 · 3** (kotak kosong) | Kartu acak di bawah | Tiga kotak kosong bernomor di atas dan tiga kartu langkah acak di bawah. |
 | P2-S19 | K-MIS | **Loncat** + centang grafis | — | Kepingan Loncat masuk ke dada Lumo; Lumo meloncat ke dalam lingkaran. |
@@ -88,16 +88,16 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 
 ## C. Kartu Langkah Gerak (4 gerak × 3 langkah)
 
-Dipakai di layar K-KRT (TV), game GM3 (kartu yang diseret), dan **versi cetak** (lihat bagian D). Setiap kartu: angka langkah + **satu gambar pose** + kata kunci. Model gambar = **guru/orang dewasa** sesuai keputusan pemilik (gambar ilustrasi digambar dari foto video demonstrasi), **bukan Lumo**, karena kartu menunjukkan gerak yang benar.
+Dipakai di layar K-KRT (TV), game GM3 (kartu yang diseret), dan **versi cetak** (lihat bagian D). Setiap kartu: angka langkah + **satu gambar pose** + kata kunci. Model gambar = **guru/orang dewasa** sesuai keputusan pemilik (gambar ilustrasi digambar dari foto video demonstrasi), **bukan Lumo**, karena kartu menunjukkan gerak yang benar. Semua kartu digambar **tampak samping** (acuan utama). Model memakai **pita berwarna** (mis. oranye) di pergelangan kaki dan pergelangan tangan **sisi yang sama**; kartu dan narasi **tidak memakai kata kanan/kiri** (keputusan pemilik 27-11-2026), karena siswa meniru seperti cermin.
 
-Kata kunci sengaja **sejajar** antara melompat dan meloncat (langkah tolakan memuat jumlah kaki; langkah akhir sama-sama "Mendarat") agar perbedaannya menonjol (signaling) **[perlu verifikasi definisi melompat/meloncat dengan buku/ATP sekolah]**.
+Kata kunci sengaja **sejajar** antara melompat dan meloncat (langkah tolakan memuat jumlah kaki; langkah akhir sama-sama "Mendarat") agar perbedaannya menonjol (signaling). Definisi melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki (dikonfirmasi pemilik 27-11-2026).
 
 ### C.1 Berjalan (P1)
 
 | Kode | No | Kata kunci | Deskripsi gambar untuk desainer | Penanda visual (signaling) | Alt text |
 |---|---|---|---|---|---|
 | KL-JLN-1 | 1 | **Tegak** | Orang dewasa berdiri dari samping, badan lurus, kepala tegak, mata melihat lurus ke depan, satu kaki mulai melangkah | Garis putus-putus vertikal lurus dari kepala ke kaki | Langkah 1, Tegak: badan lurus dan mata melihat ke depan. |
-| KL-JLN-2 | 2 | **Ayun** | Tampak samping saat melangkah: kaki kanan di depan, lengan kiri di depan (berlawanan) | Kaki kanan dan lengan kiri diberi warna sama (mis. biru), kaki kiri dan lengan kanan warna lain; panah lengkung di lengan | Langkah 2, Ayun: kaki kanan maju, lengan kiri ikut maju. |
+| KL-JLN-2 | 2 | **Ayun** | Tampak samping saat melangkah: kaki berpita di depan, tangan tanpa pita di depan (berlawanan) | Pita oranye di pergelangan kaki dan tangan sisi yang sama terlihat jelas; panah lengkung di tangan tanpa pita yang maju | Langkah 2, Ayun: kaki berpita maju, tangan tanpa pita ikut maju. |
 | KL-JLN-3 | 3 | **Tapak** | Close-up kaki tampak samping: tumit menyentuh tanah dulu, inset kecil ujung kaki menapak | Titik tanda di tumit (1) lalu di ujung kaki (2) | Langkah 3, Tapak: tumit menapak dulu, lalu ujung kaki. |
 
 ### C.2 Berlari (P1)
@@ -105,10 +105,10 @@ Kata kunci sengaja **sejajar** antara melompat dan meloncat (langkah tolakan mem
 | Kode | No | Kata kunci | Deskripsi gambar untuk desainer | Penanda visual | Alt text |
 |---|---|---|---|---|---|
 | KL-LRI-1 | 1 | **Tekuk** | Orang dewasa posisi siap lari tampak samping, kedua siku menekuk ±90° | Lengkung sudut di siku | Langkah 1, Tekuk: kedua lengan ditekuk. |
-| KL-LRI-2 | 2 | **Ayun** | Saat berlari: lengan menekuk berayun maju-mundur berlawanan dengan kaki | Panah dua arah di lengan; warna berpasangan seperti KL-JLN-2 | Langkah 2, Ayun: lengan yang ditekuk berayun maju dan mundur. |
+| KL-LRI-2 | 2 | **Ayun** | Saat berlari: lengan menekuk berayun maju-mundur berlawanan dengan kaki | Panah dua arah di lengan; pita seperti KL-JLN-2 (kaki berpita maju bersama tangan tanpa pita) | Langkah 2, Ayun: lengan yang ditekuk berayun maju dan mundur. |
 | KL-LRI-3 | 3 | **Terbang** | Saat kedua kaki melayang di udara, ada jarak jelas dengan tanah | Garis tanah tebal dan bayangan di bawah kaki; garis-garis gerak kecil | Langkah 3, Terbang: sesaat kedua kaki tidak menyentuh tanah. |
 
-### C.3 Melompat (P2) — tolakan satu kaki [perlu verifikasi definisi]
+### C.3 Melompat (P2) — tolakan satu kaki (definisi dikonfirmasi pemilik 27-11-2026)
 
 | Kode | No | Kata kunci | Deskripsi gambar untuk desainer | Penanda visual | Alt text |
 |---|---|---|---|---|---|
@@ -116,7 +116,7 @@ Kata kunci sengaja **sejajar** antara melompat dan meloncat (langkah tolakan mem
 | KL-LMP-2 | 2 | **Ayun** | Saat melayang di atas "sungai": kedua lengan terayun ke depan-atas | Panah melengkung dari belakang ke depan-atas | Langkah 2, Ayun: lengan diayun ke depan dan ke atas. |
 | KL-LMP-3 | 3 | **Mendarat** | Mendarat di seberang tali dengan dua kaki, lutut menekuk, lengan di depan untuk seimbang | Kedua kaki disorot; angka **2** kecil; lengkung di lutut | Langkah 3, Mendarat: mendarat dengan dua kaki dan lutut menekuk. |
 
-### C.4 Meloncat (P2) — tolakan dua kaki [perlu verifikasi definisi]
+### C.4 Meloncat (P2) — tolakan dua kaki (definisi dikonfirmasi pemilik 27-11-2026)
 
 | Kode | No | Kata kunci | Deskripsi gambar untuk desainer | Penanda visual | Alt text |
 |---|---|---|---|---|---|

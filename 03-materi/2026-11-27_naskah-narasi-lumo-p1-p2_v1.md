@@ -46,7 +46,9 @@
 | melompat / meloncat | **me-LOM-pat / me-LON-cat** | Dua kata ini harus terdengar **jelas berbeda**; beri tekanan pada suku kedua. Cek hasil dengar. |
 | Bu Guru / Pak Guru | **bu gu-ru / pak gu-ru** | Bila perlu, ganti dengan nama guru di versi sekolah. |
 
-> **Catatan istilah [perlu verifikasi].** Naskah memakai definisi kerja dari desain bagian 1.4: **melompat** = menolak dengan **satu kaki**, mendarat dua kaki (jejak 1 → 2); **meloncat** = menolak dengan **dua kaki**, mendarat dua kaki (jejak 2 → 2). Sebagian buku PJOK memakai arti yang berbeda atau terbalik. **Cocokkan dengan buku/ATP sekolah sebelum generate audio**, karena mengganti audio berarti memakai kredit lagi. Baris yang bergantung pada definisi ini ditandai **[DEF]** di kolom catatan.
+> **Catatan istilah (dikonfirmasi pemilik 27-11-2026).** Naskah memakai definisi dari desain bagian 1.4 yang sudah dicocokkan pemilik dengan buku/ATP sekolah: **melompat** = menolak dengan **satu kaki**, mendarat dua kaki (jejak 1 → 2); **meloncat** = menolak dengan **dua kaki**, mendarat dua kaki (jejak 2 → 2). Penanda **[DEF]** di kolom catatan tetap dipakai sebagai penanda teknis (baris yang bergantung pada definisi ini), bukan tanda perlu dicek.
+>
+> **Kanan/kiri tidak dipakai (keputusan pemilik 27-11-2026).** Siswa meniru video tampak depan seperti cermin, sehingga kata "kanan/kiri" membingungkan. Model guru di video memakai **pita berwarna** di pergelangan kaki dan pergelangan tangan **sisi yang sama**; naskah menyebut "kaki berpita" dan "tangan tanpa pita". **Sudut samping** menjadi acuan utama video.
 
 ---
 
@@ -111,7 +113,7 @@ Visual: video V-08 "Ikuti Lumo" + musik + timer 1:30. Baris diputar sesuai penan
 |---|---|---|---|---|---|
 | P1-S06-L01 | LUMO | Ayo berdiri! Ikuti aku, ya! | Energik | 4 | 00:00 |
 | P1-S06-L02 | LUMO | Tepuk tangan! Tepuk, tepuk, tepuk! | Berirama | 4 | ±00:05 |
-| P1-S06-L03 | LUMO | Angkat lutut! Kiri, kanan, kiri, kanan! | Berirama | 4 | ±00:25 |
+| P1-S06-L03 | LUMO | Angkat lutut! Satu, dua, satu, dua! | Berirama | 4 | ±00:25 · direvisi: tanpa kanan/kiri |
 | P1-S06-L04 | LUMO | Putar lengan! Putar, putar! | Berirama | 3 | ±00:45 |
 | P1-S06-L05 | LUMO | Jinjit! Tinggi... tinggi sekali! | Naik, ceria | 3 | ±01:05 |
 | P1-S06-L06 | LUMO | Hebat! Sekarang duduk lagi, pelan-pelan. | Melambat, menenangkan | 4 | ±01:22 |
@@ -131,7 +133,7 @@ Visual: gambar anak berjalan ke sekolah; anak berlari bermain kejar-kejaran.
 |---|---|---|---|---|---|
 | P1-S08-N01 | NARATOR | Ini berjalan. | Tenang, jelas | 2 | Saat judul "Berjalan" |
 | P1-S08-N02 | NARATOR | Badan tegak. Mata melihat ke depan. | Tenang | 4 | Panah ke badan |
-| P1-S08-N03 | NARATOR | Lengan berayun. | Tenang | 2 | Panah ke lengan |
+| P1-S08-N03 | NARATOR | Lengan berayun. Kaki berpita maju, tangan tanpa pita ikut maju. | Tenang, pelan | 6 | Sudut samping; panah ke pita kaki dan tangan · direvisi: penanda pita |
 | P1-S08-N04 | NARATOR | Satu kaki selalu di tanah. | Tenang, tekanan pada "selalu" | 4 | Panah ke tumit/kaki |
 
 ### P1-S09 · K-KRT Kartu Langkah Berjalan (1:30)
@@ -140,7 +142,7 @@ Visual: gambar anak berjalan ke sekolah; anak berlari bermain kejar-kejaran.
 |---|---|---|---|---|---|
 | P1-S09-L01 | LUMO | Ada tiga langkah berjalan. Sentuh kartunya satu per satu! | Mengajak | 6 | — |
 | P1-S09-L02 | LUMO | Satu: Tegak. Badan lurus, mata ke depan. | Jelas, tekanan pada "Tegak" | 5 | Kartu 1 |
-| P1-S09-L03 | LUMO | Dua: Ayun. Kaki kanan maju, lengan kiri yang maju. | Jelas, pelan | 6 | Kartu 2 |
+| P1-S09-L03 | LUMO | Dua: Ayun. Kaki berpita maju, tangan tanpa pita yang maju. | Jelas, pelan | 6 | Kartu 2 · direvisi: tanpa kanan/kiri |
 | P1-S09-L04 | LUMO | Tiga: Tapak. Tumit dulu, lalu ujung kaki. | Jelas | 5 | Kartu 3 |
 
 ### P1-S10 · K-TIR Tiru di Tempat: Berjalan (1:30)
@@ -404,7 +406,7 @@ Memakai video V-08 yang sama (prototipe hanya 1 versi jeda gerak).
 |---|---|---|---|---|---|
 | P2-S06-L01 | LUMO | Ayo berdiri! Ikuti aku, ya! | — | 4 | **[PAKAI ULANG]** P1-S06-L01 |
 | P2-S06-L02 | LUMO | Tepuk tangan! Tepuk, tepuk, tepuk! | — | 4 | **[PAKAI ULANG]** P1-S06-L02 |
-| P2-S06-L03 | LUMO | Angkat lutut! Kiri, kanan, kiri, kanan! | — | 4 | **[PAKAI ULANG]** P1-S06-L03 |
+| P2-S06-L03 | LUMO | Angkat lutut! Satu, dua, satu, dua! | — | 4 | **[PAKAI ULANG]** P1-S06-L03 |
 | P2-S06-L04 | LUMO | Putar lengan! Putar, putar! | — | 3 | **[PAKAI ULANG]** P1-S06-L04 |
 | P2-S06-L05 | LUMO | Jinjit! Tinggi... tinggi sekali! | — | 3 | **[PAKAI ULANG]** P1-S06-L05 |
 | P2-S06-L06 | LUMO | Hebat! Sekarang duduk lagi, pelan-pelan. | — | 4 | **[PAKAI ULANG]** P1-S06-L06 |
@@ -608,11 +610,12 @@ Hanya baris LUMO/NARATOR (baris SISWA tidak dihitung). "Durasi semua baris" menj
 | — pakai ulang (tidak perlu generate) | 1 | 28 |
 | — baris [UPS] (gerak "salah" Lumo) | 8 | 2 |
 | — baris [CABANG] (benar/belum tepat) | 18 | 14 |
-| Durasi semua baris | ±8 menit 40 detik (520 dtk) | ±8 menit 33 detik (513 dtk) |
-| Durasi jalur utama (tanpa baris "belum tepat") | ±8 menit 11 detik (491 dtk) | ±8 menit 17 detik (497 dtk) |
-| Durasi audio baru yang perlu dibuat | ±516 dtk | ±388 dtk |
+| Durasi semua baris | ±8 menit 44 detik (524 dtk) | ±8 menit 33 detik (513 dtk) |
+| Durasi jalur utama (tanpa baris "belum tepat") | ±8 menit 15 detik (495 dtk) | ±8 menit 17 detik (497 dtk) |
+| Durasi audio baru yang perlu dibuat | ±520 dtk | ±388 dtk |
+| Jumlah karakter teks (semua baris / baris baru) | 4.773 / 4.740 | 4.773 / 3.621 |
 
-Angka dihitung otomatis dari tabel naskah (tempo ±2 kata/detik + jeda). Ucapan terpanjang 8 detik (batas 15 detik terpenuhi). Narasi hanya ±23–24% dari sesi 35 menit; sisanya waktu siswa bergerak, menjawab, dan menyentuh layar. Total audio baru P1+P2: **206 klip, ±15 menit 4 detik (904 dtk)**. Angka ini dipakai untuk memperkirakan kredit ElevenLabs sebelum meminta izin pemilik **[perlu verifikasi: hitung kredit per karakter di akun ElevenLabs]**. Baris panggilan tim, sinyal, dan pemberian bintang diputar berulang kali di kelas walaupun hanya dibuat sekali.
+Angka dihitung otomatis dari tabel naskah (tempo ±2 kata/detik + jeda). Ucapan terpanjang 8 detik (batas 15 detik terpenuhi). Narasi hanya ±23–24% dari sesi 35 menit; sisanya waktu siswa bergerak, menjawab, dan menyentuh layar. Total audio baru P1+P2: **206 klip, ±15 menit 8 detik (908 dtk), ±8.361 karakter**. Angka ini dipakai untuk memperkirakan kredit ElevenLabs sebelum meminta izin pemilik **[perlu verifikasi: hitung kredit per karakter di akun ElevenLabs]**. Baris panggilan tim, sinyal, dan pemberian bintang diputar berulang kali di kelas walaupun hanya dibuat sekali.
 
 ---
 
@@ -621,7 +624,7 @@ Angka dihitung otomatis dari tabel naskah (tempo ±2 kata/detik + jeda). Ucapan 
 1. **Urutan generate yang disarankan:** buat dulu 5–6 baris contoh (mis. P1-S02-L01 s.d. L04 dan P1-S08-N01 s.d. N04) untuk memilih suara Lumo dan narator — **minta izin pemilik sebelum generate**.
 2. Setiap file audio diberi nama sesuai ID (mis. `P1-S10-L02.mp3`) agar mudah dipasang di template modul.
 3. Subtitle = kolom Teks (tanpa perubahan). Baris [UPS] tetap diberi subtitle.
-4. Bila definisi melompat/meloncat diganti setelah verifikasi, **semua baris [DEF]** harus ditulis ulang sebelum generate.
+4. Definisi melompat/meloncat sudah dikonfirmasi pemilik 27-11-2026; baris [DEF] siap di-generate. Pastikan model video memakai pita berwarna (lihat catatan istilah) sebelum rekaman, karena naskah P1-S08-N03 dan P1-S09-L03 merujuk pita.
 5. Label kejujuran AI: tampilkan di layar Kredit/Menu Guru dan di setiap unggahan publik (lihat file teks layar, bagian Kredit).
 
 ---
