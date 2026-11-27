@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A (kelas 1 dan kelas 2), 24–30 siswa per kelas. Pengguna aplikasi: guru PJOK (Mode Kelas di TV layar sentuh, Mode Lapangan di HP guru).
 - **Tahap:** 2. Desain (ADDIE)
 - **Versi:** v1
-- **Status:** menunggu approval
+- **Status:** disetujui (27 November 2026)
 - **Tanggal:** 27 November 2026
 - **Dasar:** `00-ide/2026-11-27_brief-proyek-pjok-sd_v2.md`, `01-analisis/2026-11-27_analisis-kebutuhan-pjok-sd_v2.md` (disetujui pemilik)
 - **Disusun oleh:** agent `perancang-instruksional` (dibuat dengan bantuan AI; perlu ditinjau pemilik dan dosen pembimbing)
