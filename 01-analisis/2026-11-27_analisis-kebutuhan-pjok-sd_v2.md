@@ -284,8 +284,8 @@ Tujuannya: mengganti asumsi di dokumen ini dengan data nyata (penting untuk Bab 
 | 1 | TV di lapangan? | Bisa, tetapi tidak sepadan; lebih baik di ruangan. Setelah materi, siswa diajak praktik di lapangan. | Aplikasi punya **dua mode**: (a) *Mode Kelas* di TV untuk 1 JP materi; (b) *Mode Lapangan* ringan di HP guru (timer, peta pos, daftar cek penilaian) + **kartu pos cetak**. |
 | 2 | Alokasi waktu | 3 JP/minggu per kelas: **1 JP materi + 2 JP praktik**. | Sesi materi (±35 mnt) memuat: apersepsi, video demonstrasi, kartu langkah, kuis/game sentuh, briefing pos. Sesi praktik (±70 mnt) mengikuti alur pos & rotasi (4.3). |
 | 3 | Speaker | Speaker TV cukup keras; **TV layar sentuh**. | Narasi audio layak dipakai. **Siswa bisa maju menyentuh layar** → game/kuis seret-lepas, pilih gambar, urutkan langkah gerak. Tombol & target sentuh dibuat besar untuk tangan anak. |
-| 4 | Siswa berkebutuhan khusus | *Belum dijawab* | Tetap disiapkan level "mudah" & alternatif gerak; perlu dikonfirmasi. |
-| 5 | Cara menilai saat ini | *Belum dijawab* | Perlu dikonfirmasi untuk analisis kesenjangan penilaian. |
+| 4 | Siswa berkebutuhan khusus | Tidak ada. Masalahnya perilaku khas usia: kurang memperhatikan, bercanda sendiri, mengobrol dengan teman. | **Fitur fokus & daya tarik menjadi kebutuhan utama** (lihat 9.5). Level "mudah" tetap disiapkan untuk diferensiasi kemampuan. |
+| 5 | Cara menilai saat ini | **Rubrik penilaian.** | Lembar penilaian di aplikasi mengikuti format rubrik (kriteria × level), bisa diisi cepat di HP guru saat praktik. |
 | 6 | Perangkat | **Semua perangkat** (TV sentuh, laptop, HP). | Desain **responsif**: layar besar (TV) dan layar kecil (HP guru). PWA tetap pilihan tepat. |
 | 7 | Materi semester | Pemilik memberikan sebaran materi kelas 1–6 (lihat 9.2). | Struktur modul aplikasi mengikuti sebaran ini. |
 
@@ -326,6 +326,23 @@ Rekomendasi Opsi 1 (gerak lokomotor Fase A dengan alat modifikasi) tetap berlaku
 - **Kelas 2 genap — "Kombinasi gerak dasar lokomotor & nonlokomotor"**: cakupan sedikit lebih luas; siswa lebih siap mengikuti rutinitas uji coba.
 
 Keputusan akhir: pemilik bersama dosen pembimbing.
+
+### 9.5 Kebutuhan tambahan pemilik: membantu fokus & membuat materi disukai
+Masalah perilaku yang diamati: siswa kurang memperhatikan, bercanda sendiri, mengobrol dengan teman — wajar untuk usia, tetapi mengurangi efektivitas sesi materi (1 JP) dan praktik (2 JP).
+
+Strategi yang perlu dirancang di tahap Desain:
+| Strategi | Bentuk di aplikasi / kelas | Masalah yang dijawab |
+|---|---|---|
+| Sinyal perhatian | Bunyi/animasi khas + aba-aba ("Satu, dua, tiga — mata ke layar!") | Mengembalikan perhatian dengan cepat |
+| Tokoh pemandu & cerita misi | Tokoh maskot mengajak siswa menyelesaikan "misi" tiap pertemuan | Rasa ingin tahu, keterikatan emosional |
+| Tayangan sangat pendek | Video 30–60 detik, langsung diikuti siswa menirukan di tempat | Rentang konsentrasi pendek |
+| Gerak dulu, duduk kemudian | Jeda gerak (brain break) 1–2 menit di awal & tengah sesi materi | Energi berlebih, gelisah |
+| Giliran menyentuh layar | Siswa/kelompok maju menjawab kuis di TV sentuh | Partisipasi aktif, motivasi |
+| Poin kelompok | Bintang/poin tim di layar untuk fokus, kerja sama, dan sikap baik (bukan hanya yang paling hebat) | Mengobrol & bercanda jadi tersalurkan ke kerja tim |
+| Timer visual | Hitung mundur besar di layar / HP guru | Transisi lebih tertib |
+| Aturan kelas bergambar | 3–4 aturan dengan ikon, dibacakan tokoh pemandu | Ekspektasi perilaku jelas |
+
+Catatan: poin & hadiah dipakai secukupnya dan menekankan usaha serta kerja sama, agar motivasi tidak hanya bergantung pada hadiah [perlu verifikasi rujukan oleh `peneliti-akademik`].
 
 ---
 
