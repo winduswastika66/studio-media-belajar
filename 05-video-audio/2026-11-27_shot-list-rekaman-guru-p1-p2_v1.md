@@ -148,7 +148,7 @@ Pasang 5 pos seperti desain bagian 5.4 (baris pertemuan 2). HP **lebar, samping*
 | **V-03** Melompat (30–45 dtk) | V-03-1, V-03-2, V-03-3 | Sudut samping saja (sesuai desain) |
 | **V-04** Meloncat (30–45 dtk) | V-04-1, V-04-2, V-04-3, V-04-4 | Samping + depan |
 | **Tiru di Tempat** (layar K-TIR) | V-01-5, V-02-5, V-04-5 | Dibuat loop 20 dtk |
-| **Klip kartu langkah 3 dtk** (layar K-KRT, 12 klip) | Dipotong dari V-01 s.d. V-04 (rekam 1080p supaya bisa diperbesar/zoom ke lengan atau kaki) | Berjalan: Tegak/Ayun/Tapak · Berlari: Tekuk/Ayun/Terbang · Melompat & Meloncat: Siap/Gerak/Mendarat (kata kunci final mengikuti naskah 03-materi) |
+| **Klip kartu langkah 3 dtk** (layar K-KRT, 12 klip) | Dipotong dari V-01 s.d. V-04 (rekam 1080p supaya bisa diperbesar/zoom ke lengan atau kaki) | Berjalan: Tegak/Ayun/Tapak · Berlari: Tekuk/Ayun/Terbang · Melompat: Satu Kaki/Ayun/Mendarat · Meloncat: Tekuk/Dua Kaki/Mendarat (sesuai naskah & teks layar 03-materi v1) |
 | **V-10** Contoh level (28 klip akhir × ±5 dtk: P1 = 15, P2 = 13) | No 11–23 dan 33–45 (26 rekaman) + klip 17–18 dipakai ulang untuk Pos 5 P1 ★/★★ | |
 | **V-11** Siluet untuk game Tebak Gerak (6 × 5 dtk) | V-01-1, V-02-1, V-03-1, V-04-1, V-10-P2-3-1 (loncat katak), V-03-4 | Latar polos membantu membuat siluet |
 | **Game Pasangkan Jejak** (GM4) | V-03-1/V-10-P2-1-2 (melompat sungai), V-10-P2-3-1 (loncat katak), V-04-1 (loncat ke simpai), V-03-4 (lompat dengan awalan) | Desain menulis "klip anak"; sesuai keputusan pemilik diganti **klip guru** |
