@@ -705,7 +705,9 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 | 5 | Suara narasi | **ElevenLabs (AI)** — setiap generate memakai kredit dan wajib minta izin pemilik dulu; tandai sebagai suara AI |
 | 9 | Prioritas prototipe | **Pertemuan 1–2 dulu** |
 | 2 | Jumlah pertemuan | Mengikuti rekomendasi: 6 pertemuan (belum dikonfirmasi eksplisit) |
-| 3, 6, 7, 8, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
+| 6 | Definisi melompat vs meloncat | **Dikonfirmasi pemilik** sesuai buku/ATP sekolah: melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki |
+| — | Instruksi kanan/kiri (efek cermin) | Diserahkan ke tim: hindari kata kanan/kiri dalam instruksi siswa; pakai penanda visual (pita berwarna di satu kaki/tangan model) dan sudut samping sebagai acuan utama. Pemilik meminta **draf daftar hal yang harus ia siapkan/buat** |
+| 3, 7, 8, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
 
 ---
 
