@@ -183,6 +183,13 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 .sk-ok{fill:var(--ok-bg);stroke:var(--ok);stroke-width:2.2}
 .sk-ups{fill:var(--ups-bg);stroke:var(--ups);stroke-width:2.2}
 .sk-hand{fill:var(--skin);stroke:var(--wire);stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round}
+.th-hand{fill:url(#th-skin);stroke:#b46f45;stroke-width:.45;stroke-linejoin:round}
+.th-finger{fill:url(#th-finger);stroke:#b46f45;stroke-width:.45}
+.th-thumb{fill:url(#th-thumb);stroke:#b46f45;stroke-width:.45;stroke-linejoin:round}
+.th-nail{fill:url(#th-nail);stroke:#d9a07a;stroke-width:.35}
+.th-cuff{fill:url(#th-cuff);stroke:#2f5f9e;stroke-width:.45}
+.th-shine{fill:#ffffff;opacity:.55}
+.th-crease{fill:none;stroke:#b46f45;stroke-width:.5;stroke-linecap:round;opacity:.8}
 .sk-crease{fill:none;stroke:var(--wire);stroke-width:.8;stroke-linecap:round}
 .sk-nail{fill:var(--screen);stroke:var(--wire);stroke-width:.7}
 .sk-cuff{fill:var(--media);stroke:var(--wire);stroke-width:1}
@@ -225,6 +232,14 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <radialGradient id="th-skin" cx="30%" cy="25%" r="85%"><stop offset="0" stop-color="#ffe2c4"/><stop offset=".55" stop-color="#f6b98a"/><stop offset="1" stop-color="#d98a5c"/></radialGradient>
+  <linearGradient id="th-finger" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd7b5"/><stop offset="1" stop-color="#e19567"/></linearGradient>
+  <linearGradient id="th-thumb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffe4cb"/><stop offset=".6" stop-color="#f5b384"/><stop offset="1" stop-color="#d6865a"/></linearGradient>
+  <radialGradient id="th-nail" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#fff6f0"/><stop offset="1" stop-color="#f3c9b4"/></radialGradient>
+  <linearGradient id="th-cuff" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fc1ff"/><stop offset="1" stop-color="#3d78c6"/></linearGradient>
+  <filter id="th-shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.2"/><feOffset dx="1" dy="1.6" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs></svg>
 <div class="wrap">
   <header class="top">
     <span class="eyebrow">Tahap 4 · Visual · Mode Kelas (TV layar sentuh 1920×1080)</span>
@@ -491,14 +506,16 @@ function jejakCard(g,x,y,w,h,kind,isBtn){
   T(g,x+w/2,y+h-5,kind==="12"?"1 → 2":"2 → 2","sk-big",Math.min(13,h*0.24));
 }
 /* Jempol realistis: kepalan tangan tampak samping, 4 jari terlipat bertumpuk, ibu jari tegak dengan kuku, manset di pergelangan. rot 0 = ke atas, 90 = ke samping, 180 = ke bawah. */
-function thumb(g,cx,cy,rot,s){s=s||1;var t=G(g,"translate("+cx+","+cy+") rotate("+rot+") scale("+s+")");
-  S("rect",{x:7,y:-1,width:6,height:15,rx:1.5},t,"sk-cuff");
-  P(t,"M-3,-2 L8,-2 Q9,-2 9,0 L9,13 Q9,15 7,15 L-3,15 Z","sk-hand");
-  [[-2,3.6],[1.6,3.6],[5.2,3.6],[8.8,3.4]].forEach(function(f){S("rect",{x:-11,y:f[0]-1.8,width:11,height:f[1],rx:1.8},t,"sk-hand");});
-  [[-9.5,0],[-9.5,3.6],[-9.5,7.2],[-9.5,10.8]].forEach(function(k){P(t,"M"+k[0]+","+(k[1]+1.2)+" q1.2,.6 2.4,0","sk-crease");});
-  P(t,"M-3,-1 C-4,-7 -3.5,-13 0,-15.5 C2.6,-17 5.2,-15 5,-11.5 C4.8,-8 3.8,-5 4,-1 Z","sk-hand");
-  S("ellipse",{cx:1.4,cy:-13.2,rx:2.2,ry:1.6,transform:"rotate(-15,1.4,-13.2)"},t,"sk-nail");
-  P(t,"M-1,-4 q2,1 4,0","sk-crease");
+/* Jempol 3D (gaya emoji 3D): gradasi kulit, kilap, bayangan lembut. Lumo dan layar tetap gaya datar. */
+function thumb(g,cx,cy,rot,s){s=s||1;var w=G(g,"translate("+cx+","+cy+")");w.setAttribute("filter","url(#th-shadow)");var t=G(w,"rotate("+rot+") scale("+s+")");
+  S("rect",{x:7,y:-1.5,width:6.5,height:16,rx:2},t,"th-cuff");
+  P(t,"M-3,-2.5 L7.5,-2.5 Q9.5,-2.5 9.5,0 L9.5,13 Q9.5,15.5 7,15.5 L-3,15.5 Z","th-hand");
+  [[-2,3.8],[1.7,3.8],[5.4,3.8],[9.1,3.5]].forEach(function(f){S("rect",{x:-11.5,y:f[0]-1.9,width:11.5,height:f[1],rx:1.9},t,"th-finger");S("ellipse",{cx:-8.5,cy:f[0]-0.9,rx:2,ry:.55},t,"th-shine");});
+  P(t,"M-3,-1.5 C-4.2,-7.5 -3.6,-13.5 0,-16 C2.8,-17.6 5.6,-15.4 5.3,-11.6 C5,-8 4,-5 4.2,-1.5 Z","th-thumb");
+  S("ellipse",{cx:1.5,cy:-13.4,rx:2.3,ry:1.7,transform:"rotate(-15,1.5,-13.4)"},t,"th-nail");
+  S("ellipse",{cx:-1.4,cy:-9,rx:.8,ry:3.2,transform:"rotate(8,-1.4,-9)"},t,"th-shine");
+  S("ellipse",{cx:3,cy:2.5,rx:3.2,ry:1.2},t,"th-shine");
+  P(t,"M-1,-4.5 q2.2,1.1 4.4,0","th-crease");
 }
 function eyeIcon(g,cx,cy){P(g,"M"+(cx-11)+","+cy+" Q"+cx+","+(cy-9)+" "+(cx+11)+","+cy+" Q"+cx+","+(cy+9)+" "+(cx-11)+","+cy+" Z","sk-line");S("circle",{cx:cx,cy:cy,r:3.2},g,"sk-fill");}
 function earIcon(g,cx,cy){P(g,"M"+(cx-5)+","+(cy+2)+" C"+(cx-7)+","+(cy-12)+" "+(cx+9)+","+(cy-12)+" "+(cx+6)+","+(cy+1)+" C"+(cx+4)+","+(cy+6)+" "+(cx+1)+","+(cy+6)+" "+(cx+1)+","+(cy+10),"sk-line");P(g,"M"+(cx-1)+","+(cy-1)+" Q"+(cx+2)+","+(cy-6)+" "+(cx+3)+","+cy,"sk-line");}
