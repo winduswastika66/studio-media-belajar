@@ -697,4 +697,16 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 
 ---
 
+## 13. Keputusan Pemilik (27 November 2026)
+| No | Keputusan | Pilihan pemilik |
+|---|---|---|
+| 1 | Tokoh pemandu | **A. Lumo** (robot kecil dari barang bekas) |
+| 4 | Model di video demonstrasi | **Guru/dewasa** (tidak perlu izin orang tua) |
+| 5 | Suara narasi | **ElevenLabs (AI)** — setiap generate memakai kredit dan wajib minta izin pemilik dulu; tandai sebagai suara AI |
+| 9 | Prioritas prototipe | **Pertemuan 1–2 dulu** |
+| 2 | Jumlah pertemuan | Mengikuti rekomendasi: 6 pertemuan (belum dikonfirmasi eksplisit) |
+| 3, 6, 7, 8, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
+
+---
+
 > ✅ **Butuh approval:** Desain instruksional modul Pola Gerak Dasar Lokomotor Fase A selesai — 12 tujuan ABCD (kognitif C1–C3, psikomotor Dave P1–P3, afektif A1–A3) dengan target berbeda untuk kelas 1 dan kelas 2; strategi Gagné (sesi materi) + demonstrasi–latihan dengan pos & rotasi dan 3 level bintang (sesi praktik) + gamifikasi ringan berbasis tim; peta 6 pertemuan (pengenalan → variasi → kombinasi) dengan jalur kelas 1/kelas 2; alur menit per menit sesi materi 35 menit dan praktik 70 menit (dengan Pos Amatan Guru); 3 opsi tokoh orisinal (rekomendasi: Lumo); sitemap Mode Kelas, Mode Lapangan, Menu Guru, dan template modul yang dapat dipakai ulang; storyboard 24 scene pertemuan 1; 5 jenis game sentuh; rubrik 3 kriteria × 4 predikat, asesmen sikap "catat yang menonjol", tabel constructive alignment dan kisi-kisi; daftar aset produksi; serta 10 keputusan untuk pemilik (bagian 12). Bagian bertanda [perlu verifikasi] (teks CP resmi, definisi melompat/meloncat, kesesuaian dengan TGMD-3) perlu dicek sebelum Development — balas "lanjut", "revisi: ...", atau "stop".
