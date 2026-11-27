@@ -96,6 +96,7 @@ Robot kecil yang **dirakit dari barang bekas yang akrab bagi anak Indonesia**. P
 | **Lampu dada** | **Tutup toples bening** di dada; di dalamnya lampu yang berubah warna sesuai perasaan; bisa "terbuka" untuk memasukkan kepingan | Tempat Kepingan Energi Gerak (cerita misi) |
 | **Lengan** | Lengan **per spiral** dengan **sendi siku bulat** (dari tutup botol) yang jelas; tangan dari **sarung tangan karet kecil 3 jari** | Siku wajib terlihat agar "lengan menekuk" vs "lengan kaku" terbaca |
 | **Kaki** | Dua tabung **gulungan kardus** pendek dengan **sendi lutut** bulat; **telapak dari potongan sandal jepit** | Lutut wajib terlihat (mendarat lutut menekuk); sandal jepit = sentuhan lokal yang khas |
+| **Pita penanda** | **Gelang lakban merah bergaris** di **satu pergelangan tangan dan satu pergelangan kaki pada sisi yang sama** (sisi yang menghadap penonton saat Lumo bergerak dari kiri ke kanan layar), sama seperti pita guru di video | Pengganti kata kanan/kiri; anak melihat ayunan berlawanan (tangan berpita vs kaki berpita). Garis-garis putih di lakban membuatnya tetap terbaca bagi anak buta warna |
 | **Detail daur ulang** | 1–2 tambalan lakban, sekrup, stiker bekas (tanpa merek/tulisan) | Menegaskan tema barang bekas, selaras alat modifikasi |
 
 ### 3.3 Warna (usulan awal, cek kontras di 04-visual)
@@ -113,7 +114,7 @@ Robot kecil yang **dirakit dari barang bekas yang akrab bagi anak Indonesia**. P
 Senang · Bersemangat · Penasaran/berpikir · Bingung ramah ("Hampir!") · Kaget/oleng (saat salah gerak) · Bangga · Malu kecil · Tenang/istirahat. **Hindari** ekspresi sedih berat, marah, atau menakutkan.
 
 ### 3.5 Pose wajib (G-TK, 10–12 pose)
-Salam/melambai · menunjuk · senang (melompat kecil) · bingung · berpikir · berjalan · berlari · melompat · meloncat · patung · jempol · istirahat (duduk). Untuk animasi gerak, gambar dibuat **berlapis** (lihat 4.3).
+Salam/melambai · menunjuk · senang (melompat kecil) · bingung · berpikir · berjalan · berlari · melompat · meloncat · patung · jempol · istirahat (duduk). Pada semua pose gerak, Lumo bergerak **dari kiri ke kanan layar** dengan sisi berpita menghadap penonton (konsisten dengan video guru). Untuk animasi gerak, gambar dibuat **berlapis** (lihat 4.3).
 
 ### 3.6 Cek orisinalitas (wajib sebelum final)
 Lumo **tidak boleh** mirip karakter robot yang sudah dikenal. Hindari terutama kombinasi berikut:
@@ -132,7 +133,7 @@ Desainer melakukan **pencarian gambar terbalik** dan pencarian nama "Lumo" (mere
 |---|---|---|---|---|
 | **A. Canva (animasi bawaan)** | Pose Lumo (PNG) diletakkan di desain video Canva, diberi animasi masuk/keluar, gerak "goyang", lalu diekspor MP4 | Pemilik sudah terbiasa; cepat; ada ekspor MP4 | Gerak tubuh (lari, loncat) sulit/kaku — hanya "geser" gambar; animasi lengan/lutut tidak bisa; beberapa fitur (mis. AI, hapus latar video) butuh Pro/kredit **[perlu cek paket]**; revisi banyak klip satu per satu | Kartu judul, ANI-01, ANI-09 sederhana |
 | **B. Ilustrasi diam + gerak sederhana (cut-out)** | Lumo digambar berlapis (badan, kepala, lengan atas/bawah, kaki atas/bawah). Lapisan diputar pada sendi dengan *keyframe* di CapCut/Kdenlive/Canva, atau di aplikasi (CSS/Lottie) | Murah; konsisten (satu gambar dipakai ulang); gerak salah vs benar cukup terbaca; file kecil | Siklus lari/jalan perlu kesabaran mengatur keyframe per sendi; hasil "seperti wayang" (tetapi cocok dengan tokoh dari barang bekas) | Semua adegan APL; klip gerak sederhana |
-| **C. Animasi kode (Remotion)** | Lapisan Lumo (SVG) digerakkan dengan kode React, dirender jadi MP4; subtitle dan narasi dapat dipasang otomatis dari file naskah | Sangat konsisten; satu "rig" Lumo dipakai untuk semua klip; revisi cepat (ubah angka, render ulang); siklus jalan/lari/loncat dapat dibuat sekali lalu dipakai ulang; cocok untuk 13+ klip berpola; subtitle otomatis | Butuh orang/agent yang menulis kode dan komputer untuk render; pemilik tidak bisa mengedit sendiri tanpa bantuan; lisensi Remotion gratis untuk perorangan/tim kecil **[perlu verifikasi ketentuan lisensi terbaru]** | KLIP gerak (ANI-06, 08, 10, 13, 14, 20, 22, 25) |
+| **C. Animasi kode (Remotion)** | Lapisan Lumo (SVG) digerakkan dengan kode React, dirender jadi MP4; subtitle dan narasi dapat dipasang otomatis dari file naskah | Sangat konsisten; satu "rig" Lumo dipakai untuk semua klip; revisi cepat (ubah angka, render ulang); siklus jalan/lari/loncat dapat dibuat sekali lalu dipakai ulang; cocok untuk 13+ klip berpola; subtitle otomatis | Butuh orang/agent yang menulis kode dan komputer untuk render; pemilik tidak bisa mengedit sendiri tanpa bantuan; lisensi Remotion gratis untuk perorangan/tim kecil **[perlu verifikasi ketentuan lisensi terbaru]** | KLIP gerak (ANI-06, 08, 10, 13, 14, 18, 21, 23, 26) |
 | **D. Generator video AI (gambar → video)** | Gambar Lumo diubah jadi video oleh AI | Cepat untuk satu klip | **Tidak disarankan untuk prototipe:** tokoh sering berubah bentuk antar klip, gerak teknik tidak terkendali (berbahaya untuk contoh benar/salah), memakai kredit, risiko meniru gaya lain | — |
 
 ### Rekomendasi produser: **gabungan B + C**
@@ -144,7 +145,7 @@ Desainer melakukan **pencarian gambar terbalik** dan pencarian nama "Lumo" (mere
 **Urutan kerja:** brief karakter disetujui → desainer membuat sketsa 3 alternatif Lumo (cek orisinalitas) → pemilik memilih → rig berlapis → 1 klip uji (ANI-13a, lari lengan kaku, 6 dtk) untuk dinilai pemilik → produksi sisa klip. **Render panjang (V-08 90 dtk) baru dilakukan setelah klip uji disetujui.**
 
 ### Daftar lapisan rig (untuk desainer)
-`badan` · `tutup-kaleng/dahi` · `mata-kiri`, `mata-kanan` (+ versi kedip) · `alis-kiri`, `alis-kanan` · `mulut-speaker` (5 garis terpisah) · `antena` + `ujung-antena` · `lampu-dada` (4 warna + tutup terbuka) · `lengan-atas` & `lengan-bawah` + `tangan` (kiri/kanan) · `paha` & `betis` + `telapak-sandal` (kiri/kanan) · titik putar (pivot) di bahu, siku, pinggul, lutut, pergelangan kaki. Format: SVG berlapis dengan nama lapisan seperti di atas + PNG cadangan 2× ukuran tampilan.
+`badan` · `tutup-kaleng/dahi` · `mata-kiri`, `mata-kanan` (+ versi kedip) · `alis-kiri`, `alis-kanan` · `mulut-speaker` (5 garis terpisah) · `antena` + `ujung-antena` · `lampu-dada` (4 warna + tutup terbuka) · `lengan-atas` & `lengan-bawah` + `tangan` (kiri/kanan) · `pita-tangan` & `pita-kaki` (satu sisi) · `paha` & `betis` + `telapak-sandal` (kiri/kanan) · titik putar (pivot) di bahu, siku, pinggul, lutut, pergelangan kaki. Format: SVG berlapis dengan nama lapisan seperti di atas + PNG cadangan 2× ukuran tampilan.
 
 ---
 

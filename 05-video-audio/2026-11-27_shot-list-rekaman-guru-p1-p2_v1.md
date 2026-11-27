@@ -21,9 +21,11 @@
 | Jumlah file mentah | ±100–120 file (2–3 kali ulang/take per shot) |
 | Waktu rekam | **±4 jam**, dibagi **2 sesi × ±2 jam** (Sesi 1 = P1, Sesi 2 = P2). Versi minimum ±2,5 jam |
 | Kru | 1 model (guru) + 1 pembantu yang menekan tombol rekam dan memegang "papan kode" |
-| Alat | 1 HP, penyangga HP (tripod murah atau tumpukan kursi/buku), lakban warna, kapur, alat pos P1–P2 |
+| Alat | 1 HP, penyangga HP (tripod murah atau tumpukan kursi/buku), lakban warna, kapur, alat pos P1–P2, **2 pita merah** (pergelangan tangan & kaki model) |
 
-**Syarat sebelum Sesi 2 (P2):** definisi kerja **melompat (tolakan 1 kaki) vs meloncat (tolakan 2 kaki)** harus dikunci dulu oleh pemilik sesuai buku/ATP sekolah (keputusan no. 6 di desain, belum diputuskan). Jika definisi sekolah berbeda, gerakan di Blok D dan E ikut berubah. Sesi 1 (P1) boleh direkam lebih dulu.
+**Definisi gerak (dikonfirmasi pemilik sesuai buku/ATP sekolah, 27 November 2026):** **melompat = tolakan 1 kaki**, **meloncat = tolakan 2 kaki**. Sesi 1 dan Sesi 2 boleh direkam.
+
+**Tanpa kanan/kiri (keputusan pemilik):** instruksi untuk siswa tidak memakai kata kanan/kiri. Model guru memakai **pita merah mencolok di satu pergelangan tangan dan satu pergelangan kaki pada sisi yang sama**, dan **sudut samping menjadi acuan utama**; sudut depan hanya pelengkap.
 
 ---
 
@@ -38,9 +40,12 @@
 | **Dekat kaki** | HP diletakkan rendah (±20–30 cm dari lantai), dekat lintasan, hanya terlihat dari lutut ke bawah. Untuk tumit–ujung kaki dan tolakan. |
 | **Lebar** | HP jauh, seluruh pos/lintasan terlihat. Untuk klip contoh level. |
 | **Gerak lambat (slow motion)** | Mode di kamera HP yang merekam sangat banyak gambar per detik sehingga nanti bisa diputar pelan dan tetap halus. Jika HP tidak punya, rekam biasa — penyunting akan memperlambat. |
+| **Pita penanda** | Pita/kain berwarna mencolok (mis. **merah**) yang diikat di **satu pergelangan tangan dan satu pergelangan kaki pada sisi tubuh yang sama**. Anak cukup memperhatikan "tangan berpita" dan "kaki berpita" tanpa kata kanan/kiri. Selalu di sisi yang sama di semua shot. |
 | **Papan kode** | Kertas A4 bertuliskan kode klip (mis. **V-01-1**) yang ditunjukkan ke kamera 2 detik sebelum model bergerak. Memudahkan mencari dan memberi nama file. |
 
 **Arah gerak tetap:** pada semua shot **samping**, model selalu bergerak **dari kiri ke kanan layar HP**. Ini membuat semua video konsisten dan anak tidak bingung.
+
+**Pita penanda:** dengan arah kiri ke kanan layar, sisi tubuh model yang menghadap HP adalah **sisi kiri** — jadi pasang pita merah di **pergelangan tangan kiri dan pergelangan kaki kiri** (sisi yang menghadap kamera), dan **jangan dipindah** sepanjang Sesi 1 dan 2. Pada shot samping, pita memperlihatkan **ayunan berlawanan**: saat kaki berpita maju, tangan berpita ke belakang. Pada shot depan dan gerak di tempat, pita tetap terlihat sehingga guru/narasi cukup menyebut "tangan berpita" atau "kaki berpita".
 
 **Kecepatan peragaan:** di semua shot, gerakkan tubuh **sedikit lebih jelas dari biasanya** (lengan berayun lebih nyata, lutut menekuk saat mendarat lebih terlihat), tetapi **tetap wajar** — jangan seperti gerak lambat buatan, karena gerak lambat dibuat oleh kamera/penyunting.
 
@@ -67,7 +72,7 @@ Siapkan lintasan lurus 15 m dengan garis start, garis "masuk gambar", titik teng
 
 ### Blok B1 — Gerak di tempat (Sesi 1, P1) · ±7 menit
 
-Untuk layar **Tiru di Tempat** (siswa menirukan di kelas sambil berdiri di tempat). Model **menghadap HP**. Catatan: siswa akan **meniru seperti cermin**, jadi narasi nanti tidak memakai kata "kanan/kiri".
+Untuk layar **Tiru di Tempat** (siswa menirukan di kelas sambil berdiri di tempat). Model **menghadap HP**. Catatan: siswa akan **meniru seperti cermin**; karena itu instruksi **tidak memakai kata kanan/kiri** — acuannya **pita merah** ("kaki berpita", "tangan berpita"). Pastikan pita terlihat jelas dari depan.
 
 | No | Kode klip | Gerakan | Sudut kamera | Durasi (rekam / dipakai) | Kecepatan peragaan | Catatan teknik gerak yang harus terlihat | Contoh kesalahan yang harus dihindari |
 |---|---|---|---|---|---|---|---|
@@ -190,4 +195,4 @@ Tandai take terbaik langsung di lokasi agar penyunting tidak menonton semua file
 
 ---
 
-> ✅ **Butuh approval:** Shot list rekaman guru P1–P2 — 45 shot dalam 5 blok yang dikelompokkan menurut tata letak (lintasan, di tempat, pos P1, lompat/loncat, pos P2), ±4 jam dalam 2 sesi (versi minimum 24 shot, ±2,5 jam), lengkap dengan sudut kamera, kecepatan, teknik yang harus terlihat, dan kesalahan yang dihindari. Syarat: definisi melompat/meloncat dikunci sebelum Sesi 2 — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Shot list rekaman guru P1–P2 — 45 shot dalam 5 blok yang dikelompokkan menurut tata letak (lintasan, di tempat, pos P1, lompat/loncat, pos P2), ±4 jam dalam 2 sesi (versi minimum 24 shot, ±2,5 jam), lengkap dengan sudut kamera, kecepatan, teknik yang harus terlihat, dan kesalahan yang dihindari. Definisi melompat (1 kaki)/meloncat (2 kaki) sudah dikonfirmasi; model memakai pita merah di pergelangan tangan & kaki sisi yang sama, sudut samping sebagai acuan utama — balas "lanjut", "revisi: ...", atau "stop".

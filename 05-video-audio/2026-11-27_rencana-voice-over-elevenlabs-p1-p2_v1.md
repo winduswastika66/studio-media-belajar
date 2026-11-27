@@ -48,8 +48,9 @@ Naskah 03-materi **sudah** dipotong mengikuti aturan ini; aturan dipakai lagi un
 4. Baris **[CABANG]** (benar/belum tepat) tetap file terpisah karena diputar sesuai kondisi.
 5. **Yang dikirim ke ElevenLabs hanya kolom "Teks".** Kolom emosi/catatan tidak ikut dikirim; arah emosi diatur lewat pemilihan suara/pengaturan, bukan dengan menambah kata.
 6. Angka ditulis dengan huruf (sudah diterapkan di naskah). Kata di kamus cara baca (naskah A.2) dicek pada uji coba; bila salah lafal, pakai fitur kamus lafal (*pronunciation dictionary*) **[perlu verifikasi fitur di paket akun]** sebelum mengubah teks.
-7. Baris bertanda **[DEF]** (bergantung definisi melompat/meloncat) **baru boleh di-generate setelah definisi dikunci pemilik**.
+7. Baris bertanda **[DEF]**: definisi **melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki** sudah **dikonfirmasi pemilik** sesuai buku/ATP sekolah (27 November 2026), jadi baris [DEF] tidak lagi tertahan.
 8. Teks subtitle = kolom Teks yang sama persis (lihat rencana pascaproduksi).
+9. **Tanpa kanan/kiri (keputusan pemilik):** instruksi untuk siswa tidak memakai kata kanan/kiri; acuannya **pita merah** di tangan dan kaki model ("tangan berpita", "kaki berpita"). Baris naskah yang masih memakai kanan/kiri (saat dokumen ini dibuat: P1-S06-L03 dan P1-S09-L03, serta P2-S06-L03 yang memakai ulang P1-S06-L03) **direvisi penulis-materi sebelum generate**. Bila teks berubah, hitungan karakter di bagian 5 dihitung ulang.
 
 ## 4. Penamaan file audio
 
@@ -95,7 +96,7 @@ Tidak ada langkah yang memakai kredit tanpa **balasan setuju yang eksplisit dari
 
 | Langkah | Kegiatan | Memakai kredit? | Butuh approval pemilik |
 |---|---|---|---|
-| 1 | Naskah P1–P2 disetujui; **definisi melompat/meloncat dikunci** (baris [DEF]) | Tidak | Ya (approval naskah) |
+| 1 | Naskah P1–P2 disetujui, termasuk revisi baris kanan/kiri (definisi melompat/meloncat sudah dikonfirmasi) | Tidak | Ya (approval naskah) |
 | 2 | Brief suara (bagian 2) disetujui | Tidak | Ya (dokumen ini) |
 | 3 | Melihat **daftar suara di akun** dan contoh bawaannya; menyusun **2 kandidat per peran**; cek sisa kredit akun | Tidak **[perlu verifikasi bahwa melihat daftar/pratinjau bawaan tidak memotong kredit]** | Cukup dilaporkan |
 | 4 | **Uji coba kecil:** baris contoh yang disarankan naskah (P1-S02-L01 s.d. L04 dan P1-S08-N01 s.d. N04) × 2 kandidat (±1.000 karakter); atau *voice design* suara baru bila tidak ada yang cocok | **Ya** | **Ya — izin #1** (sebutkan jumlah karakter) |
@@ -122,4 +123,4 @@ Tidak ada langkah yang memakai kredit tanpa **balasan setuju yang eksplisit dari
 
 ---
 
-> ✅ **Butuh approval:** Rencana voice-over — 2 peran (Lumo muda-ringan netral gender; Narator dewasa hangat lebih lambat), aturan memotong naskah per ID baris (≤ 15 dtk, satu penutur per file, [PAKAI ULANG] tidak di-generate, baris [DEF] menunggu definisi dikunci), penamaan file, hitungan dari naskah: **206 baris baru, 8.309 karakter (P1 4.688; P2 3.621), perkiraan total ±11.400 karakter** termasuk uji coba dan cadangan, 9 langkah dengan 3 titik izin kredit, dan rencana label suara AI. **Belum ada kredit yang dipakai** — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Rencana voice-over — 2 peran (Lumo muda-ringan netral gender; Narator dewasa hangat lebih lambat), aturan memotong naskah per ID baris (≤ 15 dtk, satu penutur per file, [PAKAI ULANG] tidak di-generate, definisi melompat/meloncat sudah dikonfirmasi; baris kanan/kiri direvisi dulu), penamaan file, hitungan dari naskah: **206 baris baru, 8.309 karakter (P1 4.688; P2 3.621), perkiraan total ±11.400 karakter** termasuk uji coba dan cadangan, 9 langkah dengan 3 titik izin kredit, dan rencana label suara AI. **Belum ada kredit yang dipakai** — balas "lanjut", "revisi: ...", atau "stop".

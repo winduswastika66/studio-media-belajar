@@ -23,6 +23,7 @@
 - **Cahaya:** pagi (±07.00–09.00) atau sore (±15.00–16.30), atau saat mendung. Hindari tengah hari (bayangan keras). **Matahari di belakang/samping HP**, jangan di belakang model (model jadi gelap).
 - **Latar:** sepolos mungkin — tembok polos atau sisi lapangan yang kosong. Tidak ada orang lewat, kendaraan, tulisan/spanduk, atau tumpukan barang. Latar polos juga memudahkan membuat **siluet** untuk game Tebak Gerak.
 - **Pakaian model:** kaos **polos** berwarna **kontras** dengan latar dan lantai (mis. oranye/merah di depan tembok putih); **lengan pendek atau lengan panjang ketat** agar tekukan siku terlihat; celana training **tidak gombrong** (lutut harus terlihat menekuk); sepatu olahraga yang warnanya beda dari lantai. Tanpa logo/tulisan besar, tanpa garis-garis kecil (bergetar di layar). Rambut diikat, kerudung dirapikan agar tidak menutupi bahu–siku.
+- **Pita penanda (wajib):** ikat **pita/kain merah mencolok** (lebar ±3–5 cm, tidak terlalu panjang agar tidak berkibar menutupi) di **pergelangan tangan kiri dan pergelangan kaki kiri** — satu sisi yang sama, yaitu sisi yang menghadap HP saat shot samping. Jangan dipindah selama semua sesi. Pita menggantikan kata kanan/kiri: siswa cukup melihat "tangan berpita" dan "kaki berpita". Jika kaos model merah, pilih pita warna lain yang tetap mencolok (mis. kuning terang).
 
 ## 3. Tanda posisi di lantai (pakai lakban warna atau kapur)
 
@@ -39,7 +40,7 @@
 - Tulis **huruf** di setiap tanda (S/D/K), bukan hanya warna.
 - **Titik tengah** = tempat momen penting terjadi (kaki terbang, tolakan, pendaratan) — harus **tepat di tengah layar HP**.
 - Garis **berhenti** untuk shot depan: 2 m (berjalan) / 3 m (berlari) sebelum HP — demi keselamatan.
-- Di semua shot samping, model bergerak **dari kiri ke kanan layar**.
+- Di semua shot samping, model bergerak **dari kiri ke kanan layar** (pita merah menghadap HP). **Sudut samping adalah acuan utama**; sudut depan hanya pelengkap.
 - Penyangga HP: tripod murah, atau HP disandarkan di tumpukan buku di atas kursi + karet gelang. HP **tidak boleh dipegang tangan** (goyang).
 
 ## 4. Cara merekam satu shot
@@ -80,16 +81,17 @@ PJOK-Gerak-Ceria/05-video-audio/
 
 ## 7. Checklist sebelum rekam
 
-- [ ] Definisi melompat/meloncat sudah dikunci (khusus Sesi 2)
+- [ ] Definisi gerak: melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki (sudah dikonfirmasi pemilik)
 - [ ] HP: baterai penuh, ruang ≥ 10 GB, mode pesawat, lensa bersih, 1080p 30 fps, landscape
 - [ ] Mode gerak lambat sudah dicoba sekali
 - [ ] Penyangga HP stabil; tanda lantai S/D/K, garis start–masuk gambar–titik tengah–berhenti terpasang
 - [ ] Alat pos lengkap & aman (kun botol tertutup, kardus mudah roboh, tali di lantai)
 - [ ] Model: pakaian kontras, sepatu, sudah pemanasan, minum air
+- [ ] **2 pita merah** terpasang di pergelangan tangan kiri & pergelangan kaki kiri (sisi yang menghadap HP), terlihat jelas di layar, tidak berkibar (bawa 1 pita cadangan)
 - [ ] Pembantu: papan kode, spidol, lembar centang
 - [ ] Latar kosong, tidak ada siswa/orang lain, cahaya dari belakang HP
 - [ ] Surat izin model (jika rekan guru) sudah ditandatangani
 
 ---
 
-> ✅ **Butuh approval:** Panduan rekam HP 1 halaman — pengaturan HP (landscape, 1080p/30 fps, mode gerak lambat), cahaya/latar/pakaian, tanda lantai S/D/K, cara merekam dengan papan kode, nama file & struktur folder Google Drive, privasi, dan checklist — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Panduan rekam HP 1 halaman — pengaturan HP (landscape, 1080p/30 fps, mode gerak lambat), cahaya/latar/pakaian + pita merah penanda sisi tubuh (pengganti kanan/kiri), tanda lantai S/D/K, cara merekam dengan papan kode, nama file & struktur folder Google Drive, privasi, dan checklist — balas "lanjut", "revisi: ...", atau "stop".
