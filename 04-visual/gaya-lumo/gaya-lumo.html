@@ -1,0 +1,259 @@
+<title>Pilih Gaya Lumo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: kepala halaman, lalu 4 kartu gaya (2 kolom desktop, 1 kolom HP) dengan panggung gambar, lalu tabel perbandingan */
+:root{
+  --bg:#f2eff5; --paper:#fffdfa; --ink:#221c2a; --muted:#5f566b; --line:#d6cfe0;
+  --accent:#5b3d91; --accent-soft:#ebe4f6; --ok:#2c7a3d; --ok-bg:#dff2e3; --warn:#8a5a00; --warn-bg:#fff2cc;
+  --stage-flat:#eaf4fb; --stage-book:#f7efdc; --stage-clay:#efe6f3; --stage-pix:#1f2a44;
+  --display:"Pixelify Sans","Courier New",monospace;
+  --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#16121b; --paper:#211b29; --ink:#f0eaf6; --muted:#b6abc4; --line:#3a3247;
+  --accent:#b9a0f2; --accent-soft:#2e2540; --ok:#7fd193; --ok-bg:#183420; --warn:#ffd27a; --warn-bg:#3d2e0c;
+  --stage-flat:#dfeaf2; --stage-book:#eee3cb; --stage-clay:#e4d9ea; --stage-pix:#1a2238;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16121b; --paper:#211b29; --ink:#f0eaf6; --muted:#b6abc4; --line:#3a3247;
+  --accent:#b9a0f2; --accent-soft:#2e2540; --ok:#7fd193; --ok-bg:#183420; --warn:#ffd27a; --warn-bg:#3d2e0c;
+  --stage-flat:#dfeaf2; --stage-book:#eee3cb; --stage-clay:#e4d9ea; --stage-pix:#1a2238;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding-block:22px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+h1,h2{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.05}
+h2{font-size:22px}
+p{margin:0}
+.eyebrow{font-family:var(--display);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lead{max-width:68ch;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:12px;min-width:0}
+.card.rec{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok-bg)}
+.head{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.letter{font-family:var(--display);font-size:28px;line-height:1;color:var(--accent)}
+.term{font-size:13px;color:var(--muted);font-style:italic}
+.badge{margin-left:auto;font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--ok-bg);color:var(--ok);border:1.5px solid var(--ok)}
+.stage{border-radius:10px;display:grid;place-items:center;padding:10px;min-height:250px;overflow:hidden}
+.stage svg,.stage canvas{width:min(100%,250px);height:auto;display:block}
+.stage canvas{image-rendering:pixelated;aspect-ratio:48/60}
+.s-flat{background:var(--stage-flat)} .s-book{background:var(--stage-book)} .s-clay{background:var(--stage-clay)} .s-pix{background:var(--stage-pix)}
+dl{margin:0;display:grid;grid-template-columns:minmax(96px,auto) minmax(0,1fr);gap:6px 12px;font-size:14px}
+dt{font-weight:800;color:var(--muted);font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+dd{margin:0;min-width:0}
+.plus{color:var(--ok);font-weight:800} .minus{color:var(--warn);font-weight:800}
+.tablewrap{overflow-x:auto;border:1.5px solid var(--line);border-radius:10px;background:var(--paper)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.dots{font-variant-numeric:tabular-nums;letter-spacing:.1em;white-space:nowrap}
+.note{font-size:13px;color:var(--muted)}
+.ask{background:var(--accent-soft);border-radius:12px;padding:16px;display:grid;gap:6px}
+@media (max-width:520px){dl{grid-template-columns:1fr;gap:2px} dd{margin-bottom:6px}}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:10px">
+    <span class="eyebrow">Tahap Visual · Tokoh pemandu</span>
+    <h1>Pilih Gaya Lumo</h1>
+    <p class="lead">Lumo yang sama (robot dari kaleng biskuit ungu, mata tutup botol, mulut kisi speaker, lengan per, kaki sandal jepit, gelang pita merah) digambar dalam empat gaya. Pilih satu untuk tampilan akhir aplikasi dan video. Semua gambar di halaman ini adalah contoh cepat, bukan desain final.</p>
+  </header>
+
+  <div class="grid">
+    <article class="card rec">
+      <div class="head"><span class="letter">A</span><h2>Kartun Vektor Datar</h2><span class="term">flat vector cartoon</span><span class="badge">Disarankan</span></div>
+      <div class="stage s-flat"><svg id="art-flat" viewBox="0 0 200 240" role="img" aria-label="Lumo gaya kartun vektor datar: warna polos cerah, garis tepi gelap tebal, tanpa bayangan."></svg></div>
+      <dl>
+        <dt>Kesan</dt><dd>Cerah, bersih, jelas dilihat dari jauh. Mirip gaya kartun anak di TV edukasi.</dd>
+        <dt><span class="plus">+</span> Kelebihan</dt><dd>Paling mudah dianimasikan (bagian tubuh bisa digerakkan satu per satu). File paling ringan untuk mode offline. Tetap tajam di TV besar. Mudah dibuat konsisten di semua layar.</dd>
+        <dt><span class="minus">−</span> Kekurangan</dt><dd>Gaya yang umum, jadi kurang "unik" bila tidak diberi detail khas.</dd>
+        <dt>Cocok untuk</dt><dd>Aplikasi di TV sentuh, animasi Remotion, kartu cetak, stiker, konten medsos.</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <div class="head"><span class="letter">B</span><h2>Ilustrasi Buku Cerita</h2><span class="term">storybook / crayon illustration</span></div>
+      <div class="stage s-book"><svg id="art-book" viewBox="0 0 200 240" role="img" aria-label="Lumo gaya ilustrasi buku cerita: warna lebih lembut, tekstur seperti krayon, garis tepi cokelat yang sedikit bergelombang."></svg></div>
+      <dl>
+        <dt>Kesan</dt><dd>Hangat dan akrab, seperti gambar di buku cerita anak atau digambar dengan krayon.</dd>
+        <dt><span class="plus">+</span> Kelebihan</dt><dd>Terasa "buatan tangan" dan personal. Sangat cocok untuk cerita misi Lumo dan bahan cetak.</dd>
+        <dt><span class="minus">−</span> Kekurangan</dt><dd>Lebih sulit dianimasikan (tekstur harus tetap sama di setiap gerak). File lebih berat. Garis lembut kurang tegas di TV dari jarak 5–8 m.</dd>
+        <dt>Cocok untuk</dt><dd>Buku cerita, poster kelas, sampul, kartu pos cetak.</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <div class="head"><span class="letter">C</span><h2>Semi-3D Mainan</h2><span class="term">soft 3D / clay style</span></div>
+      <div class="stage s-clay"><svg id="art-clay" viewBox="0 0 200 240" role="img" aria-label="Lumo gaya semi-3D seperti mainan plastisin: bentuk membulat dengan gradasi cahaya, kilap, dan bayangan lembut, tanpa garis tepi."></svg></div>
+      <dl>
+        <dt>Kesan</dt><dd>Seperti mainan plastik atau plastisin yang bisa dipegang. Paling "wah" dan modern.</dd>
+        <dt><span class="plus">+</span> Kelebihan</dt><dd>Sangat menarik perhatian anak. Terlihat mahal dan profesional untuk konten medsos.</dd>
+        <dt><span class="minus">−</span> Kekurangan</dt><dd>Paling mahal dan lama dibuat, idealnya butuh model 3D. Animasi rumit. File paling berat. Sulit dibuat konsisten tanpa ahli 3D.</dd>
+        <dt>Cocok untuk</dt><dd>Sampul, thumbnail YouTube, poster promosi; kurang cocok untuk animasi harian di aplikasi.</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <div class="head"><span class="letter">D</span><h2>Pixel Art</h2><span class="term">retro pixel art</span></div>
+      <div class="stage s-pix"><canvas id="art-pix" width="48" height="60" role="img" aria-label="Lumo gaya pixel art: tersusun dari kotak-kotak kecil seperti game retro, di atas latar biru gelap."></canvas></div>
+      <dl>
+        <dt>Kesan</dt><dd>Seperti karakter game lama. Seragam dengan halaman Kantor Tim.</dd>
+        <dt><span class="plus">+</span> Kelebihan</dt><dd>Unik, ringan, mudah dianimasikan bingkai demi bingkai. Disukai anak yang suka game.</dd>
+        <dt><span class="minus">−</span> Kekurangan</dt><dd>Detail kecil (siku, lutut, jari) sulit terlihat, padahal penting untuk contoh gerak PJOK. Kurang cocok untuk anak kelas 1 yang belum kenal game retro.</dd>
+        <dt>Cocok untuk</dt><dd>Hadiah/stiker digital, layar kemenangan game, konten medsos bertema game.</dd>
+      </dl>
+    </article>
+  </div>
+
+  <section style="display:grid;gap:10px">
+    <h2>Perbandingan singkat</h2>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Gaya</th><th>Daya tarik anak</th><th>Kemudahan animasi</th><th>Ukuran file offline</th><th>Jelas di TV 5–8 m</th><th>Biaya &amp; waktu</th></tr></thead>
+        <tbody>
+          <tr><td><b>A</b> Kartun vektor datar</td><td class="dots">●●●●○</td><td class="dots">●●●●●</td><td>Paling ringan</td><td class="dots">●●●●●</td><td>Rendah</td></tr>
+          <tr><td><b>B</b> Buku cerita</td><td class="dots">●●●●○</td><td class="dots">●●○○○</td><td>Sedang–berat</td><td class="dots">●●●○○</td><td>Sedang</td></tr>
+          <tr><td><b>C</b> Semi-3D mainan</td><td class="dots">●●●●●</td><td class="dots">●○○○○</td><td>Paling berat</td><td class="dots">●●●●○</td><td>Tinggi</td></tr>
+          <tr><td><b>D</b> Pixel art</td><td class="dots">●●●○○</td><td class="dots">●●●●○</td><td>Ringan</td><td class="dots">●●○○○</td><td>Rendah</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Nilai titik adalah perkiraan tim untuk kebutuhan proyek ini (TV sentuh di kelas, mode offline, animasi gerak), bukan hasil penelitian.</p>
+  </section>
+
+  <section class="ask">
+    <h2>Boleh dikombinasikan</h2>
+    <p>Contoh: <b>A</b> untuk aplikasi dan animasi, <b>B</b> untuk poster atau buku cerita cetak, <b>C</b> hanya untuk sampul atau thumbnail medsos. Bentuk Lumo tetap sama, hanya cara menggambarnya yang berbeda.</p>
+    <p>Balas di percakapan dengan Claude: <b>A</b>, <b>B</b>, <b>C</b>, <b>D</b>, atau kombinasinya.</p>
+  </section>
+
+  <p class="note">Contoh digambar dengan kode (SVG dan canvas) oleh Claude, tanpa generator gambar AI dan tanpa kredit. Lumo adalah rancangan orisinal proyek ini.</p>
+</div>
+
+<script>
+(function(){
+"use strict";
+var C={body:"#6a4c9c",lid:"#8466b8",dark:"#4f3678",face:"#f3e6c8",cap:"#f4f6fa",pupil:"#2b2233",metal:"#c3cede",glove:"#f08a5d",kardus:"#c99b62",sandal:"#9ccf3b",lamp:"#ffd24d",pen:"#e5533d",tape:"#d8ceb6",ribbon:"#d42a2a",stripe:"#ffffff",grille:"#2b2233",grilleLine:"#ffd24d"};
+var BOOK={body:"#7d64a8",lid:"#9a83c4",dark:"#5e4986",face:"#f6ecd4",cap:"#fbf7ef",pupil:"#3b2a20",metal:"#cfd5df",glove:"#f2a07a",kardus:"#cfa874",sandal:"#a9d35a",lamp:"#ffdc73",pen:"#e2674f",tape:"#ddd3bd",ribbon:"#cf3b33",stripe:"#fdf8ee",grille:"#3b2a20",grilleLine:"#ffdc73"};
+
+function zig(a,b,n,amp){var dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L,p=[a];for(var i=1;i<n*2;i++){var t=i/(n*2),s=(i%2?1:-1)*amp;p.push([a[0]+dx*t+nx*s,a[1]+dy*t+ny*s]);}p.push(b);return p.map(function(q){return q[0].toFixed(1)+","+q[1].toFixed(1);}).join(" ");}
+
+// style: flat | book | clay
+function lumoSVG(style){
+  var c=style==="book"?BOOK:C, out=style==="book"?"#5a3e2b":"#2b2233";
+  var sw=style==="flat"?3:(style==="book"?2.2:0);
+  function f(part){return style==="clay"?"url(#g-"+part+")":c[part];}
+  function st(extra){return sw?' stroke="'+out+'" stroke-width="'+(extra||sw)+'" stroke-linejoin="round" stroke-linecap="round"':'';}
+  var springStroke=style==="clay"?"#3a2f4a":out;
+  var defs="";
+  if(style==="clay"){
+    var parts={body:["#9a7bd0","#4f3678"],lid:["#b49ae0","#5e4486"],face:["#fffaf0","#d9c7a0"],cap:["#ffffff","#b9c3d3"],metal:["#eef3fa","#8b97aa"],glove:["#ffb08a","#c5603a"],sandal:["#c8f07a","#6f9e1f"],lamp:["#fff3b0","#e8a800"],pen:["#ff8a72","#b8321f"],kardus:["#e3bd86","#9c7240"],dark:["#5e4486","#2f1f4a"],ribbon:["#ff6a5e","#a51717"]};
+    for(var k in parts){defs+='<radialGradient id="g-'+k+'" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="'+parts[k][0]+'"/><stop offset="1" stop-color="'+parts[k][1]+'"/></radialGradient>';}
+    defs+='<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="3"/><feOffset dx="2" dy="4" result="o"/><feComponentTransfer><feFuncA type="linear" slope="0.35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>';
+  }
+  if(style==="book"){
+    defs+='<filter id="crayon" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feTurbulence type="fractalNoise" baseFrequency="2.2" numOctaves="1" seed="8" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.55 1.2" result="ga"/><feComposite in="d" in2="ga" operator="in" result="tex"/><feMerge><feMergeNode in="tex"/></feMerge></filter>';
+  }
+  var g=[];
+  // bayangan tanah
+  g.push('<ellipse cx="100" cy="226" rx="46" ry="6" fill="#000" opacity="'+(style==="clay"?0.18:0.1)+'"/>');
+  // kaki
+  [[88,165,85,190,84,214],[112,165,115,190,116,214]].forEach(function(l,i){
+    var pts=l[0]+","+l[1]+" "+l[2]+","+l[3]+" "+l[4]+","+l[5];
+    if(sw){g.push('<polyline points="'+pts+'" fill="none" stroke="'+out+'" stroke-width="'+(13+sw)+'" stroke-linecap="round" stroke-linejoin="round"/>');}
+    g.push('<polyline points="'+pts+'" fill="none" stroke="'+f("kardus")+'" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>');
+    g.push('<circle cx="'+l[2]+'" cy="'+l[3]+'" r="7" fill="'+f("metal")+'"'+st()+'/>');
+    g.push('<ellipse cx="'+(l[4]+(i?3:-3))+'" cy="'+(l[5]+6)+'" rx="15" ry="5.5" fill="'+f("sandal")+'"'+st()+'/>');
+    g.push('<path d="M'+(l[4]-4)+','+(l[5]+6)+' L'+l[4]+','+(l[5]+1)+' L'+(l[4]+4)+','+(l[5]+6)+'" fill="none" stroke="'+(style==="clay"?"#4b6b14":out)+'" stroke-width="1.8" stroke-linecap="round"/>');
+    if(i===1){ribbon(l[4]+0.5,l[5]-6,14,6);}
+  });
+  // badan kaleng
+  g.push('<rect x="58" y="80" width="84" height="88" rx="12" fill="'+f("body")+'"'+st()+'/>');
+  g.push('<ellipse cx="100" cy="167" rx="42" ry="6" fill="'+f("dark")+'"'+st(sw?sw*0.7:0)+'/>');
+  if(sw){g.push('<line x1="58" y1="90" x2="142" y2="90" stroke="'+out+'" stroke-width="'+(sw*0.6)+'"/>');}
+  g.push('<ellipse cx="100" cy="80" rx="46" ry="10" transform="rotate(-6 100 80)" fill="'+f("lid")+'"'+st()+'/>');
+  g.push('<rect x="120" y="150" width="15" height="7" transform="rotate(18 127 153)" fill="'+c.tape+'"'+st(sw?sw*0.5:0)+'/>');
+  // antena
+  g.push('<polyline points="'+zig([112,72],[118,48],4,3.4)+'" fill="none" stroke="'+springStroke+'" stroke-width="2.6" stroke-linejoin="round"/>');
+  g.push('<rect x="113" y="34" width="10" height="16" rx="4" fill="'+f("pen")+'"'+st()+'/>');
+  // wajah
+  g.push('<rect x="70" y="93" width="60" height="42" rx="13" fill="'+f("face")+'"'+st()+'/>');
+  g.push('<rect x="76" y="94" width="18" height="4.5" rx="1.5" transform="rotate(-8 85 96)" fill="'+c.tape+'"'+st(sw?sw*0.4:0)+'/>');
+  g.push('<rect x="105" y="94" width="16" height="4.5" rx="1.5" transform="rotate(8 113 96)" fill="'+c.tape+'"'+st(sw?sw*0.4:0)+'/>');
+  [[87,111,11,5],[114,111,8.5,4]].forEach(function(e){
+    g.push('<circle cx="'+e[0]+'" cy="'+e[1]+'" r="'+e[2]+'" fill="'+f("cap")+'"'+st()+(sw?' stroke-dasharray="'+(style==="flat"?"3 1.6":"0")+'"':'')+'/>');
+    g.push('<circle cx="'+e[0]+'" cy="'+e[1]+'" r="'+e[3]+'" fill="'+c.pupil+'"/>');
+    g.push('<circle cx="'+(e[0]-e[3]*0.4)+'" cy="'+(e[1]-e[3]*0.4)+'" r="'+(e[3]*0.35)+'" fill="#fff"/>');
+  });
+  g.push('<rect x="88" y="123" width="24" height="9" rx="3" fill="'+c.grille+'"/>');
+  g.push('<line x1="91" y1="126" x2="109" y2="126" stroke="'+c.grilleLine+'" stroke-width="1.6"/><line x1="91" y1="129.5" x2="109" y2="129.5" stroke="'+c.grilleLine+'" stroke-width="1.6"/>');
+  // lampu dada
+  g.push('<circle cx="100" cy="151" r="11" fill="'+f("lamp")+'"'+st()+'/>');
+  if(!sw){g.push('<circle cx="100" cy="151" r="11" fill="none" stroke="#3a2f4a" stroke-width="1.2" opacity=".5"/>');}
+  // lengan
+  [[[60,102],[45,126],[43,148]],[[140,102],[158,82],[166,60]]].forEach(function(a,i){
+    g.push('<polyline points="'+zig(a[0],a[1],3,3.4)+'" fill="none" stroke="'+springStroke+'" stroke-width="2.6" stroke-linejoin="round"/>');
+    g.push('<polyline points="'+zig(a[1],a[2],3,3.4)+'" fill="none" stroke="'+springStroke+'" stroke-width="2.6" stroke-linejoin="round"/>');
+    g.push('<circle cx="'+a[1][0]+'" cy="'+a[1][1]+'" r="6" fill="'+f("metal")+'"'+st()+'/>');
+    if(i===1){var ang=Math.atan2(a[2][1]-a[1][1],a[2][0]-a[1][0])*180/Math.PI;var rx=a[1][0]+(a[2][0]-a[1][0])*0.72,ry=a[1][1]+(a[2][1]-a[1][1])*0.72;ribbon(rx,ry,6,13,ang);}
+    var hx=a[2][0],hy=a[2][1],dir=i?-1:1;
+    g.push('<circle cx="'+hx+'" cy="'+hy+'" r="8" fill="'+f("glove")+'"'+st()+'/>');
+    [-4.5,0,4.5].forEach(function(d){g.push('<ellipse cx="'+(hx+d)+'" cy="'+(hy+dir*8)+'" rx="2.4" ry="4" fill="'+f("glove")+'"'+st(sw?sw*0.6:0)+'/>');});
+  });
+  // kilap gaya clay
+  if(style==="clay"){
+    g.push('<ellipse cx="74" cy="104" rx="5" ry="16" fill="#fff" opacity=".28"/>');
+    g.push('<ellipse cx="96" cy="147" rx="3.5" ry="2.2" fill="#fff" opacity=".7"/>');
+    g.push('<ellipse cx="84" cy="78" rx="14" ry="3" fill="#fff" opacity=".35" transform="rotate(-6 84 78)"/>');
+  }
+  function ribbon(x,y,w,h,rot){
+    var t='translate('+x.toFixed(1)+' '+y.toFixed(1)+') rotate('+(rot||0).toFixed(1)+')';
+    g.push('<g transform="'+t+'"><rect x="'+(-w/2)+'" y="'+(-h/2)+'" width="'+w+'" height="'+h+'" rx="1.5" fill="'+f("ribbon")+'"'+st(sw?sw*0.5:0)+'/>'+
+      (w>h?'<line x1="'+(-w/6)+'" y1="'+(-h/2)+'" x2="'+(-w/6)+'" y2="'+(h/2)+'" stroke="'+c.stripe+'" stroke-width="1.6"/><line x1="'+(w/6)+'" y1="'+(-h/2)+'" x2="'+(w/6)+'" y2="'+(h/2)+'" stroke="'+c.stripe+'" stroke-width="1.6"/>'
+           :'<line x1="'+(-w/2)+'" y1="'+(-h/6)+'" x2="'+(w/2)+'" y2="'+(-h/6)+'" stroke="'+c.stripe+'" stroke-width="1.6"/><line x1="'+(-w/2)+'" y1="'+(h/6)+'" x2="'+(w/2)+'" y2="'+(h/6)+'" stroke="'+c.stripe+'" stroke-width="1.6"/>')+'</g>');
+  }
+  var wrapOpen=style==="clay"?'<g filter="url(#soft)">':(style==="book"?'<g filter="url(#crayon)">':'<g>');
+  var paper=style==="book"?'<rect x="0" y="0" width="200" height="240" fill="none"/>':'';
+  return '<defs>'+defs+'</defs>'+paper+wrapOpen+g.join("")+'</g>';
+}
+document.getElementById("art-flat").innerHTML=lumoSVG("flat");
+document.getElementById("art-book").innerHTML=lumoSVG("book");
+document.getElementById("art-clay").innerHTML=lumoSVG("clay");
+
+// Pixel art
+(function(){
+  var cv=document.getElementById("art-pix"),x=cv.getContext("2d");
+  function r(a,b,w,h,col){x.fillStyle=col;x.fillRect(a,b,w,h);}
+  var O="#1a1426";
+  // bayangan
+  r(14,57,20,2,"#0f1424");
+  // kaki
+  r(18,42,4,10,O);r(19,42,2,10,C.kardus);r(27,42,4,10,O);r(28,42,2,10,C.kardus);
+  r(18,46,4,2,C.metal);r(27,46,4,2,C.metal);
+  r(15,52,8,3,O);r(16,53,6,1,C.sandal);r(26,52,8,3,O);r(27,53,6,1,C.sandal);
+  r(27,50,4,1,C.ribbon);r(28,50,1,1,C.stripe);
+  // badan
+  r(12,19,24,24,O);r(13,20,22,22,C.body);r(13,40,22,2,C.dark);
+  r(11,17,26,4,O);r(12,18,24,2,C.lid);
+  r(29,37,4,2,C.tape);
+  // wajah
+  r(15,22,18,11,O);r(16,23,16,9,C.face);
+  r(17,22,4,1,C.tape);r(26,22,4,1,C.tape);
+  r(17,24,5,5,O);r(18,25,3,3,C.cap);r(19,26,1,1,O);
+  r(26,25,4,4,O);r(27,26,2,2,C.cap);r(27,26,1,1,O);
+  r(21,30,6,2,C.grille);r(22,30,4,1,C.grilleLine);
+  // lampu
+  r(22,35,4,4,O);r(23,36,2,2,C.lamp);
+  // antena
+  r(28,11,1,2,O);r(29,13,1,2,O);r(28,15,1,2,O);r(27,6,3,5,C.pen);r(27,6,3,1,O);
+  // lengan kiri (bawah)
+  r(9,24,3,1,O);r(8,25,2,3,O);r(7,28,2,1,C.metal);r(7,29,2,4,O);r(6,33,4,3,C.glove);
+  // lengan kanan (melambai)
+  r(36,23,2,1,O);r(38,21,2,2,O);r(39,19,2,2,C.metal);r(40,15,2,4,O);r(40,14,2,1,C.ribbon);r(39,10,5,4,C.glove);r(39,9,1,1,C.glove);r(41,8,1,2,C.glove);r(43,9,1,1,C.glove);
+})();
+})();
+</script>
