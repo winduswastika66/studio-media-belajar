@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A kelas 1–2 (layar TV kelas 1920×1080 dan kartu cetak); pengguna file: pemilik/guru PJOK, pengembang aplikasi, penyunting animasi.
 - **Tahap:** 4. Visual (ADDIE)
 - **Versi:** v1 · 28 November 2026
-- **Status:** disetujui 28 November 2026 untuk kartu langkah, ikon, denah, peta pos, dan kartu pos. Aset tokoh Movira (wujud baru B1) masih menunggu approval.
+- **Status:** disetujui 28 November 2026 (seluruh aset, termasuk tokoh Movira wujud B1).
 - **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026. File/folder `lumo*` dipindah ke `movira*` (git mv); id lapisan akar rig kini `movira`. Dalam kutipan ucapan dipakai "Movir".
 - **Catatan desain (28-11-2026):** wujud Movira **diganti** dari robot kaleng biskuit ke **konsep B1 "Movir Ramping", warna "Oranye Semangat"** (keputusan pemilik; referensi `04-visual/konsep-movir/konsep-movir.html`). Semua file `movira/` digambar ulang; ditambah `movira-samping.svg` dan `movira-turnaround.svg`. Halaman `gaya-movira/` tetap memuat desain lama sebagai arsip dengan pita catatan. Nama aplikasi tetap sementara "PJOK Gerak Ceria".
 - **Disusun oleh:** agent `desainer-visual`. Semua gambar ditulis tangan sebagai kode SVG. Tidak memakai Canva, ElevenLabs, generator gambar AI, stok gambar, atau tool berkredit apa pun.
