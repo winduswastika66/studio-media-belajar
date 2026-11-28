@@ -9,7 +9,7 @@
 
 ---
 
-## 1. Daftar file (69 file aset + sumber)
+## 1. Daftar file (76 file aset + PDF + pratinjau + sumber)
 
 ```
 aset-final/
@@ -32,10 +32,16 @@ aset-final/
 │   ├── bintang/      bintang-penuh, bintang-kosong, bintang-level-1/2/3                (5)
 │   ├── kepingan/     kepingan-{jalan,lari,lompat,loncat,variasi,kombinasi}-{menyala,mati} (12)
 │   └── pos/          ikon-pos-guru, nomor-pos-1..5 (tambahan dari rekap kartu pos)    (6)
+├── denah/                        7 SVG tampak atas (gaya A)
+│   ├── denah-p1-pos1.svg (Jembatan Sempit)  denah-p1-pos2.svg (Jalan Ular)  denah-p1-pos4.svg (Tangga Kapur)
+│   ├── denah-p2-pos1.svg (Lompat Sungai)    denah-p2-pos3.svg (Loncat Katak)          — 600×600
+│   └── peta-pos-p1.svg  peta-pos-p2.svg     denah K-POS 5 pos & rotasi                 — 800×450 (16:9)
+├── pratinjau-denah.png           lembar kontak 7 denah (hasil render Chromium)
 ├── kartu-pos/
-│   └── kartu-pos-p1-p2.html      10 kartu A5 dua sisi (20 halaman cetak), SVG inline
+│   ├── kartu-pos-p1-p2.html      10 kartu A5 dua sisi (20 halaman cetak), SVG inline
+│   └── kartu-pos-p1-p2.pdf       hasil cetak PDF dari halaman HTML (20 halaman A5)
 └── sumber/                       kode pembuat aset (Node.js, tanpa dependensi)
-    ├── lib.js  lumo.js  kartu.js  ikon.js  pos.js  build.js
+    ├── lib.js  lumo.js  kartu.js  ikon.js  denah.js  pos.js  build.js
 ```
 
 Membuat ulang semua aset setelah mengubah kode: `node 04-visual/aset-final/sumber/build.js` (menimpa file di atas; versi lama dipindah dulu ke `99-arsip/` sesuai konvensi).
@@ -70,6 +76,8 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 | `jempol-atas/samping/bawah` | P1/P2-S23 K-TUP | |
 | `IK-*` | P1/P2-S22 K-AMN, kartu pos | P1-S22: IK-JARAK, IK-MATA, IK-PELUIT; P2-S22: IK-ANTRE, IK-LUTUT, IK-PELUIT |
 | `nomor-pos-*`, `ikon-pos-guru` | S20 K-POS, kartu pos | |
+| `peta-pos-p1`, `peta-pos-p2` | P1-S20 / P2-S20 K-POS | 5 pos bernomor bergambar alat, ikon tim di pos awal, panah searah jarum jam; nama pos tidak ditulis (dibacakan) |
+| `denah-p1-pos1/2/4`, `denah-p2-pos1/3` | sisi depan kartu pos terkait; boleh dipakai di S21 K-LVL atau Menu Guru | jalur gerak dari atas |
 
 ## 3. Rig Lumo — lapisan dan titik pivot
 
@@ -142,7 +150,23 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 - Jangan mengganti warna tim tanpa ikon dan nomor; jangan menampilkan pita tanpa garis putih (ramah buta warna).
 - Kartu langkah juga dipakai untuk versi cetak A4 mendatar (3 kartu per lembar) — tata letak cetak A4 belum dibuat di paket ini.
 
+## 6a. Denah tampak atas (`denah/`)
+
+Legenda tetap (juga tertulis di `<desc>` setiap file): **titik oranye** = kun botol; **garis putih bertepi gelap** = garis kapur; **garis biru tua dengan pemberat abu-abu** = tali rafia; **cincin oranye-kuning** = simpai; **persegi cokelat** = kardus; **garis putus-putus biru berpanah** = jalur gerak; **bendera hijau** = mulai; **bendera kotak-kotak** = akhir; **bintang** = level; **lingkaran kecil berkepala gelap** = anak antre; **lencana 1/2** = jumlah kaki (tolakan/pendaratan).
+
+| Denah | Isi | Perbedaan level |
+|---|---|---|
+| P1-POS1 Jembatan Sempit | 2 garis sejajar ±30 cm, 1 garis tunggal, panjang ±4–5 m, kantong biji | ★ di antara 2 garis · ★★ di atas 1 garis · ★★★ di atas 1 garis + kantong |
+| P1-POS2 Jalan Ular | deret kun ±1,5 m dan ±1 m, jalur zig-zag | ★ kun jauh · ★★ kun dekat · ★★★ jalur kembali "mundur pelan" di sisi yang kosong |
+| P1-POS4 Tangga Kapur | 7 kotak ±40 cm (6–8 kotak), 1 jejak per kotak, antre di mulai, ruang keluar | level beda kecepatan (lihat baris level kartu) |
+| P2-POS1 Lompat Sungai | 3 sungai dua tali berjarak ±1,5 m, awalan 2–3 langkah, jejak 1 → 2 | ★ 30 cm · ★★ 45 cm · ★★★ 60 cm |
+| P2-POS3 Loncat Katak | garis kapur ±5 m, daun teratai tiap ±50 cm, lengkung loncatan | ★ 3 kali · ★★ 5 kali · ★★★ 7 kali |
+
+Denah tidak berskala; ukuran ditulis sebagai label (diambil dari dokumen kartu pos). Di kartu pos, denah berukuran ±55 mm sehingga label ukuran tercetak ±6–7 pt (dibaca guru dari dekat); di layar/TV pakai minimal 480 px.
+
 ## 7. Kartu pos (`kartu-pos/kartu-pos-p1-p2.html`)
+
+- Lima kartu (P1-POS1, P1-POS2, P1-POS4, P2-POS1, P2-POS3) kini menampilkan **dua gambar berdampingan**: "dari samping" (teknik gerak, guru berpita) dan "dari atas" (jalur & alat). Kartu lain tetap satu gambar. Tetap muat A5 (diuji: 20 halaman PDF tanpa isi terpotong).
 
 - 10 kartu × 2 sisi = 20 halaman A5. Depan: nomor pos, nama pos, ikon tim yang mulai di pos itu (Tim N di Pos N), ikon Pos Guru di pos 5, gambar gerak utama (guru berpita), 3 baris level (bintang + gambar mini + kata), 3 ikon keselamatan. Belakang: gerak, level rinci, alat & cara membuat, aturan keamanan, ceklis guru — teks disalin dari dokumen kartu pos.
 - Mengikuti kontrak Artifact (tanpa doctype/html/head/body, token warna terang/gelap, responsif 400 px tanpa scroll horizontal, `@page A5`, satu sisi kartu per halaman, tanpa tombol cetak). Kartu berlatar putih tetap karena untuk dicetak.
@@ -150,7 +174,7 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 
 ## 8. Uji yang sudah dilakukan
 
-- Semua 68 SVG lolos validasi XML (`xmllint`) dan dirender di Chromium headless (Playwright) tanpa error; lembar kontak diperiksa, lalu diperbaiki sekali: atribut ganda yang merusak 5 kartu, piktogram kepingan Loncat/Kombinasi yang tidak terbaca, gambar IK-ALAT, posisi teks tombol Benar, ukuran figur kartu langkah, label kode JJK-22, pose bangga dan lengan kaku Lumo.
+- Semua 75 SVG (termasuk 7 denah) lolos validasi XML (`xmllint`) dan dirender di Chromium headless (Playwright) tanpa error; lembar kontak diperiksa, lalu diperbaiki sekali: atribut ganda yang merusak 5 kartu, piktogram kepingan Loncat/Kombinasi yang tidak terbaca, gambar IK-ALAT, posisi teks tombol Benar, ukuran figur kartu langkah, label kode JJK-22, pose bangga dan lengan kaku Lumo.
 - Ikon diuji pada tinggi 160 px: semua bentuk terbaca.
 - Tidak ada kata kanan/kiri di sisi anak (hanya di id lapisan rig dan README untuk tim produksi).
 
@@ -166,6 +190,8 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 | **Pencarian gambar terbalik Lumo** (Google Lens/TinEye) | **belum** — agent tidak punya akses; perlu dilakukan pemilik |
 | **Pencarian nama "Lumo"** (merek dagang PDKI/DJKI, karakter, aplikasi anak di Play Store) | **belum** — perlu dilakukan pemilik sebelum publikasi |
 
+- Denah dirender sekali dan diperbaiki sekali (jejak kaki diperbesar, label ±30 cm terpotong, label tangga bertumpuk, sasaran putih tak terlihat di peta P2 pos 5); hasil di `pratinjau-denah.png`. PDF kartu pos dibuat ulang ke `kartu-pos/kartu-pos-p1-p2.pdf`.
+
 ## 10. Hal yang perlu diputuskan pemilik
 
 1. **Pencarian gambar terbalik dan nama "Lumo"** (bagian 9) sebelum desain dikunci/dipublikasikan.
@@ -175,6 +201,8 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 5. **Lampu dada netral** memakai kuning (seperti contoh gaya A yang disetujui); lembar karakter menyebut putih = tenang. Pilih salah satu.
 6. **Huruf kata kunci**: memakai huruf besar-kecil biasa sesuai aturan A.3; bila guru kelas 1 lebih suka huruf kecil semua, ubah di `sumber/kartu.js`.
 7. **Versi cetak kartu langkah A4** (C-KL-JLN dst.) dan denah K-POS belum termasuk paket ini — dibuat sebagai langkah berikutnya?
-8. **Publikasi**: halaman kartu pos siap dipublikasikan sebagai Artifact privat; mohon izin sebelum link dibagikan.
+8. **Denah di kartu pos**: label ukuran kecil (±6–7 pt). Cukup untuk guru, atau denah dipindah ke sisi belakang (sisi guru) dalam ukuran lebih besar?
+9. **Denah pos lain** (P1-POS3, P1-POS5, P2-POS2, P2-POS4, P2-POS5) belum dibuat karena polanya sederhana; perlu juga?
+10. **Publikasi**: halaman kartu pos siap dipublikasikan sebagai Artifact privat; mohon izin sebelum link dibagikan.
 
-> ✅ **Butuh approval:** Aset visual final P1–P2 gaya A — 11 SVG Lumo berlapis (rig + 8 ekspresi + 2 pose UPS, pivot tercatat), 14 kartu langkah/jejak 4:3 dengan guru berpita merah dan penanda biru, 43 ikon (keselamatan, tim, aturan, jempol 3D di dalam lingkaran, tombol, bintang, 12 kepingan, pos), dan halaman cetak 10 kartu pos A5 dua sisi; semua teks kontras ≥ 4,5:1, diuji di Chromium. Ada 8 keputusan di bagian 10 (terutama cek orisinalitas Lumo dan Lumo tampak samping) — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Aset visual final P1–P2 gaya A — 11 SVG Lumo berlapis (rig + 8 ekspresi + 2 pose UPS, pivot tercatat), 14 kartu langkah/jejak 4:3 dengan guru berpita merah dan penanda biru, 43 ikon (keselamatan, tim, aturan, jempol 3D di dalam lingkaran, tombol, bintang, 12 kepingan, pos), dan halaman cetak 10 kartu pos A5 dua sisi; semua teks kontras ≥ 4,5:1, diuji di Chromium. Ditambah 7 denah tampak atas (5 pos + peta K-POS P1/P2) yang ditempel berdampingan dengan gambar samping di 5 kartu pos. Ada 10 keputusan di bagian 10 (terutama cek orisinalitas Lumo dan Lumo tampak samping) — balas "lanjut", "revisi: ...", atau "stop".

@@ -2,6 +2,7 @@
 "use strict";
 const L = require("./lib");
 const I = require("./ikon");
+const D = require("./denah");
 const { OUT, MARK, f, text, human, arrow, angleArc, circ, bottle, beanbag, feet, pict, star, PENGAMAT, line2 } = L;
 
 const G = 330; // garis tanah gambar utama (viewBox 600 × 380)
@@ -134,7 +135,7 @@ function front(c) {
     ${c.guru ? svgI("0 0 160 160", I.posGuruIcon(), "Ikon Pos Guru: guru memegang papan catatan", "d-guru") : ""}
     ${svgI("0 0 160 160", team, `Tim ${c.no}, ${I.TEAM[c.no - 1].nama}, mulai di pos ini`, "d-tim")}
   </header>
-  <figure class="d-main">${svgI("0 0 600 380", MAIN[c.id](), c.alt, "utama")}</figure>
+  ${D.DENAH[c.id] ? `<div class="d-main dua"><figure>${svgI("0 0 600 380", MAIN[c.id](), c.alt, "utama")}<figcaption>dari samping</figcaption></figure><figure>${svgI("0 0 600 600", D.DENAH[c.id].draw(), D.DENAH[c.id].alt, "denah")}<figcaption>dari atas</figcaption></figure></div>` : `<figure class="d-main">${svgI("0 0 600 380", MAIN[c.id](), c.alt, "utama")}</figure>`}
   <ol class="d-level" aria-label="Tiga level">${rows}</ol>
   <div class="d-aman" aria-label="Ikon keselamatan">${safety}</div>
 </div></article>`;
@@ -189,6 +190,10 @@ h1{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.15;margin:.2em 0 .3em}
 .d-tim,.d-guru{flex:none;width:14cqw;height:14cqw}
 .d-main{margin:0;min-height:0;display:flex;align-items:center;justify-content:center}
 .d-main svg{width:100%;height:100%;max-height:100%}
+.d-main.dua{display:grid;grid-template-columns:1.2fr 1fr;gap:2.4cqw;align-items:center}
+.d-main.dua figure{margin:0;min-height:0;display:flex;flex-direction:column;align-items:center;gap:.8cqw;height:100%;justify-content:center}
+.d-main.dua svg{height:auto;max-height:calc(100% - 4cqw)}
+.d-main.dua figcaption{font-size:2.6cqw;font-weight:800;color:#4e4659;line-height:1}
 .d-level{list-style:none;margin:0;padding:0;display:grid;gap:1.4cqw}
 .lv{display:grid;grid-template-columns:22cqw 21cqw 1fr;align-items:center;gap:2.4cqw;border-top:.3cqw solid #e4dfd6;padding-top:1.2cqw}
 .lv:first-child{border-top:0;padding-top:0}

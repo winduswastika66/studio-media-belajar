@@ -76,6 +76,18 @@ for (let n = 1; n <= 5; n++) ic(`pos/nomor-pos-${n}.svg`, `nomor-pos-${n}`, `Pos
   `<circle cx="80" cy="80" r="74" fill="${OUT_POS(n)}" stroke="${L.OUT}" stroke-width="5"/><circle cx="80" cy="80" r="64" fill="none" stroke="#ffffff" stroke-width="3"/>` + L.text(80, 112, String(n), 92, { fill: "#ffffff", weight: 900 }));
 function OUT_POS() { return "#2b2233"; }
 
+/* ---------- Denah tampak atas & peta pos ---------- */
+const D = require("./denah");
+for (const id in D.DENAH) {
+  const d = D.DENAH[id];
+  write(`denah/denah-${id.toLowerCase()}.svg`, L.svgFile({ id: "denah-" + id.toLowerCase(), w: 600, h: 600, title: d.alt,
+    desc: `Denah tampak atas ${id} ${d.nama} (gaya A). Legenda: titik oranye = kun botol; garis putih bertepi gelap = garis kapur; garis biru tua = tali; garis putus-putus biru berpanah = jalur gerak; bendera hijau = mulai; bendera kotak-kotak = akhir; bintang = level. Ukuran mengikuti dokumen kartu pos (tidak berskala).`,
+    body: d.draw() }));
+}
+for (const p of [1, 2]) write(`denah/peta-pos-p${p}.svg`, L.svgFile({ id: `peta-pos-p${p}`, w: 800, h: 450, title: D.PETA_ALT[p],
+  desc: `Denah K-POS Pertemuan ${p} (16:9): lima pos bernomor 1–5 dengan gambar alat dari atas, ikon tim di pos awal (Tim N mulai di Pos N), panah rotasi searah jarum jam. Nama pos tidak ditulis (dibacakan narasi).`,
+  body: D.peta(p) }));
+
 module.exports = { written };
 if (require.main === module) {
   // kartu pos dibangun oleh pos.js
