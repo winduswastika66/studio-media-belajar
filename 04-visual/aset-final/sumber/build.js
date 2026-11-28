@@ -3,7 +3,7 @@
 const fs = require("fs");
 const path = require("path");
 const L = require("./lib");
-const { lumo } = require("./lumo");
+const { movira } = require("./movira");
 const K = require("./kartu");
 const I = require("./ikon");
 
@@ -16,35 +16,35 @@ function write(rel, content) {
   written.push(rel);
 }
 
-/* ---------- Lumo ---------- */
-const LUMO_VB = "-30 -10 260 260";
-function lumoFile(name, file, title, desc) {
-  const { body, pivots } = lumo(name);
+/* ---------- Movira ---------- */
+const MOVIRA_VB = "-30 -10 260 260";
+function moviraFile(name, file, title, desc) {
+  const { body, pivots } = movira(name);
   const pv = pivots.map((p) => `${p[0]} = (${L.f(p[1][0])}, ${L.f(p[1][1])}) ${p[2]}`).join("; ");
-  write("lumo/" + file, L.svgFile({
-    id: file.replace(".svg", ""), vb: LUMO_VB, w: 520, h: 520, title, desc,
-    comment: "Rig Lumo gaya A. kiri/kanan = sisi tubuh Lumo sendiri; sisi KIRI Lumo tampak di kanan penonton dan memakai pita. " +
+  write("movira/" + file, L.svgFile({
+    id: file.replace(".svg", ""), vb: MOVIRA_VB, w: 520, h: 520, title, desc,
+    comment: "Rig Movira gaya A. kiri/kanan = sisi tubuh Movira sendiri; sisi KIRI Movira tampak di kanan penonton dan memakai pita. " +
       "Putar setiap lapisan pada data-pivot (koordinat viewBox, posisi istirahat). Hierarki: lengan-atas > lengan-bawah > tangan; kaki-atas > kaki-bawah > sandal. " +
       "Titik pivot: " + pv,
     body,
   }));
 }
-lumoFile("netral", "lumo-rig.svg", "Lumo, robot kecil dari kaleng biskuit ungu, berdiri tegak dengan pose netral.",
-  "Rig berlapis Lumo gaya A (kartun vektor datar) tampak depan: badan kaleng biskuit ungu, tutup kaleng, wajah krem, mata tutup botol besar dan kecil, mulut kisi speaker, lampu dada tutup toples, antena per bertutup pulpen, lengan per bersiku, kaki gulungan kardus berlutut, telapak sandal jepit hijau limau, gelang lakban merah bergaris putih di pergelangan tangan dan kaki sisi yang sama.");
+moviraFile("netral", "movira-rig.svg", "Movira, robot kecil dari kaleng biskuit ungu, berdiri tegak dengan pose netral.",
+  "Rig berlapis Movira gaya A (kartun vektor datar) tampak depan: badan kaleng biskuit ungu, tutup kaleng, wajah krem, mata tutup botol besar dan kecil, mulut kisi speaker, lampu dada tutup toples, antena per bertutup pulpen, lengan per bersiku, kaki gulungan kardus berlutut, telapak sandal jepit hijau limau, gelang lakban merah bergaris putih di pergelangan tangan dan kaki sisi yang sama.");
 const EXPRS = [
-  ["senang", "Lumo tersenyum dan melambai, lampu dada kuning."],
-  ["penasaran", "Lumo penasaran: satu alis terangkat, mata melirik ke atas, mulut bulat kecil, tangan menunjuk, lampu dada biru muda."],
-  ["bingung-ramah", "Lumo bingung tapi ramah: alis miring, mulut miring, menggaruk kepala, lampu dada biru muda."],
-  ["kaget-oleng", "Lumo kaget dan oleng: badan miring, mata membulat kecil, mulut bulat, lengan terangkat, lampu dada merah muda."],
-  ["bangga", "Lumo bangga: mata tersenyum terpejam, tangan di pinggang, lampu dada merah muda bersinar."],
-  ["sedih-kecil", "Lumo sedikit sedih: alis turun di tengah, mulut kecil melengkung, antena menunduk, lampu dada redup."],
-  ["semangat", "Lumo bersemangat: kedua lengan terangkat, mulut terbuka lebar, lampu dada kuning bersinar, kilau bintang di sekitarnya."],
-  ["berpikir", "Lumo berpikir: tangan di dagu, mata melirik ke atas, tiga gelembung pikiran, lampu dada biru muda."],
+  ["senang", "Movira tersenyum dan melambai, lampu dada kuning."],
+  ["penasaran", "Movira penasaran: satu alis terangkat, mata melirik ke atas, mulut bulat kecil, tangan menunjuk, lampu dada biru muda."],
+  ["bingung-ramah", "Movira bingung tapi ramah: alis miring, mulut miring, menggaruk kepala, lampu dada biru muda."],
+  ["kaget-oleng", "Movira kaget dan oleng: badan miring, mata membulat kecil, mulut bulat, lengan terangkat, lampu dada merah muda."],
+  ["bangga", "Movira bangga: mata tersenyum terpejam, tangan di pinggang, lampu dada merah muda bersinar."],
+  ["sedih-kecil", "Movira sedikit sedih: alis turun di tengah, mulut kecil melengkung, antena menunduk, lampu dada redup."],
+  ["semangat", "Movira bersemangat: kedua lengan terangkat, mulut terbuka lebar, lampu dada kuning bersinar, kilau bintang di sekitarnya."],
+  ["berpikir", "Movira berpikir: tangan di dagu, mata melirik ke atas, tiga gelembung pikiran, lampu dada biru muda."],
 ];
-for (const [n, alt] of EXPRS) lumoFile(n, `lumo-ekspresi-${n}.svg`, alt, `Ekspresi Lumo "${n}" dibuat dari rig yang sama (lapisan dan id identik dengan lumo-rig.svg). Emosi terbaca dari wajah dan pose, lampu dada hanya tambahan.`);
-lumoFile("ups-lengan-kaku", "lumo-pose-ups-lengan-kaku.svg", "Lumo jalan di tempat dengan kedua lengan lurus kaku di samping badan (contoh gerak keliru).",
+for (const [n, alt] of EXPRS) moviraFile(n, `movira-ekspresi-${n}.svg`, alt, `Ekspresi Movira "${n}" dibuat dari rig yang sama (lapisan dan id identik dengan movira-rig.svg). Emosi terbaca dari wajah dan pose, lampu dada hanya tambahan.`);
+moviraFile("ups-lengan-kaku", "movira-pose-ups-lengan-kaku.svg", "Movira jalan di tempat dengan kedua lengan lurus kaku di samping badan (contoh gerak keliru).",
   "Pose kunci UPS untuk ANI-08 (jalan di tempat, lengan kaku) dan acuan ANI-13a (berlari lengan lurus kaku). Kaki berpita terangkat, lengan lurus tanpa tekukan siku, garis tanda kaku di samping lengan. Selalu diikuti versi benar.");
-lumoFile("ups-mendarat-oleng", "lumo-pose-ups-mendarat-oleng.svg", "Lumo mendarat dengan satu kaki lalu oleng, lengan terangkat, wajah kaget lucu (contoh gerak keliru).",
+moviraFile("ups-mendarat-oleng", "movira-pose-ups-mendarat-oleng.svg", "Movira mendarat dengan satu kaki lalu oleng, lengan terangkat, wajah kaget lucu (contoh gerak keliru).",
   "Pose kunci UPS untuk ANI-21 (melompat kecil, mendarat satu kaki lalu oleng). Badan miring, kaki berpita terangkat ke samping, garis oleng di dekat kaki tumpu. Selalu diikuti versi benar (mendarat dua kaki, lutut menekuk).");
 
 /* ---------- Kartu langkah & jejak ---------- */

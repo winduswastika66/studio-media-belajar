@@ -175,7 +175,7 @@ function kartuLangkah(k) {
   const jenis = k.kode.split("-")[1];
   const G = GERAK[jenis];
   const body = frame(k.kode, k.no, k.kata, G.warna, stepImage(k.kode));
-  return L.svgFile({ id: k.kode.toLowerCase(), w: 800, h: 600, title: k.alt, desc: `${k.kode} — kartu langkah ${G.nama}. ${DESKRIPSI[k.kode]} Model: guru dewasa (bukan Lumo).`, body });
+  return L.svgFile({ id: k.kode.toLowerCase(), w: 800, h: 600, title: k.alt, desc: `${k.kode} — kartu langkah ${G.nama}. ${DESKRIPSI[k.kode]} Model: guru dewasa (bukan Movira).`, body });
 }
 
 const JEJAK = [

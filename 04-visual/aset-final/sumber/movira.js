@@ -1,6 +1,6 @@
-/* Rig Lumo gaya A (tampak depan), berlapis untuk animasi.
-   kiri/kanan pada nama lapisan = sisi tubuh Lumo sendiri (bukan sisi penonton).
-   Sisi KIRI Lumo tampak di KANAN penonton dan memakai pita (gelang lakban merah bergaris putih). */
+/* Rig Movira gaya A (tampak depan), berlapis untuk animasi.
+   kiri/kanan pada nama lapisan = sisi tubuh Movira sendiri (bukan sisi penonton).
+   Sisi KIRI Movira tampak di KANAN penonton dan memakai pita (gelang lakban merah bergaris putih). */
 "use strict";
 const L = require("./lib");
 const { OUT, f, pts, add, V, deg, lerp, band } = L;
@@ -127,7 +127,7 @@ function efek(kind) {
   }
 }
 
-function lumo(name) {
+function movira(name) {
   PIVOTS.length = 0;
   const e = EXPR[name] || POSES[name];
   const arms = e.arms || {}, legs = e.legs || {};
@@ -140,7 +140,7 @@ function lumo(name) {
   const rays = [];
   for (let k = 0; k < 8; k++) { const a = (k * Math.PI) / 4; rays.push(`<line x1="${f(100 + Math.cos(a) * 14)}" y1="${f(151 + Math.sin(a) * 14)}" x2="${f(100 + Math.cos(a) * 19)}" y2="${f(151 + Math.sin(a) * 19)}" stroke="${OUT}" stroke-width="2.4" stroke-linecap="round"/>`); }
   const body =
-    `<g id="lumo">` +
+    `<g id="movira">` +
     `<g id="bayangan"><ellipse cx="100" cy="226" rx="46" ry="6" fill="${OUT}" opacity=".12"/></g>` +
     `<g id="tubuh"${pv("tubuh", tiltP, "titik oleng/miring (di antara telapak)")}${e.tilt ? ` transform="rotate(${e.tilt} ${tiltP[0]} ${tiltP[1]})"` : ""}>` +
     legSvg("kanan", legs.kanan) + legSvg("kiri", legs.kiri) +
@@ -165,4 +165,4 @@ function lumo(name) {
   return { body, pivots: PIVOTS.slice() };
 }
 
-module.exports = { lumo, EXPR, POSES, LAMP, C, ARM, LEG };
+module.exports = { movira, EXPR, POSES, LAMP, C, ARM, LEG };

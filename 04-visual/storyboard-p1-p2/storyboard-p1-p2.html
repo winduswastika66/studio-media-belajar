@@ -1,9 +1,9 @@
-<title>Storyboard Lumo</title>
+<title>Storyboard Movira</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,600&display=swap">
 <style>
-/* Layout: lembar storyboard di atas meja kerja; kepala halaman, keputusan, kartu Lumo, lalu tab pertemuan berisi ringkasan, pita waktu 35 menit, dan grid kartu scene (2 kolom desktop, 1 kolom HP) */
+/* Layout: lembar storyboard di atas meja kerja; kepala halaman, keputusan, kartu Movira, lalu tab pertemuan berisi ringkasan, pita waktu 35 menit, dan grid kartu scene (2 kolom desktop, 1 kolom HP) */
 :root{
   --bg:#f2eff5; --paper:#fffdfa; --ink:#221c2a; --muted:#5f566b; --line:#d6cfe0;
   --accent:#5b3d91; --accent-ink:#ffffff; --accent-soft:#ebe4f6;
@@ -15,9 +15,9 @@
   --pita-tag:#a11a1a; --pita-tag-bg:#fde2e2; --ok:#2c7a3d; --ok-bg:#dff2e3; --warn:#8a5a00; --warn-bg:#fff2cc;
   --c-rut:#8f7bb8; --c-gerak:#2c9a5a; --c-demo:#1f7a85; --c-game:#e08a00; --c-brief:#c2577a;
   --tm1:#f5c518; --tm2:#52a447; --tm3:#3d7fd1; --tm4:#ee8fb5; --tm5:#9aa0a8;
-  --lumo-body:#6a4c9c; --lumo-lid:#8466b8; --lumo-dark:#4f3678; --lumo-face:#f3e6c8; --lumo-line:#2b2233;
-  --lumo-metal:#c3cede; --lumo-cap:#f4f6fa; --lumo-sandal:#9ccf3b; --lumo-kardus:#c79a62; --lumo-glove:#f08a5d;
-  --lumo-tape:#d8ceb6; --lamp-yellow:#ffd24d; --lamp-blue:#9fd6f2; --lamp-pink:#f6a6c8; --pen:#e5533d;
+  --movira-body:#6a4c9c; --movira-lid:#8466b8; --movira-dark:#4f3678; --movira-face:#f3e6c8; --movira-line:#2b2233;
+  --movira-metal:#c3cede; --movira-cap:#f4f6fa; --movira-sandal:#9ccf3b; --movira-kardus:#c79a62; --movira-glove:#f08a5d;
+  --movira-tape:#d8ceb6; --lamp-yellow:#ffd24d; --lamp-blue:#9fd6f2; --lamp-pink:#f6a6c8; --pen:#e5533d;
   --ribbon:#d42a2a; --ribbon-stripe:#ffffff; --skin:#f1c9a5;
   --display:"Pixelify Sans","Courier New",monospace;
   --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -77,9 +77,9 @@ p{margin:0}
 .sw.pita{background:repeating-linear-gradient(90deg,var(--ribbon) 0 5px,var(--ribbon-stripe) 5px 7px);border-color:var(--ribbon)}
 .sw.big{border:none;width:22px;font-weight:800;text-align:center;line-height:16px}
 .sw.note{border:none;width:22px;font-style:italic;color:var(--muted);text-align:center;line-height:16px}
-/* Lumo */
-.lumo-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr);gap:16px;align-items:start}
-.lumo-anat svg{width:100%;height:auto;display:block}
+/* Movira */
+.movira-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr);gap:16px;align-items:start}
+.movira-anat svg{width:100%;height:auto;display:block}
 .expr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .expr figure{margin:0;background:var(--screen);border:1.5px solid var(--line);border-radius:8px;padding:8px;display:grid;gap:4px;text-align:center}
 .expr svg{width:100%;height:auto;max-width:100%}
@@ -176,10 +176,10 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 .sk-water{fill:var(--cabang-bg);stroke:var(--cabang);stroke-width:1}
 .sk-timer{fill:var(--screen);stroke:var(--wire);stroke-width:1.4}
 .sk-timer-arc{fill:none;stroke:var(--c-gerak);stroke-width:3}
-.sk-ribbon{fill:var(--ribbon);stroke:var(--lumo-line);stroke-width:.5}
+.sk-ribbon{fill:var(--ribbon);stroke:var(--movira-line);stroke-width:.5}
 .sk-ribbon-s{stroke:var(--ribbon-stripe);stroke-width:.9}
 .tm1{fill:var(--tm1)} .tm2{fill:var(--tm2)} .tm3{fill:var(--tm3)} .tm4{fill:var(--tm4)} .tm5{fill:var(--tm5)}
-.tmo{stroke:var(--lumo-line);stroke-width:.8}
+.tmo{stroke:var(--movira-line);stroke-width:.8}
 .sk-ok{fill:var(--ok-bg);stroke:var(--ok);stroke-width:2.2}
 .sk-ups{fill:var(--ups-bg);stroke:var(--ups);stroke-width:2.2}
 .sk-hand{fill:var(--skin);stroke:var(--wire);stroke-width:1.1;stroke-linejoin:round;stroke-linecap:round}
@@ -196,34 +196,34 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 .sk-okc{fill:var(--ok-bg);stroke:var(--ok);stroke-width:1.6}
 .sk-warnc{fill:var(--warn-bg);stroke:var(--warn);stroke-width:1.6}
 .sk-upsc{fill:var(--ups-bg);stroke:var(--ups);stroke-width:1.6}
-/* Lumo parts */
-.lu-line{fill:none;stroke:var(--lumo-line);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.lu-body{fill:var(--lumo-body);stroke:var(--lumo-line);stroke-width:2}
-.lu-lid{fill:var(--lumo-lid);stroke:var(--lumo-line);stroke-width:2}
-.lu-dark{fill:var(--lumo-dark);stroke:var(--lumo-line);stroke-width:1.6}
-.lu-face{fill:var(--lumo-face);stroke:var(--lumo-line);stroke-width:1.6}
-.lu-cap{fill:var(--lumo-cap);stroke:var(--lumo-line);stroke-width:1.6;stroke-dasharray:1.6 .9}
-.lu-pupil{fill:var(--lumo-line)}
-.lu-brow{fill:var(--lumo-tape);stroke:var(--lumo-line);stroke-width:1}
-.lu-grille{fill:var(--lumo-line)}
+/* Movira parts */
+.lu-line{fill:none;stroke:var(--movira-line);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lu-body{fill:var(--movira-body);stroke:var(--movira-line);stroke-width:2}
+.lu-lid{fill:var(--movira-lid);stroke:var(--movira-line);stroke-width:2}
+.lu-dark{fill:var(--movira-dark);stroke:var(--movira-line);stroke-width:1.6}
+.lu-face{fill:var(--movira-face);stroke:var(--movira-line);stroke-width:1.6}
+.lu-cap{fill:var(--movira-cap);stroke:var(--movira-line);stroke-width:1.6;stroke-dasharray:1.6 .9}
+.lu-pupil{fill:var(--movira-line)}
+.lu-brow{fill:var(--movira-tape);stroke:var(--movira-line);stroke-width:1}
+.lu-grille{fill:var(--movira-line)}
 .lu-grille-l{stroke:var(--lamp-yellow);stroke-width:1.3}
-.lu-metal{fill:var(--lumo-metal);stroke:var(--lumo-line);stroke-width:1.4}
-.lu-spring{fill:none;stroke:var(--lumo-line);stroke-width:1.7;stroke-linejoin:round}
-.lu-glove{fill:var(--lumo-glove);stroke:var(--lumo-line);stroke-width:1.3}
-.lu-leg-o{stroke:var(--lumo-line);stroke-width:9.5;stroke-linecap:round}
-.lu-leg{stroke:var(--lumo-kardus);stroke-width:7;stroke-linecap:round}
-.lu-sandal{fill:var(--lumo-sandal);stroke:var(--lumo-line);stroke-width:1.5}
-.lu-tape{fill:var(--lumo-tape);stroke:var(--lumo-line);stroke-width:.9}
-.lu-pen{fill:var(--pen);stroke:var(--lumo-line);stroke-width:1.2}
+.lu-metal{fill:var(--movira-metal);stroke:var(--movira-line);stroke-width:1.4}
+.lu-spring{fill:none;stroke:var(--movira-line);stroke-width:1.7;stroke-linejoin:round}
+.lu-glove{fill:var(--movira-glove);stroke:var(--movira-line);stroke-width:1.3}
+.lu-leg-o{stroke:var(--movira-line);stroke-width:9.5;stroke-linecap:round}
+.lu-leg{stroke:var(--movira-kardus);stroke-width:7;stroke-linecap:round}
+.lu-sandal{fill:var(--movira-sandal);stroke:var(--movira-line);stroke-width:1.5}
+.lu-tape{fill:var(--movira-tape);stroke:var(--movira-line);stroke-width:.9}
+.lu-pen{fill:var(--pen);stroke:var(--movira-line);stroke-width:1.2}
 .lu-lamp-yellow{fill:var(--lamp-yellow)} .lu-lamp-blue{fill:var(--lamp-blue)} .lu-lamp-pink{fill:var(--lamp-pink)} .lu-lamp-white{fill:#ffffff}
-.lu-lampring{fill:none;stroke:var(--lumo-line);stroke-width:1.8}
+.lu-lampring{fill:none;stroke:var(--movira-line);stroke-width:1.8}
 .lu-shine{fill:none;stroke:#ffffff;stroke-width:1.2;stroke-linecap:round;opacity:.85}
 .an-line{fill:none;stroke:var(--muted);stroke-width:.8}
 .an-dot{fill:var(--hl)}
 .an-text{fill:var(--ink);font-family:var(--body);font-weight:700}
 .an-sub{fill:var(--muted);font-family:var(--body);font-weight:600}
 @media (max-width:760px){
-  .lumo-grid{grid-template-columns:1fr}
+  .movira-grid{grid-template-columns:1fr}
   .expr{grid-template-columns:repeat(2,minmax(0,1fr))}
   dl.rows{grid-template-columns:1fr;gap:2px}
   dl.rows dd{margin-bottom:6px}
@@ -243,12 +243,13 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
 <div class="wrap">
   <header class="top">
     <span class="eyebrow">Tahap 4 · Visual · Mode Kelas (TV layar sentuh 1920×1080)</span>
-    <h1>Storyboard Lumo</h1>
+    <h1>Storyboard Movira</h1>
     <p class="lead">Sketsa layar untuk sesi materi 35 menit Pertemuan 1 (Berjalan &amp; Berlari) dan Pertemuan 2 (Melompat &amp; Meloncat), PJOK SD Fase A kelas 1–2. Dipakai untuk memeriksa alur di atas kertas sebelum video, suara AI, dan aplikasi dibuat, serta untuk validasi ahli media.</p>
     <div class="meta">
       <span class="pill">Status: disetujui 27 November 2026</span>
       <span class="pill">v1 · 27 November 2026</span>
       <span class="pill">Sketsa wireframe, bukan desain final</span>
+      <span class="pill">Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026</span>
     </div>
   </header>
 
@@ -256,7 +257,7 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
     <h2 id="h-dec">Keputusan pemilik (27 November 2026)</h2>
     <ol>
       <li><span class="ok">Dikonfirmasi:</span> definisi gerak sesuai buku/ATP sekolah. <b>Melompat</b> = tolakan 1 kaki, mendarat 2 kaki (jejak 1 → 2). <b>Meloncat</b> = tolakan 2 kaki, mendarat 2 kaki (jejak 2 → 2). Label <span class="tag DEF">DEF</span> di kartu hanya penanda teknis baris yang bergantung pada definisi ini.</li>
-      <li><span class="ok">Diputuskan:</span> instruksi untuk siswa <b>tanpa kata kanan/kiri</b>, karena siswa meniru video depan seperti cermin. Model guru memakai <b>pita merah</b> di pergelangan tangan dan pergelangan kaki pada sisi yang sama (sisi yang menghadap kamera, bergerak dari kiri ke kanan layar); <b>sudut samping</b> menjadi acuan utama. Lumo memakai <b>gelang lakban merah bergaris putih</b> di sisi yang sama. Baris yang sudah direvisi: P1-S06-L03, P1-S08-N03, P1-S09-L03 (label <span class="tag PITA">PITA</span>).</li>
+      <li><span class="ok">Diputuskan:</span> instruksi untuk siswa <b>tanpa kata kanan/kiri</b>, karena siswa meniru video depan seperti cermin. Model guru memakai <b>pita merah</b> di pergelangan tangan dan pergelangan kaki pada sisi yang sama (sisi yang menghadap kamera, bergerak dari kiri ke kanan layar); <b>sudut samping</b> menjadi acuan utama. Movira memakai <b>gelang lakban merah bergaris putih</b> di sisi yang sama. Baris yang sudah direvisi: P1-S06-L03, P1-S08-N03, P1-S09-L03 (label <span class="tag PITA">PITA</span>).</li>
     </ol>
   </section>
 
@@ -268,33 +269,33 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
         <li><span class="sw touch"></span><span><b>Tombol sentuh besar</b> (garis tebal oranye + titik sentuh). Target minimal ±160×160 px.</span></li>
         <li><span class="sw teacher"></span><span><b>Bilah guru</b> kecil di kanan atas, di luar jangkauan anak.</span></li>
         <li><span class="sw vid"></span><span><b>V-xx</b> = video rekaman guru (kotak bersilang).</span></li>
-        <li><span class="sw ani"></span><span><b>ANI-xx</b> = animasi Lumo (klip atau animasi di aplikasi).</span></li>
+        <li><span class="sw ani"></span><span><b>ANI-xx</b> = animasi Movira (klip atau animasi di aplikasi).</span></li>
         <li><span class="sw sub"></span><span><b>Pita subtitle</b> di bawah: baris narasi pertama scene.</span></li>
         <li><span class="sw big">Aa</span><span><b>Teks tebal</b> di sketsa = teks layar yang sungguh tampil.</span></li>
         <li><span class="sw note">aa</span><span><i>Teks miring abu</i> = catatan sketsa, tidak tampil di layar.</span></li>
-        <li><span class="sw pita"></span><span><b>Pita merah</b> di tangan/kaki model dan Lumo (pengganti kanan/kiri).</span></li>
+        <li><span class="sw pita"></span><span><b>Pita merah</b> di tangan/kaki model dan Movira (pengganti kanan/kiri).</span></li>
       </ul>
     </section>
     <section class="panel notes" aria-labelledby="h-notes">
       <h2 id="h-notes">Catatan untuk pemeriksa</h2>
       <ul>
         <li>Waktu tiap scene (mm:ss–mm:ss) dihitung dari durasi storyboard; total tiap pertemuan 35:00.</li>
-        <li>Label scene: <span class="tag UPS">UPS</span> Lumo memperagakan gerak salah · <span class="tag CABANG">CABANG</span> baris diputar sesuai jawaban benar/belum tepat · <span class="tag DEF">DEF</span> bergantung definisi lompat/loncat · <span class="tag PITA">PITA</span> memakai penanda pita.</li>
+        <li>Label scene: <span class="tag UPS">UPS</span> Movira memperagakan gerak salah · <span class="tag CABANG">CABANG</span> baris diputar sesuai jawaban benar/belum tepat · <span class="tag DEF">DEF</span> bergantung definisi lompat/loncat · <span class="tag PITA">PITA</span> memakai penanda pita.</li>
         <li>Ucapan dikutip ringkas dari naskah (ID baris dicantumkan); daftar lengkap tetap di naskah 03-materi.</li>
         <li>Storyboard P2 mengikuti storyboard ringkas di naskah bagian C.1.</li>
-        <li><b>P2-S10 (tiru melompat di tempat):</b> tanpa klip video guru. Keputusan pemilik: cukup animasi Lumo (ANI-21), lalu guru memperagakan langsung di kelas. Ditandai <span class="tag GAP">GURU LANGSUNG</span>.</li>
+        <li><b>P2-S10 (tiru melompat di tempat):</b> tanpa klip video guru. Keputusan pemilik: cukup animasi Movira (ANI-21), lalu guru memperagakan langsung di kelas. Ditandai <span class="tag GAP">GURU LANGSUNG</span>.</li>
       </ul>
     </section>
   </div>
 
-  <section class="panel" aria-labelledby="h-lumo">
-    <div class="sumhead"><h2 id="h-lumo">Lumo, sketsa karakter</h2><p class="small">Rancangan orisinal sesuai lembar karakter 05-video-audio (bagian 3). Arah awal, belum dikunci.</p></div>
-    <div class="lumo-grid">
-      <figure class="lumo-anat" style="margin:0">
-        <svg id="lumo-anat" viewBox="0 0 480 250" role="img" aria-label="Sketsa anatomi Lumo: robot dari kaleng biskuit bulat berwarna ungu terung dengan tutup kaleng miring sebagai dahi, wajah krem, dua mata dari tutup botol berbeda ukuran, mulut kisi pengeras suara, antena per dengan tutup pulpen merah, lampu dada dari tutup toples, lengan per dengan siku bulat dan sarung tangan karet tiga jari, kaki gulungan kardus dengan lutut bulat dan telapak sandal jepit hijau limau, serta gelang lakban merah bergaris putih di satu pergelangan tangan dan satu pergelangan kaki pada sisi yang sama."></svg>
+  <section class="panel" aria-labelledby="h-movira">
+    <div class="sumhead"><h2 id="h-movira">Movira, sketsa karakter</h2><p class="small">Rancangan orisinal sesuai lembar karakter 05-video-audio (bagian 3). Arah awal, belum dikunci.</p></div>
+    <div class="movira-grid">
+      <figure class="movira-anat" style="margin:0">
+        <svg id="movira-anat" viewBox="0 0 480 250" role="img" aria-label="Sketsa anatomi Movira: robot dari kaleng biskuit bulat berwarna ungu terung dengan tutup kaleng miring sebagai dahi, wajah krem, dua mata dari tutup botol berbeda ukuran, mulut kisi pengeras suara, antena per dengan tutup pulpen merah, lampu dada dari tutup toples, lengan per dengan siku bulat dan sarung tangan karet tiga jari, kaki gulungan kardus dengan lutut bulat dan telapak sandal jepit hijau limau, serta gelang lakban merah bergaris putih di satu pergelangan tangan dan satu pergelangan kaki pada sisi yang sama."></svg>
       </figure>
       <div style="display:grid;gap:10px;min-width:0">
-        <div class="expr" id="lumo-expr"></div>
+        <div class="expr" id="movira-expr"></div>
         <p class="small">Lampu dada hanya tambahan; emosi selalu dibaca dari wajah dan pose (ramah buta warna). Siku dan lutut sengaja besar agar "lengan menekuk" vs "lengan kaku" dan "mendarat lutut menekuk" terbaca di TV dari 5–8 m. Mata kiri (dilihat penonton) dibuat lebih besar.</p>
       </div>
     </div>
@@ -311,8 +312,8 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
   </section>
 
   <footer>
-    <p>Sumber: desain instruksional 02-desain (bagian 4, 7.2, 7.4, 8, 9), naskah narasi Lumo, teks layar &amp; kartu langkah (03-materi), rencana animasi Lumo dan shot list rekaman guru (05-video-audio).</p>
-    <p>Dibuat dengan bantuan AI (agent desainer-visual). Sketsa digambar dengan SVG di halaman ini; tidak memakai gambar AI, Canva, atau aset stok. Tokoh Lumo adalah rancangan orisinal; cek kemiripan dengan karakter lain belum dilakukan.</p>
+    <p>Sumber: desain instruksional 02-desain (bagian 4, 7.2, 7.4, 8, 9), naskah narasi Movira, teks layar &amp; kartu langkah (03-materi), rencana animasi Movira dan shot list rekaman guru (05-video-audio).</p>
+    <p>Dibuat dengan bantuan AI (agent desainer-visual). Sketsa digambar dengan SVG di halaman ini; tidak memakai gambar AI, Canva, atau aset stok. Tokoh Movira adalah rancangan orisinal; cek kemiripan dengan karakter lain belum dilakukan.</p>
   </footer>
 </div>
 
@@ -338,7 +339,7 @@ function ribbon(g,x,y,w,h,rot){
   return r;
 }
 
-/* ---------- Komponen: LUMO ---------- */
+/* ---------- Komponen: MOVIRA ---------- */
 /* Koordinat lokal: telapak di y=0, ke atas negatif. Tinggi total ±112. */
 var ARMS={
   diri:   [[-8,14],[-10,28],[8,14],[10,28]],
@@ -358,7 +359,7 @@ function coil(g,a,b,n,amp){
   for(var i=1;i<n*2;i++){var t=i/(n*2),s=(i%2?1:-1)*amp;p.push([a[0]+dx*t+nx*s,a[1]+dy*t+ny*s]);}
   p.push(b);S("polyline",{points:pts(p)},g,"lu-spring");
 }
-function lumo(parent,x,y,sc,expr,pose,opt){
+function movira(parent,x,y,sc,expr,pose,opt){
   opt=opt||{};
   var outer=G(parent,"translate("+x+","+y+") scale("+sc+")");
   var g=G(outer,opt.tilt?"rotate("+opt.tilt+",0,-30)":null);
@@ -408,7 +409,7 @@ function lumo(parent,x,y,sc,expr,pose,opt){
   // antena per + tutup pulpen
   coil(g,[8,-92],[12,-108],3,2.4);
   S("rect",{x:9,y:-116,width:6,height:9,rx:2.5},g,"lu-pen");
-  // lengan per, siku tutup botol, sarung tangan 3 jari, gelang di lengan kanan Lumo (kanan penonton)
+  // lengan per, siku tutup botol, sarung tangan 3 jari, gelang di lengan kanan Movira (kanan penonton)
   var ar=ARMS[pose]||ARMS.diri;
   [[-30,-64,0],[30,-64,2]].forEach(function(sh,i){
     var e=[sh[0]+ar[sh[2]][0],sh[1]+ar[sh[2]][1]],h=[sh[0]+ar[sh[2]+1][0],sh[1]+ar[sh[2]+1][1]];
@@ -506,7 +507,7 @@ function jejakCard(g,x,y,w,h,kind,isBtn){
   T(g,x+w/2,y+h-5,kind==="12"?"1 → 2":"2 → 2","sk-big",Math.min(13,h*0.24));
 }
 /* Jempol realistis: kepalan tangan tampak samping, 4 jari terlipat bertumpuk, ibu jari tegak dengan kuku, manset di pergelangan. rot 0 = ke atas, 90 = ke samping, 180 = ke bawah. */
-/* Jempol 3D (gaya emoji 3D): gradasi kulit, kilap, bayangan lembut. Lumo dan layar tetap gaya datar. */
+/* Jempol 3D (gaya emoji 3D): gradasi kulit, kilap, bayangan lembut. Movira dan layar tetap gaya datar. */
 function thumb(g,cx,cy,rot,s){s=s||1;var w=G(g,"translate("+cx+","+cy+")");w.setAttribute("filter","url(#th-shadow)");var t=G(w,"rotate("+rot+") scale("+s+")");
   S("rect",{x:7,y:-1.5,width:6.5,height:16,rx:2},t,"th-cuff");
   P(t,"M-3,-2.5 L7.5,-2.5 Q9.5,-2.5 9.5,0 L9.5,13 Q9.5,15.5 7,15.5 L-3,15.5 Z","th-hand");
@@ -545,17 +546,17 @@ function chrome(g,sc){
   if(sc.points){pointsStrip(g);}
   if(sc.timer){timer(g,sc.timerBig?250:296,sc.timerBig?40:36,sc.timerBig?18:14,sc.timer);}
 }
-function lumoCorner(g,expr,pose,code,opt){lumo(g,26,57,0.4,expr,pose,opt);if(code){chip(g,48,46,code,"a");}}
+function moviraCorner(g,expr,pose,code,opt){movira(g,26,57,0.4,expr,pose,opt);if(code){chip(g,48,46,code,"a");}}
 
 /* ---------- Tata letak per jenis layar ---------- */
 var L={
- sinyal:function(g,sc){T(g,160,46,"1 · 2 · 3","sk-big",28);lumo(g,160,178,0.8,"senang","angkat",{glow:1});arrow(g,"M214,150 L214,112 M209,118 L214,112 L219,118");T(g,222,134,"muncul dari bawah","sk-note",6.5,"start");chip(g,98,140,"ANI-01","a");},
- salam:function(g,sc){P(g,"M175,128 q12,-6 24,0 t24,0 t24,0 t24,0 t24,0 t24,0","sk-soft");P(g,"M200,128 q30,-34 70,-4","sk-soft");T(g,262,118,"latar: pantai Pulau Gerak","sk-note",6.5,"middle");T(g,110,40,"Halo!","sk-big",24);lumo(g,110,164,0.8,"senang","lambai");chip(g,150,140,sc.media[0].split(" ")[0],"a");if(sc.p&&sc.p.walk){smallFig(g,236,160,24,"walk");smallFig(g,276,160,24,"run");T(g,256,103,"lalu berjalan & berlari benar","sk-note",6.5);}},
- aturan:function(g,sc){lumoCorner(g,"senang","tunjuk","ANI-03");var words=["Lihat","Dengar","Tenang","Antre"],fns=[eyeIcon,earIcon,shhIcon,queueIcon];for(var i=0;i<4;i++){var x=13+i*76;btn(g,x,72,66,86);fns[i](g,x+33,104);T(g,x+33,148,words[i],"sk-big",13);if(sc.p&&sc.p.pulse===i){S("rect",{x:x-4,y:68,width:74,height:94,rx:8},g,"sk-hl");T(g,x+33,64.5,"berdenyut","sk-note",6.5);}}},
- tim:function(g,sc){lumoCorner(g,"senang","diri","ANI-04");for(var i=0;i<5;i++){var x=12+i*61;btn(g,x,70,54,90);teamIcon(g,x+27,92,i,11);T(g,x+27,128,String(i+1),"sk-big",20);for(var k=0;k<3;k++){star(g,x+15+k*12,148,4.5,false);}}T(g,160,42,"guru menyentuh ikon tim = +1 bintang","sk-note",7);},
- misi:function(g,sc){lumoCorner(g,"penasaran","tunjuk",sc.media[0].split(" ")[0],{glow:0});T(g,160,44,sc.text,"sk-big",22);P(g,"M24,150 C10,110 40,72 110,74 C160,64 230,70 280,84 C312,96 312,140 288,154 C230,168 70,166 24,150 Z","sk-panel");var names=["Jalan","Lari","Lompat","Loncat","Variasi","Kombinasi"],pos=[[60,108],[105,132],[150,102],[195,130],[238,104],[272,134]];var p=sc.p||{};pos.forEach(function(q,i){var st=(p.lit||[]).indexOf(i)>=0?"lit":((p.blink||[]).indexOf(i)>=0?"blink":"off");gear(g,q[0],q[1],12,st);T(g,q[0],q[1]+(i%2?24:-17),names[i],"sk-note",6.5);if(st==="blink"){tap(g,q[0]+14,q[1]-12);}});},
- jeda:function(g,sc){media(g,24,20,200,140,"ANI-06 = V-08","a","video 90 dtk + musik");lumo(g,124,150,0.92,"senang","angkat");T(g,270,96,"siswa berdiri,","sk-note",7);T(g,270,106,"bergerak di tempat","sk-note",7);T(g,270,126,"tepuk · lutut ·","sk-note",6.5);T(g,270,135,"lengan · jinjit","sk-note",6.5);},
- ingat:function(g,sc){lumoCorner(g,"penasaran","dagu",sc.media[0]);T(g,160,46,"?","sk-big",30);var pics=sc.p.pics;for(var i=0;i<2;i++){var x=i?168:34;btn(g,x,70,118,88);T(g,x+59,152,pics[i][1],"sk-note",6.5);}
+ sinyal:function(g,sc){T(g,160,46,"1 · 2 · 3","sk-big",28);movira(g,160,178,0.8,"senang","angkat",{glow:1});arrow(g,"M214,150 L214,112 M209,118 L214,112 L219,118");T(g,222,134,"muncul dari bawah","sk-note",6.5,"start");chip(g,98,140,"ANI-01","a");},
+ salam:function(g,sc){P(g,"M175,128 q12,-6 24,0 t24,0 t24,0 t24,0 t24,0 t24,0","sk-soft");P(g,"M200,128 q30,-34 70,-4","sk-soft");T(g,262,118,"latar: pantai Pulau Gerak","sk-note",6.5,"middle");T(g,110,40,"Halo!","sk-big",24);movira(g,110,164,0.8,"senang","lambai");chip(g,150,140,sc.media[0].split(" ")[0],"a");if(sc.p&&sc.p.walk){smallFig(g,236,160,24,"walk");smallFig(g,276,160,24,"run");T(g,256,103,"lalu berjalan & berlari benar","sk-note",6.5);}},
+ aturan:function(g,sc){moviraCorner(g,"senang","tunjuk","ANI-03");var words=["Lihat","Dengar","Tenang","Antre"],fns=[eyeIcon,earIcon,shhIcon,queueIcon];for(var i=0;i<4;i++){var x=13+i*76;btn(g,x,72,66,86);fns[i](g,x+33,104);T(g,x+33,148,words[i],"sk-big",13);if(sc.p&&sc.p.pulse===i){S("rect",{x:x-4,y:68,width:74,height:94,rx:8},g,"sk-hl");T(g,x+33,64.5,"berdenyut","sk-note",6.5);}}},
+ tim:function(g,sc){moviraCorner(g,"senang","diri","ANI-04");for(var i=0;i<5;i++){var x=12+i*61;btn(g,x,70,54,90);teamIcon(g,x+27,92,i,11);T(g,x+27,128,String(i+1),"sk-big",20);for(var k=0;k<3;k++){star(g,x+15+k*12,148,4.5,false);}}T(g,160,42,"guru menyentuh ikon tim = +1 bintang","sk-note",7);},
+ misi:function(g,sc){moviraCorner(g,"penasaran","tunjuk",sc.media[0].split(" ")[0],{glow:0});T(g,160,44,sc.text,"sk-big",22);P(g,"M24,150 C10,110 40,72 110,74 C160,64 230,70 280,84 C312,96 312,140 288,154 C230,168 70,166 24,150 Z","sk-panel");var names=["Jalan","Lari","Lompat","Loncat","Variasi","Kombinasi"],pos=[[60,108],[105,132],[150,102],[195,130],[238,104],[272,134]];var p=sc.p||{};pos.forEach(function(q,i){var st=(p.lit||[]).indexOf(i)>=0?"lit":((p.blink||[]).indexOf(i)>=0?"blink":"off");gear(g,q[0],q[1],12,st);T(g,q[0],q[1]+(i%2?24:-17),names[i],"sk-note",6.5);if(st==="blink"){tap(g,q[0]+14,q[1]-12);}});},
+ jeda:function(g,sc){media(g,24,20,200,140,"ANI-06 = V-08","a","video 90 dtk + musik");movira(g,124,150,0.92,"senang","angkat");T(g,270,96,"siswa berdiri,","sk-note",7);T(g,270,106,"bergerak di tempat","sk-note",7);T(g,270,126,"tepuk · lutut ·","sk-note",6.5);T(g,270,135,"lengan · jinjit","sk-note",6.5);},
+ ingat:function(g,sc){moviraCorner(g,"penasaran","dagu",sc.media[0]);T(g,160,46,"?","sk-big",30);var pics=sc.p.pics;for(var i=0;i<2;i++){var x=i?168:34;btn(g,x,70,118,88);T(g,x+59,152,pics[i][1],"sk-note",6.5);}
    if(sc.pn===1){smallFig(g,93,136,46,"walk");S("rect",{x:76,y:104,width:10,height:13,rx:2},g,"sk-line");smallFig(g,210,136,44,"run");smallFig(g,250,136,40,"run");}
    else{S("ellipse",{cx:93,cy:124,rx:34,ry:9},g,"sk-water");P(g,"M40,136 L146,136","sk-soft");S("ellipse",{cx:227,cy:128,rx:34,ry:8},g,"sk-water");S("ellipse",{cx:227,cy:116,rx:14,ry:9},g,"sk-panel");S("circle",{cx:221,cy:107,r:3},g,"sk-panel");S("circle",{cx:233,cy:107,r:3},g,"sk-panel");}},
  video:function(g,sc){var p=sc.p;media(g,10,20,212,142,sc.media[0].split(" ")[0],"v",p.note);T(g,18,46,sc.text,"sk-big",18,"start");fig(g,116,146,84,p.fig);
@@ -564,36 +565,36 @@ var L={
    if(p.feet){jejakCard(g,234,104,80,52,p.feet,false);T(g,274,98,"grafis muncul setelah mendarat","sk-note",6);}
    else{T(g,270,78,"samping (acuan utama)","sk-note",6.5);T(g,270,88,"→ depan → 0,5×","sk-note",6.5);}
    T(g,270,30,"Ulang · Lambat · Sudut","sk-note",6.5);},
- kartu:function(g,sc){lumoCorner(g,"senang","tunjuk",null);T(g,160,40,"sentuh kartu → Lumo membaca + klip 3 dtk","sk-note",7);sc.p.cards.forEach(function(c,i){var x=14+i*100;btn(g,x,66,92,96);S("circle",{cx:x+14,cy:80,r:10},g,"sk-panel");T(g,x+14,84.5,String(i+1),"sk-big",13);fig(g,x+50,138,c[1]==="foot"?50:60,c[1]);T(g,x+46,156,c[0],"sk-big",c[0].length>6?11:13);T(g,x+86,76,c[2],"sk-note",5.8,"end");});if(sc.p.pitaNote){T(g,160,52,sc.p.pitaNote,"sk-note",6.5);}},
- tiru:function(g,sc){var p=sc.p;media(g,28,20,196,142,p.code,p.gap?"o":"v",p.note);fig(g,126,150,96,p.fig);lumo(g,276,160,0.48,p.lexpr,p.lpose,{tilt:p.tilt||0,legs:p.legs});chip(g,250,96,p.ani,"a");if(p.gap){T(g,126,90,"tanpa video: guru memperagakan di depan kelas","sk-note",7);}},
- keping:function(g,sc){T(g,160,40,sc.text.replace(" ✓",""),"sk-big",22,"end",{dx:-6});P(g,"M166,30 l6,7 l12,-15","sk-arrow");lumo(g,160,164,0.86,"bangga","pinggang",{glow:1,lamp:"yellow"});gear(g,250,74,11,"lit");arrow(g,"M238,82 Q200,100 172,124");T(g,256,94,"kepingan terbang","sk-note",6.5,"start");T(g,256,103,"masuk ke dada","sk-note",6.5,"start");chip(g,96,140,sc.media[0].split(" ")[0],"a");},
- tubuh:function(g,sc){lumo(g,160,176,1.28,"penasaran","diri");var z=[[146,150,20,"kaki"],[175,154,10,"lutut"],[110,118,14,"lengan"]];z.forEach(function(q){S("circle",{cx:q[0],cy:q[1],r:q[2]},g,"sk-hl");tap(g,q[0]+q[2]-2,q[1]-q[2]+2);});T(g,78,118,"lengan","sk-note",7,"end");T(g,120,160,"kaki","sk-note",7,"end");T(g,192,160,"lutut","sk-note",7,"start");T(g,248,110,"Lumo besar =","sk-note",7);T(g,248,120,"area sentuh","sk-note",7);chip(g,232,130,"ANI-11","a");},
- gm1:function(g,sc){lumoCorner(g,"penasaran","tunjuk","ANI-12");media(g,96,20,120,40,"V-11","v","siluet 5 dtk");smallFig(g,156,56,30,"run");var c=sc.p.choices;var w=c.length===3?88:120,gap=c.length===3?12:22,x0=(320-(w*c.length+gap*(c.length-1)))/2;c.forEach(function(ch,i){var x=x0+i*(w+gap);btn(g,x,68,w,92,i===2);smallFig(g,x+w/2,136,44,ch[1]);T(g,x+w/2,154,ch[0],"sk-big",12);});if(c.length===3){T(g,x0+2*(w+gap)+w/2,64.5,"butir 3–4","sk-note",6.5);}},
- gm2:function(g,sc){media(g,70,20,180,80,"ANI-13a–d","a","Lumo memperagakan");lumo(g,160,96,0.62,"senang","kaku",{});T(g,230,48,"lengan","sk-note",6.5);T(g,230,56,"lurus kaku","sk-note",6.5);arrow(g,"M222,52 L186,62");S("rect",{x:40,y:106,width:110,height:54,rx:6},g,"sk-ok");tap(g,143,113);thumb(g,70,136,0,0.95);T(g,112,140,"Benar","sk-big",14);S("rect",{x:170,y:106,width:110,height:54,rx:6},g,"sk-ups");tap(g,273,113);S("circle",{cx:198,cy:133,r:11},g,"sk-panel");S("circle",{cx:194,cy:130,r:1.4},g,"sk-fill");S("circle",{cx:202,cy:130,r:1.4},g,"sk-fill");P(g,"M193,138 q3,-3 5,0 t5,0","sk-line");T(g,244,140,"Ups","sk-big",14);T(g,30,40,"kelas: berdiri = Benar","sk-note",6.5,"start");T(g,30,49,"jongkok = Ups","sk-note",6.5,"start");},
- pos:function(g,sc){lumoCorner(g,"senang","tunjuk","ANI-15");S("rect",{x:16,y:66,width:288,height:96,rx:10},g,"sk-panel");S("ellipse",{cx:160,cy:114,rx:110,ry:36},g,"sk-soft");var q=[[70,88],[160,78],[250,88],[230,146],[90,146]];q.forEach(function(c,i){btn(g,c[0]-22,c[1]-14,44,30);T(g,c[0],c[1]+6,String(i+1),"sk-big",16);T(g,c[0],c[1]+(i>2?25:-17),sc.p.posts[i],"sk-note",6);teamIcon(g,c[0]-28,c[1]+12,i,5);});arrow(g,"M100,84 L128,80 M122,76 L128,80 L122,84");arrow(g,"M190,80 L218,84 M212,80 L218,84 L212,88");arrow(g,"M262,108 L248,128 M247,121 L248,128 L254,125");arrow(g,"M200,152 L122,152 M128,148 L122,152 L128,156");T(g,160,118,"rotasi searah jarum jam","sk-note",6.5);T(g,200,44,"nama pos dibacakan, tidak ditulis","sk-note",6.5);},
- level:function(g,sc){lumoCorner(g,"senang","jempol","ANI-15");sc.p.clips.forEach(function(c,i){var x=14+i*100;btn(g,x,66,92,96);media(g,x+8,74,76,46,sc.p.codes[i],"v");T(g,x+46,128,c,"sk-note",6.5);for(var k=0;k<=i;k++){star(g,x+46-(i*7)+k*14,146,6.5,true);}});T(g,170,44,"sentuh level → klip 5 dtk","sk-note",7);},
- aman:function(g,sc){lumoCorner(g,"senang","diri","ANI-16");T(g,160,46,"Aman","sk-big",22);var ic=sc.p.icons;for(var i=0;i<3;i++){var x=20+i*98;btn(g,x,70,86,88);var cx=x+43;
+ kartu:function(g,sc){moviraCorner(g,"senang","tunjuk",null);T(g,160,40,"sentuh kartu → Movira membaca + klip 3 dtk","sk-note",7);sc.p.cards.forEach(function(c,i){var x=14+i*100;btn(g,x,66,92,96);S("circle",{cx:x+14,cy:80,r:10},g,"sk-panel");T(g,x+14,84.5,String(i+1),"sk-big",13);fig(g,x+50,138,c[1]==="foot"?50:60,c[1]);T(g,x+46,156,c[0],"sk-big",c[0].length>6?11:13);T(g,x+86,76,c[2],"sk-note",5.8,"end");});if(sc.p.pitaNote){T(g,160,52,sc.p.pitaNote,"sk-note",6.5);}},
+ tiru:function(g,sc){var p=sc.p;media(g,28,20,196,142,p.code,p.gap?"o":"v",p.note);fig(g,126,150,96,p.fig);movira(g,276,160,0.48,p.lexpr,p.lpose,{tilt:p.tilt||0,legs:p.legs});chip(g,250,96,p.ani,"a");if(p.gap){T(g,126,90,"tanpa video: guru memperagakan di depan kelas","sk-note",7);}},
+ keping:function(g,sc){T(g,160,40,sc.text.replace(" ✓",""),"sk-big",22,"end",{dx:-6});P(g,"M166,30 l6,7 l12,-15","sk-arrow");movira(g,160,164,0.86,"bangga","pinggang",{glow:1,lamp:"yellow"});gear(g,250,74,11,"lit");arrow(g,"M238,82 Q200,100 172,124");T(g,256,94,"kepingan terbang","sk-note",6.5,"start");T(g,256,103,"masuk ke dada","sk-note",6.5,"start");chip(g,96,140,sc.media[0].split(" ")[0],"a");},
+ tubuh:function(g,sc){movira(g,160,176,1.28,"penasaran","diri");var z=[[146,150,20,"kaki"],[175,154,10,"lutut"],[110,118,14,"lengan"]];z.forEach(function(q){S("circle",{cx:q[0],cy:q[1],r:q[2]},g,"sk-hl");tap(g,q[0]+q[2]-2,q[1]-q[2]+2);});T(g,78,118,"lengan","sk-note",7,"end");T(g,120,160,"kaki","sk-note",7,"end");T(g,192,160,"lutut","sk-note",7,"start");T(g,248,110,"Movira besar =","sk-note",7);T(g,248,120,"area sentuh","sk-note",7);chip(g,232,130,"ANI-11","a");},
+ gm1:function(g,sc){moviraCorner(g,"penasaran","tunjuk","ANI-12");media(g,96,20,120,40,"V-11","v","siluet 5 dtk");smallFig(g,156,56,30,"run");var c=sc.p.choices;var w=c.length===3?88:120,gap=c.length===3?12:22,x0=(320-(w*c.length+gap*(c.length-1)))/2;c.forEach(function(ch,i){var x=x0+i*(w+gap);btn(g,x,68,w,92,i===2);smallFig(g,x+w/2,136,44,ch[1]);T(g,x+w/2,154,ch[0],"sk-big",12);});if(c.length===3){T(g,x0+2*(w+gap)+w/2,64.5,"butir 3–4","sk-note",6.5);}},
+ gm2:function(g,sc){media(g,70,20,180,80,"ANI-13a–d","a","Movira memperagakan");movira(g,160,96,0.62,"senang","kaku",{});T(g,230,48,"lengan","sk-note",6.5);T(g,230,56,"lurus kaku","sk-note",6.5);arrow(g,"M222,52 L186,62");S("rect",{x:40,y:106,width:110,height:54,rx:6},g,"sk-ok");tap(g,143,113);thumb(g,70,136,0,0.95);T(g,112,140,"Benar","sk-big",14);S("rect",{x:170,y:106,width:110,height:54,rx:6},g,"sk-ups");tap(g,273,113);S("circle",{cx:198,cy:133,r:11},g,"sk-panel");S("circle",{cx:194,cy:130,r:1.4},g,"sk-fill");S("circle",{cx:202,cy:130,r:1.4},g,"sk-fill");P(g,"M193,138 q3,-3 5,0 t5,0","sk-line");T(g,244,140,"Ups","sk-big",14);T(g,30,40,"kelas: berdiri = Benar","sk-note",6.5,"start");T(g,30,49,"jongkok = Ups","sk-note",6.5,"start");},
+ pos:function(g,sc){moviraCorner(g,"senang","tunjuk","ANI-15");S("rect",{x:16,y:66,width:288,height:96,rx:10},g,"sk-panel");S("ellipse",{cx:160,cy:114,rx:110,ry:36},g,"sk-soft");var q=[[70,88],[160,78],[250,88],[230,146],[90,146]];q.forEach(function(c,i){btn(g,c[0]-22,c[1]-14,44,30);T(g,c[0],c[1]+6,String(i+1),"sk-big",16);T(g,c[0],c[1]+(i>2?25:-17),sc.p.posts[i],"sk-note",6);teamIcon(g,c[0]-28,c[1]+12,i,5);});arrow(g,"M100,84 L128,80 M122,76 L128,80 L122,84");arrow(g,"M190,80 L218,84 M212,80 L218,84 L212,88");arrow(g,"M262,108 L248,128 M247,121 L248,128 L254,125");arrow(g,"M200,152 L122,152 M128,148 L122,152 L128,156");T(g,160,118,"rotasi searah jarum jam","sk-note",6.5);T(g,200,44,"nama pos dibacakan, tidak ditulis","sk-note",6.5);},
+ level:function(g,sc){moviraCorner(g,"senang","jempol","ANI-15");sc.p.clips.forEach(function(c,i){var x=14+i*100;btn(g,x,66,92,96);media(g,x+8,74,76,46,sc.p.codes[i],"v");T(g,x+46,128,c,"sk-note",6.5);for(var k=0;k<=i;k++){star(g,x+46-(i*7)+k*14,146,6.5,true);}});T(g,170,44,"sentuh level → klip 5 dtk","sk-note",7);},
+ aman:function(g,sc){moviraCorner(g,"senang","diri","ANI-16");T(g,160,46,"Aman","sk-big",22);var ic=sc.p.icons;for(var i=0;i<3;i++){var x=20+i*98;btn(g,x,70,86,88);var cx=x+43;
    if(ic[i]==="jarak"){smallFig(g,cx-20,140,40,"stand");smallFig(g,cx+20,140,40,"stand");arrow(g,"M"+(cx-10)+",112 L"+(cx+10)+",112 M"+(cx-5)+",108 L"+(cx-10)+",112 L"+(cx-5)+",116 M"+(cx+5)+",108 L"+(cx+10)+",112 L"+(cx+5)+",116");}
    else if(ic[i]==="mata"){smallFig(g,cx,140,48,"run");eyeIcon(g,cx+26,92);}
    else if(ic[i]==="antre"){S("line",{x1:cx-30,y1:142,x2:cx+30,y2:142},g,"sk-line");smallFig(g,cx-14,140,40,"stand");smallFig(g,cx+18,132,36,"air");}
    else if(ic[i]==="mendarat"){smallFig(g,cx,140,52,"land");S("circle",{cx:cx+5,cy:124,r:7},g,"sk-hl");}
    else{whistleIcon(g,cx-14,98);smallFig(g,cx+16,140,44,"stand");}}},
- tutup:function(g,sc){lumoCorner(g,"bangga","jempol","ANI-17",{glow:1,lamp:"yellow"});for(var i=0;i<6;i++){gear(g,108+i*24,34,9,i<sc.p.lit?"lit":"off");}T(g,262,40,sc.text,"sk-big",18);T(g,168,56,"kepingan menyala dari 6","sk-note",6.5);[[0,"paham","sk-okc"],[90,"sedikit","sk-warnc"],[180,"belum","sk-upsc"]].forEach(function(t,i){var x=26+i*96;btn(g,x,70,84,88);S("circle",{cx:x+42,cy:110,r:24},g,t[2]);thumb(g,x+41,110,t[0],0.95);T(g,x+42,150,t[1],"sk-note",7);});T(g,160,64.5,"hitungan cepat jempol (opsional)","sk-note",6.5);},
- transisi:function(g,sc){lumoCorner(g,"senang","lambai","ANI-17");for(var i=0;i<5;i++){var x=40+i*60;teamIcon(g,x,76,i,8);for(var k=0;k<3;k++){smallFig(g,x,112+k*18,16,"stand");}}T(g,160,40,"baris per tim, musik pendek","sk-note",7);},
- jejak:function(g,sc){lumoCorner(g,"senang","tunjuk","ANI-24");jejakCard(g,28,70,124,88,"12",true);jejakCard(g,168,70,124,88,"22",true);T(g,90,66,"bingkai bulat","sk-note",6.5);T(g,230,66,"bingkai persegi","sk-note",6.5);},
- gm4:function(g,sc){lumoCorner(g,"penasaran","dagu","ANI-25");media(g,96,18,128,44,"V-03 / V-04","v","klip 5 dtk");smallFig(g,160,58,32,"hop1");jejakCard(g,28,82,118,76,"12",true);jejakCard(g,174,82,118,76,"22",true);arrow(g,"M160,64 Q120,70 96,80");T(g,160,76,"seret klip ke jejak","sk-note",6.5);},
- gm3:function(g,sc){lumoCorner(g,"senang","tunjuk","ANI-25");T(g,172,44,"Susun langkah meloncat (GM3-1)","sk-note",7);for(var i=0;i<3;i++){var x=40+i*86;S("rect",{x:x,y:64,width:70,height:40,rx:5},g,"sk-btn-dash");T(g,x+35,91,String(i+1),"sk-big",20);}sc.p.cards.forEach(function(c,i){var x=40+i*86;btn(g,x,112,70,50);smallFig(g,x+22,154,36,c[1]);T(g,x+48,140,c[0],"sk-big",9);});arrow(g,"M146,118 Q124,108 92,104");}
+ tutup:function(g,sc){moviraCorner(g,"bangga","jempol","ANI-17",{glow:1,lamp:"yellow"});for(var i=0;i<6;i++){gear(g,108+i*24,34,9,i<sc.p.lit?"lit":"off");}T(g,262,40,sc.text,"sk-big",18);T(g,168,56,"kepingan menyala dari 6","sk-note",6.5);[[0,"paham","sk-okc"],[90,"sedikit","sk-warnc"],[180,"belum","sk-upsc"]].forEach(function(t,i){var x=26+i*96;btn(g,x,70,84,88);S("circle",{cx:x+42,cy:110,r:24},g,t[2]);thumb(g,x+41,110,t[0],0.95);T(g,x+42,150,t[1],"sk-note",7);});T(g,160,64.5,"hitungan cepat jempol (opsional)","sk-note",6.5);},
+ transisi:function(g,sc){moviraCorner(g,"senang","lambai","ANI-17");for(var i=0;i<5;i++){var x=40+i*60;teamIcon(g,x,76,i,8);for(var k=0;k<3;k++){smallFig(g,x,112+k*18,16,"stand");}}T(g,160,40,"baris per tim, musik pendek","sk-note",7);},
+ jejak:function(g,sc){moviraCorner(g,"senang","tunjuk","ANI-24");jejakCard(g,28,70,124,88,"12",true);jejakCard(g,168,70,124,88,"22",true);T(g,90,66,"bingkai bulat","sk-note",6.5);T(g,230,66,"bingkai persegi","sk-note",6.5);},
+ gm4:function(g,sc){moviraCorner(g,"penasaran","dagu","ANI-25");media(g,96,18,128,44,"V-03 / V-04","v","klip 5 dtk");smallFig(g,160,58,32,"hop1");jejakCard(g,28,82,118,76,"12",true);jejakCard(g,174,82,118,76,"22",true);arrow(g,"M160,64 Q120,70 96,80");T(g,160,76,"seret klip ke jejak","sk-note",6.5);},
+ gm3:function(g,sc){moviraCorner(g,"senang","tunjuk","ANI-25");T(g,172,44,"Susun langkah meloncat (GM3-1)","sk-note",7);for(var i=0;i<3;i++){var x=40+i*86;S("rect",{x:x,y:64,width:70,height:40,rx:5},g,"sk-btn-dash");T(g,x+35,91,String(i+1),"sk-big",20);}sc.p.cards.forEach(function(c,i){var x=40+i*86;btn(g,x,112,70,50);smallFig(g,x+22,154,36,c[1]);T(g,x+48,140,c[0],"sk-big",9);});arrow(g,"M146,118 Q124,108 92,104");}
 };
 
 /* ---------- Data scene ---------- */
-var STD_ALT_SIN="Lumo muncul dari bawah layar dengan lampu dada berkedip; angka satu, dua, tiga muncul bergantian.";
+var STD_ALT_SIN="Movira muncul dari bawah layar dengan lampu dada berkedip; angka satu, dua, tiga muncul bergantian.";
 var P1=[
  {scr:"K-SIN",name:"Sinyal Perhatian",dur:30,lay:"sinyal",text:"1 · 2 · 3",media:["ANI-01","A-SIN bunyi 3 nada"],guru:"Sinyal",
   lines:[["P1-S01-L01","Satu, dua, tiga... mata ke layar!"],["P1-S01-R01","Satu, dua... siap!"],["P1-S01-L02","Wah, kalian siap! Bip-bip!"]],
   act:"Guru menyentuh tombol Sinyal. Siswa menjawab \"Satu, dua... siap!\", diam, melihat layar.",inter:"Tombol Sinyal di bilah guru (bisa dipanggil kapan saja). Tidak ada sentuhan siswa.",alt:STD_ALT_SIN},
- {scr:"K-SAL",name:"Salam Lumo",dur:60,lay:"salam",text:"Halo!",media:["ANI-02"],
-  lines:[["P1-S02-L01","Bip-bip! Halo, teman-teman!"],["P1-S02-R01","Halo, Lumo!"],["P1-S02-L03","Aku belum pandai bergerak. Maukah kalian mengajariku?"],["P1-S02-R02","Mau!"]],
-  act:"Siswa membalas salam dan menjawab \"Mau!\".",inter:"Guru menyentuh Lanjut.",alt:"Lumo, robot kecil bulat, melambai; di belakangnya pantai sebuah pulau."},
+ {scr:"K-SAL",name:"Salam Movira",dur:60,lay:"salam",text:"Halo!",media:["ANI-02"],
+  lines:[["P1-S02-L01","Bip-bip! Halo, teman-teman!"],["P1-S02-R01","Halo, Movir!"],["P1-S02-L03","Aku belum pandai bergerak. Maukah kalian mengajariku?"],["P1-S02-R02","Mau!"]],
+  act:"Siswa membalas salam dan menjawab \"Mau!\".",inter:"Guru menyentuh Lanjut.",alt:"Movira, robot kecil bulat, melambai; di belakangnya pantai sebuah pulau."},
  {scr:"K-ATR",name:"Aturan Bergambar",dur:90,lay:"aturan",text:"Lihat · Dengar · Tenang · Antre",media:["ANI-03"],
   lines:[["P1-S03-L01","Sebelum belajar, ini aturan kita. Sentuh gambarnya, ya."],["P1-S03-L02","Mata melihat. Tunjuk matamu!"],["P1-S03-L04","Mulut tenang saat teman bicara. Jari di bibir... sst!"],["P1-S03-L05","Tunggu giliran. Tangan di pangkuan."]],
   act:"Siswa memperagakan isyarat: tunjuk mata, pegang telinga, jari di bibir, tangan di pangkuan.",inter:"Guru/siswa menyentuh tiap ikon → ikon membesar + narasi (L02–L05).",alt:"Empat gambar aturan: mata, telinga, jari di bibir, anak-anak berbaris."},
@@ -603,9 +604,9 @@ var P1=[
  {scr:"K-MIS",name:"Misi 1",dur:90,lay:"misi",text:"Misi 1",media:["ANI-05"],p:{lit:[],blink:[0,1]},
   lines:[["P1-S05-L01","Lihat, ini Pulau Gerak, rumahku."],["P1-S05-L03","Hari ini kita cari dua kepingan: Kepingan Jalan dan Kepingan Lari!"],["P1-S05-L04","Ini Kepingan Jalan."],["P1-S05-L05","Ini Kepingan Lari."]],
   act:"Siswa maju menyentuh 2 kepingan yang berkedip.",inter:"Sentuh kepingan → kepingan bergoyang + narasi nama (L04, L05).",alt:"Peta Pulau Gerak dengan enam kepingan roda gigi; dua kepingan bergambar kaki berjalan dan kaki berlari berkedip."},
- {scr:"K-JDA",name:"Jeda Gerak 1",dur:90,lay:"jeda",text:"1:30 (timer)",media:["ANI-06 = V-08 \"Ikuti Lumo\"","musik"],timer:"1:30",timerBig:1,guru:"Timer",move:1,
+ {scr:"K-JDA",name:"Jeda Gerak 1",dur:90,lay:"jeda",text:"1:30 (timer)",media:["ANI-06 = V-08 \"Ikuti Movira\"","musik"],timer:"1:30",timerBig:1,guru:"Timer",move:1,
   lines:[["P1-S06-L01","Ayo berdiri! Ikuti aku, ya!"],["P1-S06-L02","Tepuk tangan! Tepuk, tepuk, tepuk!"],["P1-S06-L03","Angkat lutut! Satu, dua, satu, dua!","PITA","direvisi: tanpa kanan/kiri"],["P1-S06-L06","Hebat! Sekarang duduk lagi, pelan-pelan."]],
-  act:"Siswa berdiri di tempat dan meniru: tepuk tangan, angkat lutut, putar lengan, jinjit. Guru memimpin bersama video.",inter:"Timer 1:30; guru Mulai/Berhenti.",alt:"Lumo bergerak: tepuk tangan, angkat lutut, putar lengan, jinjit; timer hitung mundur."},
+  act:"Siswa berdiri di tempat dan meniru: tepuk tangan, angkat lutut, putar lengan, jinjit. Guru memimpin bersama video.",inter:"Timer 1:30; guru Mulai/Berhenti.",alt:"Movira bergerak: tepuk tangan, angkat lutut, putar lengan, jinjit; timer hitung mundur."},
  {scr:"—",name:"Ingat-ingat",dur:60,lay:"ingat",text:"?",media:["ANI-07","2 gambar"],p:{pics:[["walk","anak berjalan ke sekolah"],["run","anak berlari kejar-kejaran"]]},
   lines:[["P1-S07-L01","Coba ingat. Kapan kalian berjalan?"],["P1-S07-L02","Kapan kalian berlari?"],["P1-S07-L03","Wah, kalian sering bergerak, ya!"]],
   act:"Guru menunjuk 2–3 siswa; siswa menjawab dari pengalaman.",inter:"Guru menyentuh gambar sesuai jawaban → gambar membesar.",alt:"Gambar pertama: anak berjalan ke sekolah membawa tas. Gambar kedua: anak-anak berlari bermain kejar-kejaran di halaman."},
@@ -616,14 +617,14 @@ var P1=[
  {scr:"K-KRT",name:"Kartu Langkah Berjalan",dur:90,lay:"kartu",text:"1 Tegak · 2 Ayun · 3 Tapak",media:["KL-JLN-1…3","klip 3 dtk dari V-01"],
   p:{cards:[["Tegak","stand","KL-JLN-1"],["Ayun","walk","KL-JLN-2"],["Tapak","foot","KL-JLN-3"]],pitaNote:"kartu 2: kaki berpita maju, tangan tanpa pita maju"},
   lines:[["P1-S09-L01","Ada tiga langkah berjalan. Sentuh kartunya satu per satu!"],["P1-S09-L02","Satu: Tegak. Badan lurus, mata ke depan."],["P1-S09-L03","Dua: Ayun. Kaki berpita maju, tangan tanpa pita yang maju.","PITA","direvisi: tanpa kanan/kiri"],["P1-S09-L04","Tiga: Tapak. Tumit dulu, lalu ujung kaki."]],
-  act:"Siswa per tim maju menyentuh kartu 1, 2, 3 bergantian.",inter:"Sentuh kartu → Lumo membacakan + klip 3 dtk.",alt:"Tiga kartu langkah berjalan berdampingan."},
+  act:"Siswa per tim maju menyentuh kartu 1, 2, 3 bergantian.",inter:"Sentuh kartu → Movira membacakan + klip 3 dtk.",alt:"Tiga kartu langkah berjalan berdampingan."},
  {scr:"K-TIR",name:"Tiru di Tempat: Berjalan",dur:90,lay:"tiru",text:"0:20 (timer)",media:["V-01-5 (loop 20 dtk)","ANI-08 (V-12)"],timer:"0:20",guru:"Timer",move:1,
   p:{code:"V-01-5",fig:"walk",note:"loop 20 dtk",ani:"ANI-08",lexpr:"bingung",lpose:"kaku"},
-  lines:[["P1-S10-L01","Ayo jalan di tempat! Aku ikut, ya."],["P1-S10-L02","Jalan, jalan... Eh? Kok badanku kaku begini?","UPS"],["P1-S10-L03","Teman-teman, lenganku harus bagaimana?","UPS","jeda 3 dtk"],["P1-S10-R01","Berayun!"],["P1-S10-L04","Oh, berayun! Ayun, ayun... Bip! Lumo juga bisa!"]],
-  act:"Seluruh kelas berjalan di tempat 2 × 20 dtk; guru memberi umpan balik lisan.",inter:"Timer 0:20, Mulai/Ulang.",alt:"Video berjalan diulang; Lumo kecil di pojok mencoba berjalan, awalnya lengan kaku lalu berayun."},
+  lines:[["P1-S10-L01","Ayo jalan di tempat! Aku ikut, ya."],["P1-S10-L02","Jalan, jalan... Eh? Kok badanku kaku begini?","UPS"],["P1-S10-L03","Teman-teman, lenganku harus bagaimana?","UPS","jeda 3 dtk"],["P1-S10-R01","Berayun!"],["P1-S10-L04","Oh, berayun! Ayun, ayun... Bip! Movir juga bisa!"]],
+  act:"Seluruh kelas berjalan di tempat 2 × 20 dtk; guru memberi umpan balik lisan.",inter:"Timer 0:20, Mulai/Ulang.",alt:"Video berjalan diulang; Movira kecil di pojok mencoba berjalan, awalnya lengan kaku lalu berayun."},
  {scr:"K-MIS",name:"Kepingan Jalan",dur:30,lay:"keping",text:"Jalan ✓",media:["ANI-09","SFX klik"],points:1,guru:"Poin",
   lines:[["P1-S11-L01","Kepingan Jalan terkumpul! Terima kasih, teman-teman!"]],
-  act:"Siswa menonton; guru memberi bintang ke tim paling fokus.",inter:"Tombol Poin di bilah guru.",alt:"Kepingan Jalan terbang masuk ke dada Lumo dan lampu dadanya menyala."},
+  act:"Siswa menonton; guru memberi bintang ke tim paling fokus.",inter:"Tombol Poin di bilah guru.",alt:"Kepingan Jalan terbang masuk ke dada Movira dan lampu dadanya menyala."},
  {scr:"K-VID",name:"Video Berlari",dur:60,lay:"video",text:"Berlari",media:["V-02 (V-02-1…4)"],guru:"Ulang · Lambat",
   p:{fig:"fly",note:"0,5× + lingkaran sorot",hl:[116,140,20],hlnote:"kaki terbang"},
   lines:[["P1-S12-N01","Ini berlari."],["P1-S12-N02","Berlari lebih cepat dari berjalan."],["P1-S12-N03","Lihat! Ada saat kedua kaki terbang."],["P1-S12-N04","Lengan menekuk dan berayun."]],
@@ -631,27 +632,27 @@ var P1=[
  {scr:"K-KRT",name:"Kartu Langkah Berlari",dur:90,lay:"kartu",text:"1 Tekuk · 2 Ayun · 3 Terbang",media:["KL-LRI-1…3","klip 3 dtk dari V-02"],
   p:{cards:[["Tekuk","bent","KL-LRI-1"],["Ayun","run","KL-LRI-2"],["Terbang","fly","KL-LRI-3"]]},
   lines:[["P1-S13-L01","Sekarang tiga langkah berlari. Siapa mau menyentuh?"],["P1-S13-L02","Satu: Tekuk. Tekuk lenganmu."],["P1-S13-L03","Dua: Ayun. Lengan berayun, maju dan mundur."],["P1-S13-L04","Tiga: Terbang. Sebentar saja, kedua kaki terbang!"]],
-  act:"Siswa maju menyentuh kartu.",inter:"Sentuh kartu → Lumo membacakan + klip 3 dtk.",alt:"Tiga kartu langkah berlari berdampingan."},
+  act:"Siswa maju menyentuh kartu.",inter:"Sentuh kartu → Movira membacakan + klip 3 dtk.",alt:"Tiga kartu langkah berlari berdampingan."},
  {scr:"K-TIR",name:"Tiru di Tempat: Berlari",dur:90,lay:"tiru",text:"0:20 (timer)",media:["V-02-5 (loop + patung)","ANI-10"],timer:"0:20",guru:"Timer",move:1,
   p:{code:"V-02-5",fig:"run",note:"loop 20 dtk + patung",ani:"ANI-10",lexpr:"senang",lpose:"lari"},
   lines:[["P1-S14-L01","Lari di tempat! Lengan tekuk... ayun, ayun, ayun!"],["P1-S14-L03","Berhenti! Patung!"],["P1-S14-L04","Kalian patung yang hebat! Sekali lagi... lari!"],["P1-S14-L05","Patung! Lalu duduk pelan-pelan."]],
-  act:"Kelas lari di tempat 2 × 20 dtk dengan jeda \"patung\".",inter:"Timer 0:20.",alt:"Video lari di tempat; Lumo ikut berlari di tempat."},
+  act:"Kelas lari di tempat 2 × 20 dtk dengan jeda \"patung\".",inter:"Timer 0:20.",alt:"Video lari di tempat; Movira ikut berlari di tempat."},
  {scr:"K-SIN",name:"Sinyal (reset)",dur:30,lay:"sinyal",text:"1 · 2 · 3",media:["ANI-01"],guru:"Sinyal",points:1,
   lines:[["P1-S15-L01","Satu, dua, tiga... mata ke layar!",null,"pakai ulang P1-S01-L01"]],
   act:"Siswa duduk kembali; guru memberi bintang ke tim yang paling cepat tenang.",inter:"Tombol Sinyal, lalu Poin.",alt:"Sama dengan P1-S01: "+STD_ALT_SIN},
  {scr:"K-GM",name:"Tubuhku Bekerja (TB-1…3)",dur:120,lay:"tubuh",text:"(tanpa teks)",media:["ANI-11 (G-TBH)"],points:1,touch:1,
   lines:[["P1-S16-L01","Waktu berlari, bagian tubuhku mana yang bekerja? Ayo, sentuh!"],["P1-S16-L02","Bagian mana yang melangkah dan terbang?"],["P1-S16-L03","Ya, kaki! Kakiku melangkah dan terbang.","CABANG"],["P1-S16-L08","Hampir! Coba lihat tubuhku lagi, ya.","CABANG"],["P1-S16-L09","Bergerak membuat tubuh kuat dan sehat!"]],
-  act:"Perwakilan 3 tim maju menyentuh bagian tubuh yang disebut.",inter:"Benar → bagian menyala + \"ting\"; belum tepat → L08, coba lagi. (Aktivitas sentuh pendukung, bukan game utama.)",alt:"Lumo berdiri besar; kaki, lengan, dan lutut dapat disentuh dan menyala."},
+  act:"Perwakilan 3 tim maju menyentuh bagian tubuh yang disebut.",inter:"Benar → bagian menyala + \"ting\"; belum tepat → L08, coba lagi. (Aktivitas sentuh pendukung, bukan game utama.)",alt:"Movira berdiri besar; kaki, lengan, dan lutut dapat disentuh dan menyala."},
  {scr:"K-GM1",name:"Tebak Gerak (GM1-1…4)",dur:240,lay:"gm1",text:"?",media:["V-11 siluet 5 dtk","ANI-12 reaksi"],timer:"0:10",points:1,game:1,guru:"Poin",
   p:{choices:[["Berjalan","walk"],["Berlari","run"],["Diam","stand"]]},
   lines:[["P1-S17-L02","Gerak apa ini? Diskusi dulu dengan timmu!"],["P1-S17-L03","Tim Matahari, giliranmu!"],["P1-S17-L08","Hebat! Itu berjalan. Satu kaki selalu di tanah.","CABANG"],["P1-S17-L12","Hampir! Lihat kakinya lagi, ya.","CABANG"],["P1-S17-L13","Coba sekali lagi. Timmu pasti bisa!","CABANG"]],
   act:"Tim berdiskusi 10 dtk; perwakilan tim bergiliran maju menyentuh gambar.",inter:"Sentuh 1 dari 2–3 gambar besar. Benar → +1 bintang; belum tepat → klip diulang, coba sekali lagi.",alt:"Klip bayangan hitam orang bergerak, lalu dua atau tiga gambar pilihan besar."},
  {scr:"K-GM2",name:"Benar atau Ups! (GM2-1…4)",dur:240,lay:"gm2",text:"Benar · Ups (pada 2 tombol)",media:["ANI-13a–d (V-12)"],points:1,game:1,guru:"Poin",
   lines:[["P1-S18-L02","Kalau benar, berdiri dan angkat tangan. Kalau ups, jongkok."],["P1-S18-L03","Lihat, aku berlari!","UPS"],["P1-S18-L05","Ups! Lenganku kaku. Lengan harus menekuk dan berayun. Terima kasih!","UPS CABANG"],["P1-S18-L08","Benar! Lenganku menekuk dan berayun. Horeee!","CABANG"],["P1-S18-L11","Ups! Kedua kakiku naik bersama. Waktu berjalan, satu kaki selalu di tanah.","UPS CABANG"]],
-  act:"Seluruh kelas menjawab dengan tubuh (berdiri + tangan ke atas = Benar, jongkok = Ups), lalu 1 perwakilan tim menyentuh tombol.",inter:"Tombol Benar (jempol, hijau) / Ups (wajah bingung, oranye); bentuk ikon berbeda, bukan hanya warna.",alt:"Lumo memperagakan gerak; di bawahnya tombol jempol bertuliskan Benar dan tombol wajah bingung bertuliskan Ups."},
+  act:"Seluruh kelas menjawab dengan tubuh (berdiri + tangan ke atas = Benar, jongkok = Ups), lalu 1 perwakilan tim menyentuh tombol.",inter:"Tombol Benar (jempol, hijau) / Ups (wajah bingung, oranye); bentuk ikon berbeda, bukan hanya warna.",alt:"Movira memperagakan gerak; di bawahnya tombol jempol bertuliskan Benar dan tombol wajah bingung bertuliskan Ups."},
  {scr:"K-MIS",name:"Kepingan Lari",dur:30,lay:"keping",text:"Lari ✓",media:["ANI-14"],
   lines:[["P1-S19-L01","Aku bisa berlari! Kepingan Lari terkumpul!"]],
-  act:"Siswa menonton Lumo berlari keliling layar dengan benar.",inter:"—",alt:"Kepingan Lari masuk ke dada Lumo; Lumo berlari kecil mengelilingi layar."},
+  act:"Siswa menonton Movira berlari keliling layar dengan benar.",inter:"—",alt:"Kepingan Lari masuk ke dada Movira; Movira berlari kecil mengelilingi layar."},
  {scr:"K-POS",name:"Peta Pos",dur:180,lay:"pos",text:"1 2 3 4 5",media:["ANI-15","kartu pos besar ×5"],p:{posts:["Jembatan Sempit","Jalan Ular","Lari Kilat","Tangga Kapur","Pos Guru"]},
   lines:[["P1-S20-L01","Di lapangan ada lima pos. Lihat nomornya."],["P1-S20-L04","Pos tiga: Lari Kilat. Berlari secepat kilat!"],["P1-S20-L07","Tim kalian mulai di pos yang ada gambar timnya."],["P1-S20-L08","Kalau ada bunyi tet-tet, pindah ke pos berikutnya. Ikuti panah!"]],
   act:"Siswa melihat pos awal timnya.",inter:"Guru menyentuh tiap pos → kartu pos besar muncul 10 dtk (L02–L06).",alt:"Denah lapangan dengan lima pos bernomor bergambar, ikon tim di pos awal, dan panah searah jarum jam."},
@@ -673,9 +674,9 @@ var P2=[
  {scr:"K-SIN",name:"Sinyal Perhatian",dur:30,lay:"sinyal",text:"1 · 2 · 3",media:["ANI-01","A-SIN"],guru:"Sinyal",
   lines:[["P2-S01-L01","Satu, dua, tiga... mata ke layar!",null,"pakai ulang P1-S01-L01"],["P2-S01-R01","Satu, dua... siap!"],["P2-S01-L02","Wah, kalian siap! Bip-bip!",null,"pakai ulang"]],
   act:"Guru menyentuh Sinyal; siswa menjawab dan melihat layar.",inter:"Tombol Sinyal di bilah guru.",alt:"Sama dengan P1-S01: "+STD_ALT_SIN},
- {scr:"K-SAL",name:"Salam Lumo",dur:60,lay:"salam",text:"Halo!",media:["ANI-18 (rakitan ANI-13b, 13d)"],p:{walk:1},
-  lines:[["P2-S02-L01","Bip-bip! Halo lagi, teman-teman!"],["P2-S02-R01","Halo, Lumo!"],["P2-S02-L02","Minggu lalu, kalian mengajariku berjalan dan berlari. Lihat!"],["P2-S02-L03","Hari ini, ajari aku lagi, ya?"]],
-  act:"Siswa membalas salam dan menjawab \"Mau!/Ya!\".",inter:"Guru menyentuh Lanjut.",alt:"Lumo melambai, lalu berjalan dan berlari dengan lengan berayun."},
+ {scr:"K-SAL",name:"Salam Movira",dur:60,lay:"salam",text:"Halo!",media:["ANI-18 (rakitan ANI-13b, 13d)"],p:{walk:1},
+  lines:[["P2-S02-L01","Bip-bip! Halo lagi, teman-teman!"],["P2-S02-R01","Halo, Movir!"],["P2-S02-L02","Minggu lalu, kalian mengajariku berjalan dan berlari. Lihat!"],["P2-S02-L03","Hari ini, ajari aku lagi, ya?"]],
+  act:"Siswa membalas salam dan menjawab \"Mau!/Ya!\".",inter:"Guru menyentuh Lanjut.",alt:"Movira melambai, lalu berjalan dan berlari dengan lengan berayun."},
  {scr:"K-ATR",name:"Aturan Bergambar",dur:90,lay:"aturan",text:"Lihat · Dengar · Tenang · Antre",media:["ANI-03"],p:{pulse:3},
   lines:[["P2-S03-L01","Masih ingat aturan kita? Sentuh gambarnya!"],["P2-S03-L02","Mata melihat. Tunjuk matamu!",null,"pakai ulang"],["P2-S03-L06","Hari ini, menunggu giliran penting sekali. Satu per satu, ya!"]],
   act:"Siswa menyentuh ikon dan memperagakan isyarat; penekanan antre (A2).",inter:"Sentuh ikon → membesar + narasi; ikon Antre berdenyut pelan.",alt:"Empat gambar aturan; gambar anak berbaris tampak lebih menonjol."},
@@ -687,7 +688,7 @@ var P2=[
   act:"Siswa maju menyentuh 2 kepingan berkedip.",inter:"Sentuh kepingan → narasi nama (L03, L04).",alt:"Peta Pulau Gerak; kepingan jalan dan lari menyala, kepingan bergambar kaki melompat dan kaki meloncat berkedip."},
  {scr:"K-JDA",name:"Jeda Gerak",dur:90,lay:"jeda",text:"1:30 (timer)",media:["ANI-06 = V-08 (sama dengan P1)"],timer:"1:30",timerBig:1,guru:"Timer",move:1,
   lines:[["P2-S06-L01","Ayo berdiri! Ikuti aku, ya!",null,"pakai ulang"],["P2-S06-L03","Angkat lutut! Satu, dua, satu, dua!","PITA","pakai ulang P1-S06-L03 (revisi)"]],
-  act:"Siswa berdiri dan meniru di tempat.",inter:"Timer 1:30.",alt:"Sama dengan P1-S06: Lumo bergerak: tepuk tangan, angkat lutut, putar lengan, jinjit; timer hitung mundur."},
+  act:"Siswa berdiri dan meniru di tempat.",inter:"Timer 1:30.",alt:"Sama dengan P1-S06: Movira bergerak: tepuk tangan, angkat lutut, putar lengan, jinjit; timer hitung mundur."},
  {scr:"—",name:"Ingat-ingat",dur:60,lay:"ingat",text:"?",media:["ANI-20","2 gambar"],p:{pics:[["puddle","genangan air di jalan"],["frog","katak di daun teratai"]]},
   lines:[["P2-S07-L01","Ada genangan air di jalan. Bagaimana supaya sepatumu tidak basah?"],["P2-S07-L02","Pernah lihat katak? Bagaimana katak bergerak?"],["P2-S07-L03","Wah, kalian pintar menjawab!"]],
   act:"Guru menunjuk 2–3 siswa menjawab.",inter:"Guru menyentuh gambar sesuai jawaban.",alt:"Gambar pertama: genangan air kecil di jalan menuju sekolah. Gambar kedua: katak di atas daun teratai."},
@@ -698,14 +699,14 @@ var P2=[
  {scr:"K-KRT",name:"Kartu Langkah Melompat",dur:90,lay:"kartu",text:"1 Satu Kaki · 2 Ayun · 3 Mendarat",media:["KL-LMP-1…3","klip 3 dtk dari V-03"],
   p:{cards:[["Satu Kaki","hop1","KL-LMP-1"],["Ayun","air","KL-LMP-2"],["Mendarat","land","KL-LMP-3"]]},
   lines:[["P2-S09-L01","Ada tiga langkah melompat. Sentuh kartunya!"],["P2-S09-L02","Satu: Satu Kaki. Satu kaki mendorong tanah.","DEF"],["P2-S09-L03","Dua: Ayun. Lengan ayun ke depan, ke atas!"],["P2-S09-L04","Tiga: Mendarat. Dua kaki, lutut menekuk."]],
-  act:"Siswa maju menyentuh kartu.",inter:"Sentuh kartu → Lumo membacakan + klip 3 dtk.",alt:"Tiga kartu langkah melompat berdampingan."},
+  act:"Siswa maju menyentuh kartu.",inter:"Sentuh kartu → Movira membacakan + klip 3 dtk.",alt:"Tiga kartu langkah melompat berdampingan."},
  {scr:"K-TIR",name:"Tiru di Tempat: Melompat",dur:90,lay:"tiru",text:"0:20 (timer)",media:["GAP:guru memperagakan langsung (tanpa klip video)","ANI-21 (V-12)"],timer:"0:20",guru:"Timer",move:1,gap:1,
   p:{code:"GURU",gap:1,fig:"hop1",note:"guru memperagakan langsung",ani:"ANI-21",lexpr:"kaget",lpose:"angkat",tilt:12,legs:"satu"},
   lines:[["P2-S10-L01","Ayo melompat kecil di tempat. Kecil saja, ya!"],["P2-S10-L03","Aku coba, ya! Hop... eh, eh, eh!","UPS"],["P2-S10-L04","Ups! Aku mendarat dengan satu kaki. Jadi goyang. Harusnya berapa kaki?","UPS","jeda 3 dtk"],["P2-S10-R01","Dua!"],["P2-S10-L05","Dua kaki! Hop... Bip! Aku tidak goyang lagi!"]],
-  act:"Kelas melompat kecil di tempat 2 × 20 dtk (tolak satu kaki, mendarat dua kaki). Meja/kursi dijauhkan.",inter:"Timer 0:20.",alt:"Video lompatan kecil di tempat; Lumo mencoba, mendarat satu kaki dan oleng, lalu mendarat dua kaki."},
+  act:"Kelas melompat kecil di tempat 2 × 20 dtk (tolak satu kaki, mendarat dua kaki). Meja/kursi dijauhkan.",inter:"Timer 0:20.",alt:"Video lompatan kecil di tempat; Movira mencoba, mendarat satu kaki dan oleng, lalu mendarat dua kaki."},
  {scr:"K-MIS",name:"Kepingan Lompat",dur:30,lay:"keping",text:"Lompat ✓",media:["ANI-22"],points:1,guru:"Poin",
   lines:[["P2-S11-L01","Kepingan Lompat terkumpul! Terima kasih, teman-teman!"]],
-  act:"Siswa menonton; guru memberi bintang.",inter:"Tombol Poin.",alt:"Kepingan Lompat masuk ke dada Lumo."},
+  act:"Siswa menonton; guru memberi bintang.",inter:"Tombol Poin.",alt:"Kepingan Lompat masuk ke dada Movira."},
  {scr:"K-VID",name:"Video Meloncat",dur:60,lay:"video",text:"Meloncat",media:["V-04 (V-04-1…4)"],guru:"Ulang · Lambat",
   p:{fig:"jump2",note:"ke dalam simpai",feet:"22"},
   lines:[["P2-S12-N01","Ini meloncat.","DEF"],["P2-S12-N02","Siap: lutut menekuk, lengan ke belakang."],["P2-S12-N03","Kedua kaki mendorong tanah bersama-sama.","DEF"],["P2-S12-N05","Lihat jejaknya: dua, lalu dua.","DEF"]],
@@ -713,11 +714,11 @@ var P2=[
  {scr:"K-KRT",name:"Kartu Langkah Meloncat",dur:90,lay:"kartu",text:"1 Tekuk · 2 Dua Kaki · 3 Mendarat",media:["KL-LNC-1…3","klip 3 dtk dari V-04"],
   p:{cards:[["Tekuk","crouch","KL-LNC-1"],["Dua Kaki","jump2","KL-LNC-2"],["Mendarat","land","KL-LNC-3"]]},
   lines:[["P2-S13-L01","Sekarang tiga langkah meloncat!"],["P2-S13-L02","Satu: Tekuk. Lutut menekuk, lengan ke belakang."],["P2-S13-L03","Dua: Dua Kaki. Ayun lengan, dua kaki mendorong bersama!","DEF"],["P2-S13-L04","Tiga: Mendarat. Dua kaki, lutut menekuk. Diam seperti patung."]],
-  act:"Siswa maju menyentuh kartu.",inter:"Sentuh kartu → Lumo membacakan + klip 3 dtk.",alt:"Tiga kartu langkah meloncat berdampingan."},
+  act:"Siswa maju menyentuh kartu.",inter:"Sentuh kartu → Movira membacakan + klip 3 dtk.",alt:"Tiga kartu langkah meloncat berdampingan."},
  {scr:"K-TIR",name:"Tiru di Tempat: Meloncat",dur:90,lay:"tiru",text:"0:20 (timer)",media:["V-04-5 (loop 20 dtk)","ANI-23"],timer:"0:20",guru:"Timer",move:1,
   p:{code:"V-04-5",fig:"jump2",note:"loncat rendah 5–10 cm",ani:"ANI-23",lexpr:"senang",lpose:"angkat",legs:"tekuk"},
   lines:[["P2-S14-L01","Loncat kecil di tempat. Pelan saja, ya!"],["P2-S14-L02","Tekuk... ayun... loncat! Mendarat!"],["P2-S14-L04","Patung! Kalian mendarat dengan dua kaki. Hebat!"],["P2-S14-L05","Duduk pelan-pelan, ya."]],
-  act:"Kelas meloncat kecil di tempat 2 × 20 dtk.",inter:"Timer 0:20.",alt:"Video loncatan kecil di tempat; Lumo ikut meloncat."},
+  act:"Kelas meloncat kecil di tempat 2 × 20 dtk.",inter:"Timer 0:20.",alt:"Video loncatan kecil di tempat; Movira ikut meloncat."},
  {scr:"K-SIN",name:"Sinyal (reset)",dur:30,lay:"sinyal",text:"1 · 2 · 3",media:["ANI-01"],guru:"Sinyal",
   lines:[["P2-S15-L01","Satu, dua, tiga... mata ke layar!",null,"pakai ulang P1-S01-L01"]],
   act:"Siswa duduk kembali.",inter:"Tombol Sinyal.",alt:"Sama dengan P1-S01: "+STD_ALT_SIN},
@@ -733,7 +734,7 @@ var P2=[
   act:"Perwakilan tim menyeret kartu ke kotak 1, 2, 3.",inter:"Seret–lepas; kartu yang sudah benar tetap menempel.",alt:"Tiga kotak kosong bernomor di atas dan tiga kartu langkah acak di bawah."},
  {scr:"K-MIS",name:"Kepingan Loncat",dur:30,lay:"keping",text:"Loncat ✓",media:["ANI-26"],
   lines:[["P2-S19-L01","Aku bisa meloncat! Kepingan Loncat terkumpul!"]],
-  act:"Siswa menonton Lumo meloncat ke simpai dengan benar.",inter:"—",alt:"Kepingan Loncat masuk ke dada Lumo; Lumo meloncat ke dalam lingkaran."},
+  act:"Siswa menonton Movira meloncat ke simpai dengan benar.",inter:"—",alt:"Kepingan Loncat masuk ke dada Movira; Movira meloncat ke dalam lingkaran."},
  {scr:"K-POS",name:"Peta Pos",dur:180,lay:"pos",text:"1 2 3 4 5",media:["ANI-15 (pakai ulang)","kartu pos besar ×5"],p:{posts:["Lompat Sungai","Loncat Simpai","Loncat Katak","Lompat Kardus","Pos Guru"]},
   lines:[["P2-S20-L01","Di lapangan ada lima pos. Lihat nomornya.",null,"pakai ulang"],["P2-S20-L02","Pos satu: Lompat Sungai. Satu kaki mendorong, lewati sungainya!","DEF"],["P2-S20-L03","Pos dua: Loncat Simpai. Dua kaki masuk lingkaran!","DEF"],["P2-S20-L08","Kalau ada bunyi tet-tet, pindah ke pos berikutnya. Ikuti panah!",null,"pakai ulang"]],
   act:"Siswa melihat pos awal timnya.",inter:"Guru menyentuh tiap pos → kartu pos besar 10 dtk.",alt:"Denah lapangan dengan lima pos: sungai dua tali, lingkaran simpai, garis katak, kardus rendah, dan pos guru."},
@@ -765,7 +766,7 @@ function card(sc){
   H("span","sc-time",mmss(sc.start)+"–"+mmss(sc.end),hd);
   H("span","sc-dur","durasi "+ms(sc.dur),hd);
   var tg=H("span","tags",null,hd);
-  sceneTagsOrder(sc.tags).forEach(function(t){var e=H("span","tag "+t,t,tg);e.title={UPS:"Lumo memperagakan gerak salah",CABANG:"Baris diputar sesuai jawaban",DEF:"Bergantung definisi lompat/loncat",PITA:"Memakai penanda pita (tanpa kanan/kiri)"}[t];});
+  sceneTagsOrder(sc.tags).forEach(function(t){var e=H("span","tag "+t,t,tg);e.title={UPS:"Movira memperagakan gerak salah",CABANG:"Baris diputar sesuai jawaban",DEF:"Bergantung definisi lompat/loncat",PITA:"Memakai penanda pita (tanpa kanan/kiri)"}[t];});
   if(sc.gap){var gp=H("span","tag GAP","GURU LANGSUNG",tg);gp.title="Tanpa klip video; guru memperagakan langsung di kelas";}
   var scr=H("div","sc-scr",null,hd);H("code",null,sc.scr,scr);scr.appendChild(document.createTextNode(sc.name));
   var fg=H("figure","sk",null,a);
@@ -774,12 +775,12 @@ function card(sc){
   var dl=H("dl","rows",null,a);
   function row(k){H("dt",null,k,dl);return H("dd",null,null,dl);}
   H("span","scrtext",sc.text,row("Teks layar"));
-  var ul=H("ul","lines",null,row("Lumo/narator"));
+  var ul=H("ul","lines",null,row("Movira/narator"));
   sc.lines.forEach(function(l){
     var li=H("li",null,null,ul);H("span","lid",l[0],li);
     var tx=H("span",null,null,li);
     var kind=/-N\d/.test(l[0])?"n":(/-R\d/.test(l[0])?"s":"l");
-    H("span","who "+(kind==="l"?"":kind),kind==="n"?"NARATOR":(kind==="s"?"SISWA":"LUMO"),tx);
+    H("span","who "+(kind==="l"?"":kind),kind==="n"?"NARATOR":(kind==="s"?"SISWA":"MOVIR"),tx);
     tx.appendChild(document.createTextNode("“"+l[1]+"”"));
     if(l[2]){l[2].split(" ").forEach(function(t){H("span","ltag "+t,t,tx);});}
     if(l[3]){H("span","lnote",l[3],tx);}
@@ -825,12 +826,12 @@ document.querySelectorAll(".tab").forEach(function(t){
 });
 window.addEventListener("hashchange",function(){show(location.hash.slice(1));});
 
-/* ---------- Kartu Lumo ---------- */
+/* ---------- Kartu Movira ---------- */
 (function(){
-  var an=document.getElementById("lumo-anat");
+  var an=document.getElementById("movira-anat");
   S("rect",{x:0,y:0,width:480,height:250,rx:8},an,"sk-screen");
   var ox=240,oy=236,sc=1.75;
-  lumo(an,ox,oy,sc,"senang","diri");
+  movira(an,ox,oy,sc,"senang","diri");
   function P2(q){return [ox+q[0]*sc,oy+q[1]*sc];}
   var callouts=[
     ["Antena per + tutup pulpen",[12,-112],"r",20],
@@ -853,16 +854,16 @@ window.addEventListener("hashchange",function(){show(location.hash.slice(1));});
       S("polyline",{points:pts([p,[lx,c[3]-3],[c[2]==="r"?tx-0:tx,c[3]-3]])},an,"an-line");S("circle",{cx:p[0],cy:p[1],r:2},an,"an-dot");}
     T(an,tx,c[3]-6,c[0],c[1]?"an-text":"an-sub",10,anchor);
   });
-  var ex=document.getElementById("lumo-expr");
+  var ex=document.getElementById("movira-expr");
   [["Senang","senang","lambai","Menyapa, \"Hebat!\". Lampu kuning."],
    ["Penasaran","penasaran","dagu","Bertanya, Ingat-ingat. Lampu biru muda."],
    ["Bingung ramah","bingung","garuk","\"Hampir! Lihat lagi, ya.\" Lampu biru muda."],
    ["Kaget / oleng","kaget","angkat","Saat UPS: mendarat satu kaki. Lampu merah muda."]
   ].forEach(function(e){
     var f=H("figure",null,null,ex);
-    var s=S("svg",{viewBox:"-62 -126 124 136",role:"img"});s.setAttribute("aria-label","Lumo ekspresi "+e[0].toLowerCase()+": "+e[3]);
+    var s=S("svg",{viewBox:"-62 -126 124 136",role:"img"});s.setAttribute("aria-label","Movira ekspresi "+e[0].toLowerCase()+": "+e[3]);
     S("rect",{x:-62,y:-126,width:124,height:136,rx:6},s,"sk-screen");
-    lumo(s,0,4,0.98,e[1],e[2],e[1]==="kaget"?{tilt:12,legs:"satu"}:{});
+    movira(s,0,4,0.98,e[1],e[2],e[1]==="kaget"?{tilt:12,legs:"satu"}:{});
     f.appendChild(s);H("b",null,e[0],f);H("span",null,e[3],f);
   });
 })();

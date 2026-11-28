@@ -4,8 +4,9 @@
 - **Tahap:** 4. Visual (ADDIE)
 - **Versi:** v1 · 28 November 2026
 - **Status:** menunggu approval
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026. File/folder `lumo*` dipindah ke `movira*` (git mv); id lapisan akar rig kini `movira`. Desain visual tokoh tidak berubah. Dalam kutipan ucapan dipakai "Movir".
 - **Disusun oleh:** agent `desainer-visual`. Semua gambar ditulis tangan sebagai kode SVG. Tidak memakai Canva, ElevenLabs, generator gambar AI, stok gambar, atau tool berkredit apa pun.
-- **Dasar:** keputusan pemilik (02-desain bagian 13), teks layar dan kartu langkah, kartu pos lapangan (03-materi), lembar karakter Lumo (05-video-audio), storyboard P1–P2 dan contoh gaya A (04-visual).
+- **Dasar:** keputusan pemilik (02-desain bagian 13), teks layar dan kartu langkah, kartu pos lapangan (03-materi), lembar karakter Movira (05-video-audio), storyboard P1–P2 dan contoh gaya A (04-visual).
 
 ---
 
@@ -14,12 +15,12 @@
 ```
 aset-final/
 ├── README.md
-├── lumo/                         11 SVG (rig berlapis)
-│   ├── lumo-rig.svg              pose netral
-│   ├── lumo-ekspresi-senang.svg  · -penasaran · -bingung-ramah · -kaget-oleng
-│   ├── lumo-ekspresi-bangga.svg  · -sedih-kecil · -semangat · -berpikir
-│   ├── lumo-pose-ups-lengan-kaku.svg
-│   └── lumo-pose-ups-mendarat-oleng.svg
+├── movira/                         11 SVG (rig berlapis)
+│   ├── movira-rig.svg              pose netral
+│   ├── movira-ekspresi-senang.svg  · -penasaran · -bingung-ramah · -kaget-oleng
+│   ├── movira-ekspresi-bangga.svg  · -sedih-kecil · -semangat · -berpikir
+│   ├── movira-pose-ups-lengan-kaku.svg
+│   └── movira-pose-ups-mendarat-oleng.svg
 ├── kartu-langkah/                14 SVG 800×600 (4:3)
 │   ├── KL-JLN-1..3.svg  KL-LRI-1..3.svg  KL-LMP-1..3.svg  KL-LNC-1..3.svg
 │   └── JJK-12.svg (bingkai bulat)  JJK-22.svg (bingkai persegi)
@@ -41,7 +42,7 @@ aset-final/
 │   ├── kartu-pos-p1-p2.html      10 kartu A5 dua sisi (20 halaman cetak), SVG inline
 │   └── kartu-pos-p1-p2.pdf       hasil cetak PDF dari halaman HTML (20 halaman A5)
 └── sumber/                       kode pembuat aset (Node.js, tanpa dependensi)
-    ├── lib.js  lumo.js  kartu.js  ikon.js  denah.js  pos.js  build.js
+    ├── lib.js  movira.js  kartu.js  ikon.js  denah.js  pos.js  build.js
 ```
 
 Membuat ulang semua aset setelah mengubah kode: `node 04-visual/aset-final/sumber/build.js` (menimpa file di atas; versi lama dipindah dulu ke `99-arsip/` sesuai konvensi).
@@ -52,17 +53,17 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 
 | Aset | Layar / scene | Catatan |
 |---|---|---|
-| `lumo-rig.svg`, ekspresi | semua adegan APL (ANI-02 s.d. ANI-25) | satu rig untuk semua; emosi dari wajah + pose |
-| `lumo-ekspresi-senang` | P1/P2-S02 K-SAL, reaksi "Hebat!" ANI-12 | lampu kuning |
-| `lumo-ekspresi-penasaran` | ANI-07/20 Ingat-ingat, ANI-24 Jejak Kakiku | lampu biru |
-| `lumo-ekspresi-bingung-ramah` | reaksi "Hampir!" ANI-12, tombol Ups | lampu biru |
-| `lumo-ekspresi-kaget-oleng` | ANI-21 (bagian salah), ANI-13c | lampu merah muda |
-| `lumo-ekspresi-bangga` | ANI-17 penutup K-TUP, ANI-09/22 kepingan masuk | lampu merah muda + sinar |
-| `lumo-ekspresi-sedih-kecil` | cadangan (mis. sebelum kepingan terkumpul, S05 "rindu") | ringan, tidak sedih berat |
-| `lumo-ekspresi-semangat` | ANI-01 K-SIN, ANI-05/19 K-MIS, ANI-15 | lampu kuning + sinar |
-| `lumo-ekspresi-berpikir` | ANI-07/20 Ingat-ingat | tangan di dagu |
-| `lumo-pose-ups-lengan-kaku` | P1-S10 ANI-08 (V-12); acuan ANI-13a P1-S18 | [UPS] |
-| `lumo-pose-ups-mendarat-oleng` | P2-S10 ANI-21 (V-12) | [UPS] |
+| `movira-rig.svg`, ekspresi | semua adegan APL (ANI-02 s.d. ANI-25) | satu rig untuk semua; emosi dari wajah + pose |
+| `movira-ekspresi-senang` | P1/P2-S02 K-SAL, reaksi "Hebat!" ANI-12 | lampu kuning |
+| `movira-ekspresi-penasaran` | ANI-07/20 Ingat-ingat, ANI-24 Jejak Kakiku | lampu biru |
+| `movira-ekspresi-bingung-ramah` | reaksi "Hampir!" ANI-12, tombol Ups | lampu biru |
+| `movira-ekspresi-kaget-oleng` | ANI-21 (bagian salah), ANI-13c | lampu merah muda |
+| `movira-ekspresi-bangga` | ANI-17 penutup K-TUP, ANI-09/22 kepingan masuk | lampu merah muda + sinar |
+| `movira-ekspresi-sedih-kecil` | cadangan (mis. sebelum kepingan terkumpul, S05 "rindu") | ringan, tidak sedih berat |
+| `movira-ekspresi-semangat` | ANI-01 K-SIN, ANI-05/19 K-MIS, ANI-15 | lampu kuning + sinar |
+| `movira-ekspresi-berpikir` | ANI-07/20 Ingat-ingat | tangan di dagu |
+| `movira-pose-ups-lengan-kaku` | P1-S10 ANI-08 (V-12); acuan ANI-13a P1-S18 | [UPS] |
+| `movira-pose-ups-mendarat-oleng` | P2-S10 ANI-21 (V-12) | [UPS] |
 | `KL-JLN-1..3` | P1-S09 K-KRT | |
 | `KL-LRI-1..3` | P1-S13 K-KRT | |
 | `KL-LMP-1..3` | P2-S09 K-KRT, P2-S18 GM3 | |
@@ -79,10 +80,10 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 | `peta-pos-p1`, `peta-pos-p2` | P1-S20 / P2-S20 K-POS | 5 pos bernomor bergambar alat, ikon tim di pos awal, panah searah jarum jam; nama pos tidak ditulis (dibacakan) |
 | `denah-p1-pos1/2/4`, `denah-p2-pos1/3` | sisi depan kartu pos terkait; boleh dipakai di S21 K-LVL atau Menu Guru | jalur gerak dari atas |
 
-## 3. Rig Lumo — lapisan dan titik pivot
+## 3. Rig Movira — lapisan dan titik pivot
 
-- **kiri/kanan pada id = sisi tubuh Lumo sendiri.** Sisi **kiri** Lumo tampak di **kanan penonton** dan memakai `pita-tangan` + `pita-kaki` (gelang lakban merah bergaris putih). Mata besar = `mata-besar` di kiri penonton (sisi kanan Lumo).
-- Hierarki: `lumo` > `bayangan`, `tubuh` (> `kaki-kanan`, `kaki-kiri`, `badan`, `tutup`, `antena` > `antena-ujung`, `wajah` > `wajah-pelat`, `alis-kanan`, `alis-kiri`, `mata-besar` > `pupil-besar`/`kelopak-besar`, `mata-kecil` > `pupil-kecil`/`kelopak-kecil`, `mulut` > `mulut-garis-1..n`, `lampu-dada` > `lampu-dada-sinar`/`lampu-dada-cahaya`/`lampu-dada-tutup`, `lengan-kanan`, `lengan-kiri`), `efek`.
+- **kiri/kanan pada id = sisi tubuh Movira sendiri.** Sisi **kiri** Movira tampak di **kanan penonton** dan memakai `pita-tangan` + `pita-kaki` (gelang lakban merah bergaris putih). Mata besar = `mata-besar` di kiri penonton (sisi kanan Movira).
+- Hierarki: `movira` > `bayangan`, `tubuh` (> `kaki-kanan`, `kaki-kiri`, `badan`, `tutup`, `antena` > `antena-ujung`, `wajah` > `wajah-pelat`, `alis-kanan`, `alis-kiri`, `mata-besar` > `pupil-besar`/`kelopak-besar`, `mata-kecil` > `pupil-kecil`/`kelopak-kecil`, `mulut` > `mulut-garis-1..n`, `lampu-dada` > `lampu-dada-sinar`/`lampu-dada-cahaya`/`lampu-dada-tutup`, `lengan-kanan`, `lengan-kiri`), `efek`.
 - Lengan: `lengan-atas-*` > (`lengan-bawah-*` > `pita-tangan`, `tangan-*`) + `siku-*`. Kaki: `kaki-atas-*` > (`kaki-bawah-*` > `pita-kaki`, `sandal-*`) + `lutut-*`. Memutar lengan atas otomatis membawa lengan bawah dan tangan.
 - Setiap grup yang bisa diputar membawa atribut `data-pivot="x y"` (koordinat viewBox `-30 -10 260 260`, posisi istirahat):
 
@@ -109,11 +110,11 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 | Peran | Hex |
 |---|---|
 | Garis tepi (semua) | `#2b2233` |
-| Lumo badan / tutup / bawah kaleng | `#6a4c9c` / `#8466b8` / `#4f3678` |
-| Lumo wajah / mata tutup botol | `#f3e6c8` / `#f4f6fa` |
-| Lumo logam sendi / sarung tangan | `#c3cede` / `#f08a5d` |
-| Lumo kaki kardus / sandal jepit / tutup pulpen / lakban | `#c99b62` / `#9ccf3b` / `#e5533d` / `#d8ceb6` |
-| Pita penanda (guru & Lumo) | merah `#d42a2a` + garis putih `#ffffff` |
+| Movira badan / tutup / bawah kaleng | `#6a4c9c` / `#8466b8` / `#4f3678` |
+| Movira wajah / mata tutup botol | `#f3e6c8` / `#f4f6fa` |
+| Movira logam sendi / sarung tangan | `#c3cede` / `#f08a5d` |
+| Movira kaki kardus / sandal jepit / tutup pulpen / lakban | `#c99b62` / `#9ccf3b` / `#e5533d` / `#d8ceb6` |
+| Pita penanda (guru & Movira) | merah `#d42a2a` + garis putih `#ffffff` |
 | Guru: kulit / rambut / kaus / celana / sepatu | `#e0a878` / `#3b2a20` / `#2a9d8f` / `#34495e` / `#f4f6fa` (sisi jauh lebih gelap) |
 | Penanda visual (panah, lengkung sudut, lencana 1/2) | `#1f5fa8` (biru, sengaja beda dari merah pita) |
 | Sorot kaki tumpu | `#ffd24d` + garis putus-putus |
@@ -141,7 +142,7 @@ Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text 
 |---|---|---|
 | Kartu langkah (4:3) | lebar 480 px (tiga kartu berdampingan di K-KRT ±560 px) | kata kunci tetap ≥ 48 px pada lebar 480 px |
 | Kartu jejak | lebar 480 px | |
-| Lumo (badan penuh) | tinggi 360 px; Lumo pojok (K-TIR) tinggi ≥ 240 px | ekspresi masih terbaca di 240 px |
+| Movira (badan penuh) | tinggi 360 px; Movira pojok (K-TIR) tinggi ≥ 240 px | ekspresi masih terbaca di 240 px |
 | Ikon keselamatan, aturan, tim, jempol, kepingan | 160 px (diuji); disarankan 200–240 px | di bawah 160 px detail anak hilang |
 | Tombol Benar/Ups | 360×160 px (target sentuh jauh di atas minimum) | |
 | Bintang level | tinggi 96 px | |
@@ -174,7 +175,7 @@ Denah tidak berskala; ukuran ditulis sebagai label (diambil dari dokumen kartu p
 
 ## 8. Uji yang sudah dilakukan
 
-- Semua 75 SVG (termasuk 7 denah) lolos validasi XML (`xmllint`) dan dirender di Chromium headless (Playwright) tanpa error; lembar kontak diperiksa, lalu diperbaiki sekali: atribut ganda yang merusak 5 kartu, piktogram kepingan Loncat/Kombinasi yang tidak terbaca, gambar IK-ALAT, posisi teks tombol Benar, ukuran figur kartu langkah, label kode JJK-22, pose bangga dan lengan kaku Lumo.
+- Semua 75 SVG (termasuk 7 denah) lolos validasi XML (`xmllint`) dan dirender di Chromium headless (Playwright) tanpa error; lembar kontak diperiksa, lalu diperbaiki sekali: atribut ganda yang merusak 5 kartu, piktogram kepingan Loncat/Kombinasi yang tidak terbaca, gambar IK-ALAT, posisi teks tombol Benar, ukuran figur kartu langkah, label kode JJK-22, pose bangga dan lengan kaku Movira.
 - Ikon diuji pada tinggi 160 px: semua bentuk terbaca.
 - Tidak ada kata kanan/kiri di sisi anak (hanya di id lapisan rig dan README untuk tim produksi).
 
@@ -182,20 +183,20 @@ Denah tidak berskala; ukuran ditulis sebagai label (diambil dari dokumen kartu p
 
 | Cek | Status |
 |---|---|
-| Lumo digambar dari lembar karakter proyek (kaleng biskuit, tutup botol, kisi speaker, per, kardus, sandal jepit), bukan dari karakter siap pakai | sudah |
+| Movira digambar dari lembar karakter proyek (kaleng biskuit, tutup botol, kisi speaker, per, kardus, sandal jepit), bukan dari karakter siap pakai | sudah |
 | Kombinasi yang dilarang di lembar karakter (badan kotak + mata teropong + roda rantai; robot bola menggelinding; robot balon putih; robot/kucing biru bulat dengan kantong/lonceng; silinder berkubah biru-putih) tidak dipakai | sudah (diperiksa visual oleh agent) |
 | Figur guru, anak, ikon tim, ikon aturan, kepingan: bentuk geometris sederhana buatan sendiri, tanpa logo/merek | sudah |
 | Jempol 3D: digambar ulang dari komponen storyboard proyek sendiri, tidak memakai set emoji pihak lain | sudah |
 | Font Nunito: lisensi OFL, boleh dipakai dan dibundel | sudah |
-| **Pencarian gambar terbalik Lumo** (Google Lens/TinEye) | **belum** — agent tidak punya akses; perlu dilakukan pemilik |
-| **Pencarian nama "Lumo"** (merek dagang PDKI/DJKI, karakter, aplikasi anak di Play Store) | **belum** — perlu dilakukan pemilik sebelum publikasi |
+| **Pencarian gambar terbalik Movira** (Google Lens/TinEye) | **belum** — agent tidak punya akses; perlu dilakukan pemilik |
+| **Pencarian nama "Movira"/"Movir"** (merek dagang PDKI/DJKI, karakter, aplikasi anak di Play Store) | **belum** — perlu dilakukan pemilik sebelum publikasi |
 
 - Denah dirender sekali dan diperbaiki sekali (jejak kaki diperbesar, label ±30 cm terpotong, label tangga bertumpuk, sasaran putih tak terlihat di peta P2 pos 5); hasil di `pratinjau-denah.png`. PDF kartu pos dibuat ulang ke `kartu-pos/kartu-pos-p1-p2.pdf`.
 
 ## 10. Hal yang perlu diputuskan pemilik
 
-1. **Pencarian gambar terbalik dan nama "Lumo"** (bagian 9) sebelum desain dikunci/dipublikasikan.
-2. **Lumo tampak samping** belum dibuat. Rig ini tampak depan; cukup untuk adegan di tempat (ANI-08, ANI-21, APL), tetapi klip yang bergerak kiri→kanan (ANI-13a–d, 14, 18, 26) idealnya memakai Lumo tampak samping dengan sisi berpita menghadap penonton. Buat sekarang atau setelah klip uji ANI-13a?
+1. **Pencarian gambar terbalik dan nama "Movira"** (bagian 9) sebelum desain dikunci/dipublikasikan.
+2. **Movira tampak samping** belum dibuat. Rig ini tampak depan; cukup untuk adegan di tempat (ANI-08, ANI-21, APL), tetapi klip yang bergerak kiri→kanan (ANI-13a–d, 14, 18, 26) idealnya memakai Movira tampak samping dengan sisi berpita menghadap penonton. Buat sekarang atau setelah klip uji ANI-13a?
 3. **Ikon tim di kartu pos** diisi Tim N = Pos N (tim mulai). Setuju, atau dikosongkan untuk stiker?
 4. **Ukuran kartu pos** A5 (sesuai dokumen) atau sisi depan diperbesar ke A4 untuk dilihat dari 2–3 m.
 5. **Lampu dada netral** memakai kuning (seperti contoh gaya A yang disetujui); lembar karakter menyebut putih = tenang. Pilih salah satu.
@@ -205,4 +206,4 @@ Denah tidak berskala; ukuran ditulis sebagai label (diambil dari dokumen kartu p
 9. **Denah pos lain** (P1-POS3, P1-POS5, P2-POS2, P2-POS4, P2-POS5) belum dibuat karena polanya sederhana; perlu juga?
 10. **Publikasi**: halaman kartu pos siap dipublikasikan sebagai Artifact privat; mohon izin sebelum link dibagikan.
 
-> ✅ **Butuh approval:** Aset visual final P1–P2 gaya A — 11 SVG Lumo berlapis (rig + 8 ekspresi + 2 pose UPS, pivot tercatat), 14 kartu langkah/jejak 4:3 dengan guru berpita merah dan penanda biru, 43 ikon (keselamatan, tim, aturan, jempol 3D di dalam lingkaran, tombol, bintang, 12 kepingan, pos), dan halaman cetak 10 kartu pos A5 dua sisi; semua teks kontras ≥ 4,5:1, diuji di Chromium. Ditambah 7 denah tampak atas (5 pos + peta K-POS P1/P2) yang ditempel berdampingan dengan gambar samping di 5 kartu pos. Ada 10 keputusan di bagian 10 (terutama cek orisinalitas Lumo dan Lumo tampak samping) — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Aset visual final P1–P2 gaya A — 11 SVG Movira berlapis (rig + 8 ekspresi + 2 pose UPS, pivot tercatat), 14 kartu langkah/jejak 4:3 dengan guru berpita merah dan penanda biru, 43 ikon (keselamatan, tim, aturan, jempol 3D di dalam lingkaran, tombol, bintang, 12 kepingan, pos), dan halaman cetak 10 kartu pos A5 dua sisi; semua teks kontras ≥ 4,5:1, diuji di Chromium. Ditambah 7 denah tampak atas (5 pos + peta K-POS P1/P2) yang ditempel berdampingan dengan gambar samping di 5 kartu pos. Ada 10 keputusan di bagian 10 (terutama cek orisinalitas Movira dan Movira tampak samping) — balas "lanjut", "revisi: ...", atau "stop".
