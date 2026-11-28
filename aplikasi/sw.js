@@ -7,7 +7,7 @@
    Aplikasi tetap berjalan tanpa service worker (file:// atau di dalam iframe).
    ========================================================= */
 importScripts('js/config.js');
-// daftar audio yang sudah ada → ikut disimpan saat pemasangan (narasi + efek bunyi)
+// daftar audio & video yang sudah ada → ikut disimpan saat pemasangan (narasi, efek bunyi, video)
 try { importScripts('data/media-tersedia.js'); } catch (e) { self.MEDIA_TERSEDIA = { audio: [], sfx: [], video: [] }; }
 var CACHE = 'pjok-' + KONFIG.versi;
 var INTI = [
@@ -127,7 +127,9 @@ var INTI = [
 var MT = self.MEDIA_TERSEDIA || {};
 var AUDIO = (MT.audio || []).map(function (n) { return KONFIG.folderAudio + n + '.mp3'; })
   .concat((MT.sfx || []).map(function (n) { return KONFIG.folderAudio + 'sfx/' + n + '.mp3'; }));
-INTI = INTI.concat(AUDIO);
+// video yang sudah ada (mis. animasi sementara / rekaman guru) → ikut disimpan dengan pola yang sama
+var VIDEO = (MT.video || []).map(function (n) { return KONFIG.folderVideo + n + '.mp4'; });
+INTI = INTI.concat(AUDIO).concat(VIDEO);
 
 /* Permintaan sebagian (Range) dari elemen <audio>/<video>: layani dari cache bila
    file utuh sudah tersimpan, agar audio tetap berbunyi saat offline. */
@@ -144,7 +146,7 @@ function jawabRange(req, res) {
     return new Response(buf.slice(awal, akhir + 1), {
       status: 206, statusText: 'Partial Content',
       headers: {
-        'Content-Type': res.headers.get('Content-Type') || 'audio/mpeg',
+        'Content-Type': res.headers.get('Content-Type') || (/\.mp4$/i.test(new URL(req.url).pathname) ? 'video/mp4' : 'audio/mpeg'),
         'Content-Range': 'bytes ' + awal + '-' + akhir + '/' + total,
         'Content-Length': String(akhir - awal + 1), 'Accept-Ranges': 'bytes'
       }

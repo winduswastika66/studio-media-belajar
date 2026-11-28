@@ -214,7 +214,9 @@ function buatVideo(wadah, o) {
       video.playbackRate = lambat ? 0.5 : 1;
       video.onerror = function () { video = null; penanda(); tambahJudul(); };
       kotak.appendChild(video);
-      if (o.siluet) video.style.filter = 'brightness(0)';
+      // klip siluet (V-11-x) sudah berupa siluet hitam di latar terang; filter brightness(0) di sini
+      // akan menghitamkan seluruh bingkai, jadi hanya penanda (gambar figur) yang memakai filter.
+      if (o.siluet) video.classList.add('siluet-video');
       var pr = video.play(); if (pr && pr.catch) pr.catch(function () { /* autoplay diblokir: guru tekan Ulang */ });
     } else { video = null; penanda(); }
     tambahJudul();

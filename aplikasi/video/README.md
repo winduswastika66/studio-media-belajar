@@ -10,3 +10,6 @@
 - Format disarankan: MP4 (H.264 + AAC), 1280×720 atau 1920×1080, ≤ 60 detik, tanpa kamera goyang/zoom cepat,
   subtitle tetap dari naskah (aplikasi yang menampilkan). Bila narasi sudah ada di dalam video, jangan taruh file audio `-N0x` agar tidak dobel.
 - Selama file belum ada, aplikasi menampilkan kotak video penanda (latar lapangan lembut + figur dari kartu langkah + label kode).
+- **Saat ini folder ini berisi ANIMASI SEMENTARA** (22 klip, tanda "animasi sementara" di pojok kanan bawah) buatan
+  `04-visual/animasi-sementara/` (lihat README di sana). Rekaman guru cukup **menimpa** file dengan nama yang sama,
+  lalu naikkan `versi` di `js/config.js` agar cache offline diperbarui.
