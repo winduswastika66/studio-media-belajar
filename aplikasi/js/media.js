@@ -219,13 +219,12 @@ function buatVideo(wadah, o) {
     } else { video = null; penanda(); }
     tambahJudul();
   }
+  // Judul: label putih membulat yang tetap jelas (revisi pemilik; tidak memudar agar tidak tampak samar).
   var judulEl = null, tJudul = null;
   function tambahJudul() {
     if (!o.judul) return;
     judulEl = el('div', 'judul-video', o.judul);
     kotak.appendChild(judulEl);
-    clearTimeout(tJudul);
-    tJudul = setTimeout(function () { if (judulEl) judulEl.classList.add('hilang'); }, 3000 / PERCEPAT);
   }
   pasang();
   wadah.appendChild(kotak);
@@ -234,7 +233,6 @@ function buatVideo(wadah, o) {
     ulang: function () {
       if (video) { try { video.currentTime = 0; video.play(); } catch (e) { /* */ } }
       else { kotak.classList.remove('ulang-anim'); void kotak.offsetWidth; kotak.classList.add('ulang-anim'); }
-      if (judulEl) { judulEl.classList.remove('hilang'); clearTimeout(tJudul); tJudul = setTimeout(function () { judulEl.classList.add('hilang'); }, 3000 / PERCEPAT); }
     },
     lambat: function (nyala) {
       lambat = nyala;

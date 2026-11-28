@@ -137,12 +137,18 @@ h2 { margin: 0 0 12px; font-size: 1.4rem; }
 #subtitle.kosong { opacity: 0; }
 #subtitle .siapa { font-size: 22px; font-weight: 800; color: var(--kuning); background: rgba(255, 255, 255, .1); border-radius: 999px; padding: 4px 12px; white-space: nowrap; }
 #subtitle .siswa-teks { font-style: italic; }
+/* penanda "audio belum ada": di dalam pita subtitle sisi kiri (tidak menimpa tombol layar) */
 #penanda-audio {
-  margin-left: 24px; display: flex; align-items: center; gap: 8px;
-  background: #fff; color: var(--teks); border: 2px dashed #8a6d3b; border-radius: 999px; padding: 4px 14px;
-  font-size: 20px; font-weight: 800;
+  position: absolute; left: 14px; top: 50%; transform: translateY(-50%); z-index: 1;
+  display: flex; align-items: center; gap: 8px; max-width: 210px;
+  background: #fff; color: var(--teks); border: 2px dashed #8a6d3b; border-radius: 22px; padding: 5px 12px 5px 10px;
+  font-size: 17px; font-weight: 800; line-height: 1.15;
 }
-#penanda-audio svg { width: 26px; height: 26px; }
+#penanda-audio span { display: flex; flex-direction: column; }
+#penanda-audio small { font-size: 14px; font-weight: 700; color: #5b4a2a; }
+#penanda-audio svg { width: 24px; height: 24px; flex: none; }
+#penanda-audio.tersembunyi { display: none; }
+#subtitle.ada-penanda { padding-left: 232px; }
 
 /* Movira */
 #movira-wadah { position: absolute; z-index: 20; transition: left .5s ease, top .5s ease, width .5s ease, height .5s ease; pointer-events: none; }
@@ -193,11 +199,11 @@ h2 { margin: 0 0 12px; font-size: 1.4rem; }
 .kotak-video .bayang-kaki { position: absolute; left: 38%; width: 24%; bottom: 6%; height: 4%; border-radius: 50%; background: rgba(27, 58, 18, .3); filter: blur(4px); }
 .kotak-video.siluet .figur { filter: brightness(0); opacity: .9; }
 .kotak-video.lambat .figur { animation-duration: 4.8s; }
+/* judul video: label putih membulat yang jelas di pojok kiri atas (mockup tingkat 3), di atas kepala figur */
 .kotak-video .judul-video {
-  position: absolute; left: 24px; top: 20px; background: rgba(255, 255, 255, .94); border-radius: 999px; padding: 6px 30px;
-  font-size: 56px; font-weight: 900; color: var(--bilah); transition: opacity .6s;
+  position: absolute; left: 22px; top: 18px; z-index: 3; background: rgba(255, 255, 255, .92); border-radius: 999px; padding: 4px 30px 6px;
+  font-size: 48px; font-weight: 900; line-height: 1.15; color: #1d2433; box-shadow: 0 4px 12px rgba(29, 36, 51, .18);
 }
-.kotak-video .judul-video.hilang { opacity: 0; }
 .kotak-video .label-kode {
   position: absolute; right: 18px; top: 18px; background: var(--bilah); color: #fff; border-radius: 14px; padding: 6px 14px;
   font-size: 22px; font-weight: 800; text-align: right; line-height: 1.25; max-width: 60%;

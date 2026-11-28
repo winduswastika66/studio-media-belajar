@@ -7,6 +7,8 @@
    Aplikasi tetap berjalan tanpa service worker (file:// atau di dalam iframe).
    ========================================================= */
 importScripts('js/config.js');
+// daftar audio yang sudah ada → ikut disimpan saat pemasangan (narasi + efek bunyi)
+try { importScripts('data/media-tersedia.js'); } catch (e) { self.MEDIA_TERSEDIA = { audio: [], sfx: [], video: [] }; }
 var CACHE = 'pjok-' + KONFIG.versi;
 var INTI = [
   "./",
@@ -122,6 +124,34 @@ var INTI = [
   "aset/ikon/pos/nomor-pos-5.svg"
 ];
 
+var MT = self.MEDIA_TERSEDIA || {};
+var AUDIO = (MT.audio || []).map(function (n) { return KONFIG.folderAudio + n + '.mp3'; })
+  .concat((MT.sfx || []).map(function (n) { return KONFIG.folderAudio + 'sfx/' + n + '.mp3'; }));
+INTI = INTI.concat(AUDIO);
+
+/* Permintaan sebagian (Range) dari elemen <audio>/<video>: layani dari cache bila
+   file utuh sudah tersimpan, agar audio tetap berbunyi saat offline. */
+function jawabRange(req, res) {
+  return res.arrayBuffer().then(function (buf) {
+    var m = /bytes=(\d*)-(\d*)/.exec(req.headers.get('range') || '');
+    var total = buf.byteLength;
+    var awal = m && m[1] ? parseInt(m[1], 10) : 0;
+    var akhir = m && m[2] ? parseInt(m[2], 10) : total - 1;
+    if (!m || isNaN(awal) || awal >= total) {
+      return new Response(null, { status: 416, headers: { 'Content-Range': 'bytes */' + total } });
+    }
+    akhir = Math.min(akhir, total - 1);
+    return new Response(buf.slice(awal, akhir + 1), {
+      status: 206, statusText: 'Partial Content',
+      headers: {
+        'Content-Type': res.headers.get('Content-Type') || 'audio/mpeg',
+        'Content-Range': 'bytes ' + awal + '-' + akhir + '/' + total,
+        'Content-Length': String(akhir - awal + 1), 'Accept-Ranges': 'bytes'
+      }
+    });
+  });
+}
+
 function manifest() {
   return {
     name: KONFIG.namaAplikasi, short_name: KONFIG.namaPendek, description: KONFIG.deskripsi, lang: 'id',
@@ -156,7 +186,16 @@ self.addEventListener('fetch', function (e) {
   }
   var bolehSimpan = url.origin === location.origin || /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
   if (!bolehSimpan) return;
-  if (req.headers.get('range')) return;   // potongan video: biarkan ke jaringan/berkas
+  if (req.headers.get('range')) {
+    // potongan audio/video: dari cache bila file utuh tersimpan; selain itu ke jaringan
+    if (url.origin !== location.origin) return;
+    e.respondWith(caches.open(CACHE).then(function (c) {
+      return c.match(req.url, { ignoreSearch: true }).then(function (r) {
+        return r ? jawabRange(req, r) : fetch(req);
+      });
+    }).catch(function () { return fetch(req); }));
+    return;
+  }
   // cache dulu, lalu perbarui di latar (stale-while-revalidate)
   e.respondWith(caches.open(CACHE).then(function (c) {
     return c.match(req, { ignoreSearch: url.origin === location.origin }).then(function (ada) {

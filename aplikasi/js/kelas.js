@@ -733,7 +733,7 @@ var Kelas = (function () {
         b.dataset.jempol = j[0];
         b.onclick = function () {
           Store.atur(function (d) { d.jempol[P.id][j[0]] = (d.jempol[P.id][j[0]] || 0) + 1; });
-          n.textContent = Store.data.jempol[P.id][j[0]]; Efek.klik();
+          n.textContent = Store.data.jempol[P.id][j[0]]; Sfx.putar('klik');
         };
         lapis.appendChild(b);
       });

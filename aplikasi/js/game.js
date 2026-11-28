@@ -20,6 +20,7 @@ var Game = (function () {
       return !b.kelas || b.kelas.indexOf(kelas) >= 0;
     });
   }
+  var BARIS_DIBANTU = 'GM-UMUM-L01';   // "Ayo kita lihat jawabannya bersama! Lain kali pasti bisa!"
   function teksBaris(teks) { return { siapa: 'movira', teks: teks, durasi: Math.max(3, Math.round(teks.split(' ').length / 2) + 1), emosi: 'senang' }; }
   function barisAtauTeks(id, teks) { return id ? [id] : (teks ? [teksBaris(teks)] : []); }
 
@@ -38,6 +39,7 @@ var Game = (function () {
       e.preventDefault();
       try { elm.setPointerCapture(e.pointerId); } catch (er) { /* */ }
       awal = { x: e.clientX, y: e.clientY, l: parseFloat(elm.style.left), t: parseFloat(elm.style.top), s: ctx.skala() };
+      Sfx.putar('klik');
       elm.classList.remove('kembali'); elm.classList.add('diseret');
     });
     elm.addEventListener('pointermove', function (e) {
@@ -156,7 +158,9 @@ var Game = (function () {
       ringkas.appendChild(bb);
       area.appendChild(ringkas);
       if (spec.selesai) spec.selesai();
-      if (def.penutup) ctx.putar(def.penutup);
+      // sorak setelah baris penutup Movira selesai (tidak menimpa suara); tanpa penutup → langsung
+      if (def.penutup) ctx.putar(def.penutup).then(function (ok) { if (ok) Sfx.putar('sorak'); });
+      else Sfx.putar('sorak', { jeda: 200 });
     }
     // jawaban: benar (bool). Mengatur percobaan 1 → petunjuk → percobaan 2 → ditunjukkan.
     function jawab(benar, info) {
@@ -165,7 +169,8 @@ var Game = (function () {
       if (benar) {
         st.selesai = true;
         hasil[i] = st.percobaan === 0 ? 'tepat-1' : 'tepat-2';
-        ctx.bintang(st.tim);
+        Sfx.putar('tepat', { jeda: 150 });
+        ctx.bintang(st.tim, 900);           // sfx-bintang menyusul setelah sfx-tepat
         catat(ctx, kodeGame, b.kode, hasil[i], st.tim);
         spec.tandaiTepat(st, info);
         ctx.ekspresi(spec.ekspresiTetap || null);
@@ -174,6 +179,7 @@ var Game = (function () {
         return;
       }
       st.percobaan++;
+      Sfx.putar('coba-lagi', { jeda: 150 });   // lembut, bukan buzzer
       if (st.percobaan === 1) {
         if (spec.tandaiBelum) spec.tandaiBelum(st, info);
         ctx.putar(spec.barisBelum(st)).then(function (ok) { if (ok && spec.setelahBelum) spec.setelahBelum(st); });
@@ -184,7 +190,9 @@ var Game = (function () {
         catat(ctx, kodeGame, b.kode, 'dibantu', st.tim);
         if (spec.tandaiBelum) spec.tandaiBelum(st, info);
         spec.tunjukkan(st);
-        ctx.putar(barisAtauTeks(b.tepat, b.tepatTeks)).then(function () { panel.sorotLanjut(true); });
+        // 2× belum tepat: jawaban ditunjukkan tanpa bintang + baris umum yang ramah (bukan baris "tepat")
+        ctx.ekspresi(spec.ekspresiTetap || 'senang');
+        ctx.putar([BARIS_DIBANTU]).then(function () { if (!spec.ekspresiTetap) ctx.ekspresi(null); panel.sorotLanjut(true); });
         panel.perbarui(i, daftar, hasil, b.kode);
       }
     }
@@ -225,7 +233,7 @@ var Game = (function () {
             d.style.cssText += 'position:absolute;pointer-events:auto;background:transparent;border:4px dashed rgba(29,36,51,.0);border-radius:40px;transition:background .4s, box-shadow .4s;';
             d.setAttribute('aria-label', 'Bagian tubuh: ' + z.label);
             d.dataset.zona = nama;
-            d.onclick = function () { Efek.pop(); m.jawab(nama === st.butir.kunci, nama); };
+            d.onclick = function () { Sfx.putar('klik'); m.jawab(nama === st.butir.kunci, nama); };
             st.atas.appendChild(d);
             return d;
           });
@@ -266,7 +274,7 @@ var Game = (function () {
           c.appendChild(el('div', 'kata', info.label)).style.fontSize = '52px';
           c.setAttribute('aria-label', info.label);
           c.dataset.pilihan = g;
-          c.onclick = function () { Efek.pop(); m.jawab(g === b.kunci, g); };
+          c.onclick = function () { Sfx.putar('klik'); m.jawab(g === b.kunci, g); };
           st.area.appendChild(c);
           st.pilihan[g] = c;
         });
@@ -305,7 +313,7 @@ var Game = (function () {
           c.appendChild(gambar(t[1], '')).style.cssText = 'width:500px;height:222px;';
           c.setAttribute('aria-label', t[2]);
           c.dataset.jawab = t[0];
-          c.onclick = function () { Efek.pop(); m.jawab(t[0] === b.kunci, t[0]); };
+          c.onclick = function () { Sfx.putar('klik'); m.jawab(t[0] === b.kunci, t[0]); };
           st.area.appendChild(c);
           st.tombol[t[0]] = c;
         });
@@ -351,7 +359,7 @@ var Game = (function () {
       render: function (st) {
         Object.keys(kartu).forEach(function (k) {
           kartu[k].classList.remove('menyala', 'aktif');
-          kartu[k].onclick = function () { Efek.pop(); m.jawab(k === st.butir.kunci, k); };
+          kartu[k].onclick = function () { Sfx.putar('klik'); m.jawab(k === st.butir.kunci, k); };
         });
       },
       pembuka: function (st) { return [window.SOAL.panggilTim[st.tim], st.butir.tanya]; },
@@ -410,7 +418,7 @@ var Game = (function () {
         bisaSeret(tok, ctx, function (s) {
           if (!s) { kembalikan(tok); return; }
           var k = s.dataset.lepas;
-          if (k === b.kunci) { kecilkan(tok); tempelKe(tok, s, 330, 10); }
+          if (k === b.kunci) { kecilkan(tok); tempelKe(tok, s, 330, 10); Sfx.putar('letak'); }
           else kembalikan(tok);
           m.jawab(k === b.kunci, k);
         });
@@ -460,13 +468,13 @@ var Game = (function () {
             if (!s) { kembalikan(c); return; }
             var j2 = +s.dataset.lepas;
             if (b.kunci[j2] === kode && !s.dataset.isi) {
-              tempelKe(c, s); s.dataset.isi = '1'; Efek.pop(); st.terisi++;
+              tempelKe(c, s); s.dataset.isi = '1'; Sfx.putar('letak'); st.terisi++;
               c.classList.add('goyang'); setTimeout(function () { c.classList.remove('goyang'); }, 800);
               if (st.terisi === 3) { if (st.salahLepas) st.percobaan = 1; m.jawab(true); }
             } else {
               kembalikan(c);
               st.salahLepas++;
-              if (st.salahLepas === 1) { ctx.putar([def.belum]); }
+              if (st.salahLepas === 1) { Sfx.putar('coba-lagi', { jeda: 150 }); ctx.putar([def.belum]); }
               else { st.percobaan = 1; m.jawab(false); }
             }
           });
