@@ -2,6 +2,7 @@
 
 - **Untuk:** pemilik proyek (guru PJOK)
 - **Status:** draf
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Tanggal:** 27 November 2026
 - **Sumber:** shot list & panduan rekam (`05-video-audio/`), kartu pos & panduan guru (`03-materi/`), storyboard visual (`04-visual/`)
 
@@ -14,8 +15,8 @@ Centang `[x]` saat selesai. Urutan sudah disusun dari yang paling dulu dikerjaka
 - [x] **Klip "melompat kecil di tempat" (P2-S10)**: tanpa video, guru memperagakan langsung di kelas.
 - [x] **Rekaman lengkap**: 52 klip (termasuk 7 shot tampak atas), ±5 jam dalam 2 sesi.
 - [ ] **Siapa model dan siapa yang memegang HP?** Bila rekan guru menjadi model, siapkan izin tertulis sederhana.
-- [x] **Gaya Lumo**: gaya A (kartun vektor datar); ikon jempol 3D.
-- [ ] **Izin contoh suara ElevenLabs**: 5–6 kalimat dulu untuk memilih suara Lumo dan narator (memakai sedikit kredit).
+- [x] **Gaya Movira**: gaya A (kartun vektor datar); ikon jempol 3D.
+- [ ] **Izin contoh suara ElevenLabs**: 5–6 kalimat dulu untuk memilih suara Movira dan narator (memakai sedikit kredit).
 - [ ] Detail soal (boleh nanti): apakah "siku" diterima di soal TB-3; soal GM3-3/GM3-4 tetap atau diganti; apakah meloncat juga diterima untuk melewati genangan (GM5-3).
 - [ ] Nama tim (sementara: Matahari, Daun, Ombak, Bunga, Batu), nama level (sementara: bintang), nama aplikasi (sementara: "PJOK Gerak Ceria").
 

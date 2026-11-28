@@ -4,18 +4,19 @@
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
 - **Status:** disetujui (27 November 2026)
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Tanggal:** 27 November 2026
-- **Dasar:** desain bagian 1.5 (K1–K5), 8 (storyboard), 9 (5 jenis game), 10.4; naskah `03-materi/2026-11-27_naskah-narasi-lumo-p1-p2_v1.md`
+- **Dasar:** desain bagian 1.5 (K1–K5), 8 (storyboard), 9 (5 jenis game), 10.4; naskah `03-materi/2026-11-28_naskah-narasi-movira-p1-p2_v2.md`
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)
 
 ---
 
 ## A. Aturan main semua game (ringkas)
 
-1. Lumo membacakan soal → tim **diskusi 10 detik** (timer) → **satu perwakilan** maju menyentuh/menyeret. Perwakilan bergiliran (Tim 1 → 5).
+1. Movira membacakan soal → tim **diskusi 10 detik** (timer) → **satu perwakilan** maju menyentuh/menyeret. Perwakilan bergiliran (Tim 1 → 5).
 2. Siswa lain tetap aktif: **menjawab dengan tubuh** (lihat tiap game).
-3. **Tepat:** Lumo senang + bunyi "ting" + 1 bintang tim + alasan singkat.
-4. **Belum tepat:** **tidak ada bunyi "salah"/buzzer, tidak ada tanda silang merah.** Lumo memberi petunjuk lembut, klip diputar ulang, tim mencoba **sekali lagi**. Bila masih belum tepat, Lumo menunjukkan jawaban sambil menjelaskan (tanpa bintang, tanpa komentar negatif), lalu lanjut.
+3. **Tepat:** Movira senang + bunyi "ting" + 1 bintang tim + alasan singkat.
+4. **Belum tepat:** **tidak ada bunyi "salah"/buzzer, tidak ada tanda silang merah.** Movira memberi petunjuk lembut, klip diputar ulang, tim mencoba **sekali lagi**. Bila masih belum tepat, Movira menunjukkan jawaban sambil menjelaskan (tanpa bintang, tanpa komentar negatif), lalu lanjut.
 5. Aplikasi mencatat per butir: tepat di percobaan 1 / tepat di percobaan 2 / dibantu → untuk melihat konsep yang sulit (formatif, desain 10.4).
 6. Pilihan jawaban selalu **gambar** (minimal ±160×160 px, di dua pertiga bawah layar); kata di bawah gambar hanya penanda dan selalu dibacakan.
 
@@ -40,9 +41,9 @@
 
 Jawaban dengan tubuh: semua siswa **menunjuk bagian tubuhnya sendiri** sebelum perwakilan menyentuh layar.
 
-| Kode | Butir (dibacakan Lumo) | Pilihan (yang bisa disentuh) | Kunci | Umpan balik tepat | Umpan balik belum tepat | Level | ID audio |
+| Kode | Butir (dibacakan Movira) | Pilihan (yang bisa disentuh) | Kunci | Umpan balik tepat | Umpan balik belum tepat | Level | ID audio |
 |---|---|---|---|---|---|---|---|
-| TB-1 | "Bagian mana yang melangkah dan terbang?" | Gambar Lumo besar dengan 3 area sentuh: **kepala**, **lengan**, **kaki** (lutut termasuk area kaki untuk butir ini) | Kaki | "Ya, kaki! Kakiku melangkah dan terbang." | "Hampir! Coba lihat tubuhku lagi, ya." | C1 | P1-S16-L02, L03, L08 |
+| TB-1 | "Bagian mana yang melangkah dan terbang?" | Gambar Movira besar dengan 3 area sentuh: **kepala**, **lengan**, **kaki** (lutut termasuk area kaki untuk butir ini) | Kaki | "Ya, kaki! Kakiku melangkah dan terbang." | "Hampir! Coba lihat tubuhku lagi, ya." | C1 | P1-S16-L02, L03, L08 |
 | TB-2 | "Bagian mana yang berayun?" | Sama | Lengan | "Betul, lengan! Lenganku berayun." | Sama | C1 | P1-S16-L04, L05, L08 |
 | TB-3 | "Bagian mana yang menekuk saat kaki melangkah?" | Area dipersempit: **kepala**, **siku**, **lutut** | Lutut | "Hebat, lutut! Lututku menekuk." | Sama | C1 | P1-S16-L06, L07, L08 |
 | (penutup) | "Bergerak membuat tubuh kuat dan sehat!" | — | — | — | — | (manfaat, K5) | P1-S16-L09 |
@@ -68,16 +69,16 @@ Target K1 P1 (jalan & lari saja): kelas 1 = tepat pada mayoritas butir; kelas 2 
 
 ### B.3 GM2 Benar atau Ups! — K2 (membedakan gerak tepat/kurang tepat), C2; mendukung P1
 
-Mekanik: Lumo memperagakan (animasi V-12, 5–8 dtk) → kelas menjawab dengan tubuh: **berdiri + tangan ke atas = Benar**, **jongkok = Ups** → perwakilan menyentuh tombol **Benar** (jempol hijau) atau **Ups** (wajah bingung oranye).
-Semua gerak "salah" diperankan **Lumo**, bukan anak (keputusan pemilik).
+Mekanik: Movira memperagakan (animasi V-12, 5–8 dtk) → kelas menjawab dengan tubuh: **berdiri + tangan ke atas = Benar**, **jongkok = Ups** → perwakilan menyentuh tombol **Benar** (jempol hijau) atau **Ups** (wajah bingung oranye).
+Semua gerak "salah" diperankan **Movira**, bukan anak (keputusan pemilik).
 
-| Kode | Peragaan Lumo (deskripsi untuk animator) | Pilihan | Kunci | Umpan balik tepat | Umpan balik belum tepat | Level | ID audio |
+| Kode | Peragaan Movira (deskripsi untuk animator) | Pilihan | Kunci | Umpan balik tepat | Umpan balik belum tepat | Level | ID audio |
 |---|---|---|---|---|---|---|---|
-| GM2-1 **[UPS]** | Lumo berlari dengan **kedua lengan lurus kaku di samping badan**, kaki berlari normal | Tombol Benar / Ups | **Ups** | "Ups! Lenganku kaku. Lengan harus menekuk dan berayun. Terima kasih!" | "Hmm, coba lihat lenganku lagi, ya." (animasi diulang, panah kecil ke lengan) | C2 | P1-S18-L03, L04, L05, L06 |
-| GM2-2 | Lumo berlari benar: lengan menekuk berayun, ada fase melayang | Benar / Ups | **Benar** | "Benar! Lenganku menekuk dan berayun. Horeee!" | "Hmm, lihat lagi. Lenganku menekuk, kan?" | C2 | L07, L04, L08, L09 |
-| GM2-3 **[UPS]** | Lumo berkata "berjalan", tetapi **kedua kakinya naik bersamaan** berulang-ulang (seperti kanguru kecil) | Benar / Ups | **Ups** | "Ups! Kedua kakiku naik bersama. Waktu berjalan, satu kaki selalu di tanah." | "Hmm, lihat kakiku. Ada yang tetap di tanah?" | C2 | L10, L04, L11, L12 |
-| GM2-4 | Lumo berjalan benar: tegak, lengan berayun berlawanan, tumit lalu ujung kaki | Benar / Ups | **Benar** | "Benar! Badanku tegak, lenganku berayun." | "Hmm, lihat lagi. Badanku tegak, kan?" | C2 | L13, L04, L14, L15 |
-| GM2-5 (cadangan) **[UPS]** | Lumo berjalan **membungkuk, mata melihat ke tanah** | Benar / Ups | **Ups** | "Ups! Badanku bungkuk. Waktu berjalan, badan tegak, mata ke depan." *(belum ada audio; opsional)* | "Hmm, lihat badanku. Tegak, atau bungkuk?" *(opsional)* | C2 | — |
+| GM2-1 **[UPS]** | Movira berlari dengan **kedua lengan lurus kaku di samping badan**, kaki berlari normal | Tombol Benar / Ups | **Ups** | "Ups! Lenganku kaku. Lengan harus menekuk dan berayun. Terima kasih!" | "Hmm, coba lihat lenganku lagi, ya." (animasi diulang, panah kecil ke lengan) | C2 | P1-S18-L03, L04, L05, L06 |
+| GM2-2 | Movira berlari benar: lengan menekuk berayun, ada fase melayang | Benar / Ups | **Benar** | "Benar! Lenganku menekuk dan berayun. Horeee!" | "Hmm, lihat lagi. Lenganku menekuk, kan?" | C2 | L07, L04, L08, L09 |
+| GM2-3 **[UPS]** | Movira berkata "berjalan", tetapi **kedua kakinya naik bersamaan** berulang-ulang (seperti kanguru kecil) | Benar / Ups | **Ups** | "Ups! Kedua kakiku naik bersama. Waktu berjalan, satu kaki selalu di tanah." | "Hmm, lihat kakiku. Ada yang tetap di tanah?" | C2 | L10, L04, L11, L12 |
+| GM2-4 | Movira berjalan benar: tegak, lengan berayun berlawanan, tumit lalu ujung kaki | Benar / Ups | **Benar** | "Benar! Badanku tegak, lenganku berayun." | "Hmm, lihat lagi. Badanku tegak, kan?" | C2 | L13, L04, L14, L15 |
+| GM2-5 (cadangan) **[UPS]** | Movira berjalan **membungkuk, mata melihat ke tanah** | Benar / Ups | **Ups** | "Ups! Badanku bungkuk. Waktu berjalan, badan tegak, mata ke depan." *(belum ada audio; opsional)* | "Hmm, lihat badanku. Tegak, atau bungkuk?" *(opsional)* | C2 | — |
 
 Catatan desain: storyboard P1 butir (c) "jalan sambil kedua kaki melompat-lompat" ditulis ulang menjadi **"kedua kaki naik bersamaan"** agar siswa tidak mendengar kata "melompat" sebelum dipelajari di P2 dan tidak tertukar dengan definisi meloncat. Isi butir tetap sama.
 

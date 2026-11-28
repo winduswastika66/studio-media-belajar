@@ -4,6 +4,7 @@
 - **Tahap:** 3. Pengembangan (ADDIE) — bagian video & audio
 - **Versi:** v1
 - **Status:** disetujui (27 November 2026)
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain instruksional (disetujui) bagian 4 (prinsip ≤ 60 dtk, tombol Ulang/Lambat/Sudut), 7.2 (K-VID, K-KRT, K-TIR, K-LVL), 7.4 (aksesibilitas, offline), 11 (aset); analisis bagian 4.2 (720p, ukuran video dikendalikan)
 - **Disusun oleh:** agent `produser-video` (dibuat dengan bantuan AI)
@@ -14,7 +15,7 @@
 
 ```
 Rekaman guru (Drive 01-mentah) ─┐
-Animasi Lumo (04-animasi)  ─────┼─► 1 Pilih take ─► 2 Potong ─► 3 Rapikan gambar ─► 4 Susun per struktur
+Animasi Movira (04-animasi)  ─────┼─► 1 Pilih take ─► 2 Potong ─► 3 Rapikan gambar ─► 4 Susun per struktur
 Audio ElevenLabs (03-audio) ────┘                                                         │
                                   9 Unggah & catat ◄─ 8 QC ◄─ 7 Ekspor ◄─ 6 Subtitle ◄─ 5 Gerak lambat + penanda + suara
 ```
@@ -65,7 +66,7 @@ Narasi Narator di naskah hanya ±10–15 dtk per video; bagian lain sengaja **ta
 | Format cadangan | Subtitle **tertanam** (*burned-in*) hanya untuk versi media sosial |
 | Tampilan | Maks. **2 baris**, ±32 karakter per baris; huruf sans-serif besar (≥ 40 px pada 720p); teks putih di kotak hitam semi-transparan (kontras ≥ 4,5:1); tampil minimal 1,5 dtk |
 | Posisi | Pada video demonstrasi, **kaki model ada di bawah layar** → subtitle diletakkan **di atas** atau di **bilah di luar area video** (diatur aplikasi), agar tidak menutupi kaki |
-| Penutur | Bila dua penutur dalam satu video, awali dengan nama: "Lumo: …" |
+| Penutur | Bila dua penutur dalam satu video, awali dengan nama: "Movir: …" |
 | Bunyi penting | Tulis dalam kurung siku: [bunyi sinyal], [musik riang], [tet-tet] |
 | Pembuatan waktu | Karena teks dan file audio per baris sudah ada, waktu subtitle dapat dibuat otomatis dari durasi tiap file audio (mis. skrip kecil atau fitur caption di Remotion), lalu dicek manual di Subtitle Edit. **Jangan** memakai layanan transkripsi berbayar/berkredit |
 
@@ -92,7 +93,7 @@ Narasi Narator di naskah hanya ±10–15 dtk per video; bagian lain sengaja **ta
 | Klip kartu langkah | 3 dtk | ≤ 0,5 MB |
 | Klip level V-10 | 5 dtk | ≤ 1 MB |
 | Klip siluet V-11 | 5 dtk | ≤ 0,3 MB |
-| Klip animasi Lumo (warna datar) | 5–8 dtk | ≤ 0,8 MB |
+| Klip animasi Movira (warna datar) | 5–8 dtk | ≤ 0,8 MB |
 | Jeda gerak V-08 | 90 dtk | ≤ 10 MB |
 | Narasi MP3 per baris | ≤ 15 dtk | ≤ 0,15 MB |
 
@@ -107,7 +108,7 @@ Narasi Narator di naskah hanya ±10–15 dtk per video; bagian lain sengaja **ta
 | Audio (rapikan, kenyaringan, efek ringan robot) | **Audacity** (sumber terbuka) | Fitur Loudness Normalization |
 | Subtitle | **Subtitle Edit** (Windows, sumber terbuka) atau **Aegisub** | Bisa menyimpan .vtt |
 | Penanda panah/lingkaran | Fitur teks/bentuk di penyunting video, atau gambar PNG dari 04-visual | Satu gaya untuk semua video |
-| Animasi Lumo | Remotion (lihat rencana animasi; lisensi **[perlu verifikasi]**), atau keyframe di Kdenlive/CapCut | |
+| Animasi Movira | Remotion (lihat rencana animasi; lisensi **[perlu verifikasi]**), atau keyframe di Kdenlive/CapCut | |
 | Cek ukuran & info file | **MediaInfo** (gratis) | Cek resolusi, bitrate, ukuran |
 | Musik & efek bunyi | Musik buatan sendiri/orisinal, atau pustaka bebas royalti dengan lisensi jelas (catat sumber & lisensinya di log) | Hindari lagu populer |
 
@@ -116,7 +117,7 @@ Canva boleh dipakai untuk kartu judul/sampul; **fitur AI atau ekspor yang memaka
 ## 6. Checklist QC sebelum video diserahkan untuk approval
 
 - [ ] Teknik gerak benar dan sesuai kriteria rubrik (dicek pemilik sebagai guru PJOK)
-- [ ] Durasi video demonstrasi 30–60 dtk; animasi Lumo bicara ≤ 15 dtk per kemunculan
+- [ ] Durasi video demonstrasi 30–60 dtk; animasi Movira bicara ≤ 15 dtk per kemunculan
 - [ ] Gerak lambat halus; penanda muncul tepat di bagian tubuh yang dimaksud
 - [ ] Narasi sesuai ID baris, tidak terpotong, jelas di speaker TV; tidak ada suara rekaman asli yang mengganggu
 - [ ] Subtitle .vtt ada, sinkron, tidak menutupi kaki, kontras cukup

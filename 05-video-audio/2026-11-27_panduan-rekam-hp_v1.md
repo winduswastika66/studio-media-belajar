@@ -3,6 +3,7 @@
 - **Sasaran:** Pemilik proyek / rekan guru PJOK yang merekam video demonstrasi gerak Pertemuan 1–2 (bukan videografer)
 - **Versi:** v1 · **Tanggal:** 27 November 2026
 - **Status:** disetujui (27 November 2026)
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Dipakai bersama:** `2026-11-27_shot-list-rekaman-guru-p1-p2_v1.md`
 - **Disusun oleh:** agent `produser-video` (dibuat dengan bantuan AI)
 
@@ -73,7 +74,7 @@ PJOK-Gerak-Ceria/05-video-audio/
 │   └── 2026-12-___sesi2-P2/
 ├── 02-klip-terpilih/P1/  dan  P2/
 ├── 03-audio-narasi/          (nanti: file ElevenLabs)
-├── 04-animasi-lumo/
+├── 04-animasi-movira/
 ├── 05-proyek-edit/
 ├── 06-subtitle/
 └── 07-ekspor-final-720p/

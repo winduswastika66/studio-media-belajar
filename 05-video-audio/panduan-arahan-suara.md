@@ -1,7 +1,8 @@
 # Panduan Arahan Suara (Voice Direction)
 
-- **Sasaran:** semua naskah suara proyek (Lumo, narator, teman sekelas virtual, konten medsos)
+- **Sasaran:** semua naskah suara proyek (Movira, narator, teman sekelas virtual, konten medsos)
 - **Status:** disetujui pemilik (28 November 2026)
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Sumber:** panduan dari pemilik proyek, disesuaikan untuk anak SD dan model ElevenLabs `eleven_v4`
 
 > **PRINSIP UTAMA: READ WITH MEANING, SPEAK WITH EMOTION, DELIVER WITH CONTROL.**
@@ -51,7 +52,7 @@ Variasikan tempo, tekan kata bermakna, ubah nada, bangun ketegangan bertahap, be
 Napas di titik wajar; jangan paksakan kalimat panjang; hindari suara napas mengganggu; stabil saat emosional.
 
 ### 12. ATURAN PENTING
-1. Pahami isi sebelum menentukan ekspresi. 2. Jangan menambah kata/mengubah makna. 3. Jangan berlebihan. 4. Tidak semua dramatis. 5. Jangan seperti robot (kecuali karakter robot—lihat Lumo). 6. Tempo bervariasi. 7. Tekan hanya kata penting. 8. Emosi dari konteks, bukan tanda baca. 9. Transisi emosi alami. 10. Kejelasan dan kenyamanan pendengar diutamakan.
+1. Pahami isi sebelum menentukan ekspresi. 2. Jangan menambah kata/mengubah makna. 3. Jangan berlebihan. 4. Tidak semua dramatis. 5. Jangan seperti robot (kecuali karakter robot—lihat Movira). 6. Tempo bervariasi. 7. Tekan hanya kata penting. 8. Emosi dari konteks, bukan tanda baca. 9. Transisi emosi alami. 10. Kejelasan dan kenyamanan pendengar diutamakan.
 
 ### 13. FORMAT ANOTASI
 ```
@@ -80,7 +81,7 @@ Manusiawi, natural, dinamis; pendengar bisa membedakan kalimat informatif, emosi
 ### Profil karakter
 | Karakter | Suara | Arah dasar |
 |---|---|---|
-| **Lumo** | ElevenLabs "Tio" + **efek robot R2** (ffmpeg, setelah generate) | Playful, Curious, Excited; timbre bright. Saat **[UPS]** (gerak salah): terkejut ringan → bingung yang lucu (bukan sedih). Saat berhasil: Proud + Happy level 3–4. |
+| **Movira** | ElevenLabs "Tio" + **efek robot R2** (ffmpeg, setelah generate) | Playful, Curious, Excited; timbre bright. Saat **[UPS]** (gerak salah): terkejut ringan → bingung yang lucu (bukan sedih). Saat berhasil: Proud + Happy level 3–4. |
 | **Narator** | ElevenLabs "Mawar" | Calm, Warm, Sincere; delivery narration; pace lambat; jeda setelah tiap langkah. |
 | **Teman sekelas virtual** (bila dipakai) | belum dipilih | Excited/Happy, level 3; hanya contoh jawaban pertama, pancingan, sorakan. |
 
@@ -108,12 +109,12 @@ Aturan teknis:
 - Tag menjelaskan **cara bicara**, bukan aksi (bukan `[melompat]`).
 - Jangan menambah atau mengubah kata naskah saat menerjemahkan.
 - Model tanpa tag (`eleven_multilingual_v2`, flash, turbo) membacakan isi kurung → jangan pakai tag di model itu.
-- Efek robot Lumo (R2) diterapkan **setelah** audio jadi, dengan resep ffmpeg yang sama untuk semua klip.
+- Efek robot Movira (R2) diterapkan **setelah** audio jadi, dengan resep ffmpeg yang sama untuk semua klip.
 
 ### Contoh
 Naskah kerja:
 > [EMOTION: Playful → Surprised → Curious] [INTENSITY: 3] [PAUSE: sedang setelah "Eh?"] [EMPHASIS: kaku]
-> **Lumo (P1-S10-L02):** "Jalan, jalan... Eh? Kok badanku kaku begini?"
+> **Movira (P1-S10-L02):** "Jalan, jalan... Eh? Kok badanku kaku begini?"
 
 Dikirim ke ElevenLabs:
 > `[playful] Jalan, jalan... [surprised] Eh? [pause] [curious] Kok badanku KAKU begini?`

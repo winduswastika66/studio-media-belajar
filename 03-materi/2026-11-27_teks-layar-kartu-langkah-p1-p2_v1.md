@@ -4,8 +4,9 @@
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
 - **Status:** disetujui (27 November 2026)
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Tanggal:** 27 November 2026
-- **Dasar:** desain bagian 7.2, 7.4, 8, 11.2; naskah `03-materi/2026-11-27_naskah-narasi-lumo-p1-p2_v1.md`
+- **Dasar:** desain bagian 7.2, 7.4, 8, 11.2; naskah `03-materi/2026-11-28_naskah-narasi-movira-p1-p2_v2.md`
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)
 
 ---
@@ -30,25 +31,25 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 
 | Scene | Layar | Teks layar | Catatan tampilan | Alt text layar |
 |---|---|---|---|---|
-| P1-S01 | K-SIN | **1 · 2 · 3** | Angka muncul satu per satu mengikuti nada | Lumo muncul dari bawah layar dengan lampu dada berkedip; angka satu, dua, tiga muncul bergantian. |
-| P1-S02 | K-SAL | **Halo!** | Di atas kepala Lumo | Lumo, robot kecil bulat, melambai; di belakangnya pantai sebuah pulau. |
+| P1-S01 | K-SIN | **1 · 2 · 3** | Angka muncul satu per satu mengikuti nada | Movira muncul dari bawah layar dengan lampu dada berkedip; angka satu, dua, tiga muncul bergantian. |
+| P1-S02 | K-SAL | **Halo!** | Di atas kepala Movira | Movira, robot kecil bulat, melambai; di belakangnya pantai sebuah pulau. |
 | P1-S03 | K-ATR | **Lihat · Dengar · Tenang · Antre** (1 kata di bawah tiap ikon) | Ikon yang disentuh membesar | Empat gambar aturan: mata, telinga, jari di bibir, anak-anak berbaris. |
 | P1-S04 | K-TIM | **1 2 3 4 5** (di bawah ikon tim) | Bintang di bawah angka | Lima ikon tim bernomor: matahari, daun, ombak, bunga, batu, masing-masing dengan kolom bintang. |
 | P1-S05 | K-MIS | **Misi 1** | 2 kepingan berkedip | Peta Pulau Gerak dengan enam kepingan roda gigi; dua kepingan bergambar kaki berjalan dan kaki berlari berkedip. |
-| P1-S06 | K-JDA | **1:30** (timer) | Timer besar di kanan atas area anak | Lumo bergerak: tepuk tangan, angkat lutut, putar lengan, jinjit; timer hitung mundur. |
+| P1-S06 | K-JDA | **1:30** (timer) | Timer besar di kanan atas area anak | Movira bergerak: tepuk tangan, angkat lutut, putar lengan, jinjit; timer hitung mundur. |
 | P1-S07 | Ingat-ingat | **?** | Dua gambar berdampingan | Gambar pertama: anak berjalan ke sekolah membawa tas. Gambar kedua: anak-anak berlari bermain kejar-kejaran di halaman. |
 | P1-S08 | K-VID | **Berjalan** | Judul hilang setelah 3 dtk; panah ke lengan dan tumit | Video guru berjalan lurus dilihat dari samping lalu dari depan; panah kecil menunjuk lengan dan tumit. |
 | P1-S09 | K-KRT | **1 Tegak · 2 Ayun · 3 Tapak** | Lihat kartu KL-JLN-1 s.d. 3 | Tiga kartu langkah berjalan berdampingan. |
-| P1-S10 | K-TIR | **0:20** (timer) | Lumo di pojok kanan bawah | Video berjalan diulang; Lumo kecil di pojok mencoba berjalan, awalnya lengan kaku lalu berayun. |
-| P1-S11 | K-MIS | **Jalan** + centang grafis | Centang = grafis | Kepingan Jalan terbang masuk ke dada Lumo dan lampu dadanya menyala. |
+| P1-S10 | K-TIR | **0:20** (timer) | Movira di pojok kanan bawah | Video berjalan diulang; Movira kecil di pojok mencoba berjalan, awalnya lengan kaku lalu berayun. |
+| P1-S11 | K-MIS | **Jalan** + centang grafis | Centang = grafis | Kepingan Jalan terbang masuk ke dada Movira dan lampu dadanya menyala. |
 | P1-S12 | K-VID | **Berlari** | Lingkaran sorot saat kedua kaki melayang | Video guru berlari dari samping, lalu diperlambat; lingkaran menyorot saat kedua kaki tidak menyentuh tanah. |
 | P1-S13 | K-KRT | **1 Tekuk · 2 Ayun · 3 Terbang** | Lihat kartu KL-LRI-1 s.d. 3 | Tiga kartu langkah berlari berdampingan. |
-| P1-S14 | K-TIR | **0:20** (timer) | — | Video lari di tempat; Lumo ikut berlari di tempat. |
+| P1-S14 | K-TIR | **0:20** (timer) | — | Video lari di tempat; Movira ikut berlari di tempat. |
 | P1-S15 | K-SIN | **1 · 2 · 3** | Sama dengan S01 | Sama dengan P1-S01. |
-| P1-S16 | Tubuhku Bekerja | (tanpa teks) | Bagian tubuh menyala bila benar | Lumo berdiri besar; kaki, lengan, dan lutut dapat disentuh dan menyala. |
+| P1-S16 | Tubuhku Bekerja | (tanpa teks) | Bagian tubuh menyala bila benar | Movira berdiri besar; kaki, lengan, dan lutut dapat disentuh dan menyala. |
 | P1-S17 | K-GM1 | **?** | Lihat bank soal GM1 | Klip bayangan hitam orang bergerak, lalu dua atau tiga gambar pilihan besar. |
-| P1-S18 | K-GM2 | **Benar · Ups** (pada 2 tombol) | Tombol Benar: jempol, hijau. Tombol Ups: wajah bingung, oranye. Bentuk ikon berbeda, bukan hanya warna | Lumo memperagakan gerak; di bawahnya tombol jempol bertuliskan Benar dan tombol wajah bingung bertuliskan Ups. |
-| P1-S19 | K-MIS | **Lari** + centang grafis | — | Kepingan Lari masuk ke dada Lumo; Lumo berlari kecil mengelilingi layar. |
+| P1-S18 | K-GM2 | **Benar · Ups** (pada 2 tombol) | Tombol Benar: jempol, hijau. Tombol Ups: wajah bingung, oranye. Bentuk ikon berbeda, bukan hanya warna | Movira memperagakan gerak; di bawahnya tombol jempol bertuliskan Benar dan tombol wajah bingung bertuliskan Ups. |
+| P1-S19 | K-MIS | **Lari** + centang grafis | — | Kepingan Lari masuk ke dada Movira; Movira berlari kecil mengelilingi layar. |
 | P1-S20 | K-POS | **1 2 3 4 5** | Nama pos **tidak** ditulis di denah (dibacakan); nama pos ada di kartu pos besar | Denah lapangan dengan lima pos bernomor bergambar, ikon tim di pos awal, dan panah searah jarum jam. |
 | P1-S21 | K-LVL | **★ · ★★ · ★★★** | Bintang = grafis | Tiga klip pendek lari: 10 meter, 15 meter, dan 15 meter sambil mengambil kantong biji. |
 | P1-S22 | K-AMN | **Aman** | 3 ikon tanpa teks | Tiga ikon: dua anak berjarak, anak berlari dengan mata ke depan, peluit dengan anak berdiri diam. |
@@ -60,7 +61,7 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 | Scene | Layar | Teks layar | Catatan tampilan | Alt text layar |
 |---|---|---|---|---|
 | P2-S01 | K-SIN | **1 · 2 · 3** | Sama dengan P1 | Sama dengan P1-S01. |
-| P2-S02 | K-SAL | **Halo!** | Lumo berjalan lalu berlari benar | Lumo melambai, lalu berjalan dan berlari dengan lengan berayun. |
+| P2-S02 | K-SAL | **Halo!** | Movira berjalan lalu berlari benar | Movira melambai, lalu berjalan dan berlari dengan lengan berayun. |
 | P2-S03 | K-ATR | **Lihat · Dengar · Tenang · Antre** | Ikon Antre berdenyut pelan | Empat gambar aturan; gambar anak berbaris tampak lebih menonjol. |
 | P2-S04 | K-TIM | **1 2 3 4 5** | Bintang mulai dari 0 | Lima ikon tim bernomor dengan kolom bintang kosong. |
 | P2-S05 | K-MIS | **Misi 2** | 2 kepingan menyala, 2 berkedip | Peta Pulau Gerak; kepingan jalan dan lari menyala, kepingan bergambar kaki melompat dan kaki meloncat berkedip. |
@@ -68,16 +69,16 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 | P2-S07 | Ingat-ingat | **?** | Dua gambar | Gambar pertama: genangan air kecil di jalan menuju sekolah. Gambar kedua: katak di atas daun teratai. |
 | P2-S08 | K-VID | **Melompat** | Jejak **1 → 2** muncul di tanah setelah pendaratan | Video guru melompati dua tali di tanah dengan tolakan satu kaki, dilihat dari samping lalu diperlambat; jejak satu kaki lalu dua kaki muncul. |
 | P2-S09 | K-KRT | **1 Satu Kaki · 2 Ayun · 3 Mendarat** | Lihat KL-LMP-1 s.d. 3 | Tiga kartu langkah melompat berdampingan. |
-| P2-S10 | K-TIR | **0:20** | — | Video lompatan kecil di tempat; Lumo mencoba, mendarat satu kaki dan oleng, lalu mendarat dua kaki. |
-| P2-S11 | K-MIS | **Lompat** + centang grafis | — | Kepingan Lompat masuk ke dada Lumo. |
+| P2-S10 | K-TIR | **0:20** | — | Video lompatan kecil di tempat; Movira mencoba, mendarat satu kaki dan oleng, lalu mendarat dua kaki. |
+| P2-S11 | K-MIS | **Lompat** + centang grafis | — | Kepingan Lompat masuk ke dada Movira. |
 | P2-S12 | K-VID | **Meloncat** | Jejak **2 → 2** muncul | Video guru meloncat ke dalam lingkaran dengan dua kaki, dari samping dan depan, lalu diperlambat; jejak dua kaki lalu dua kaki muncul. |
 | P2-S13 | K-KRT | **1 Tekuk · 2 Dua Kaki · 3 Mendarat** | Lihat KL-LNC-1 s.d. 3 | Tiga kartu langkah meloncat berdampingan. |
-| P2-S14 | K-TIR | **0:20** | — | Video loncatan kecil di tempat; Lumo ikut meloncat. |
+| P2-S14 | K-TIR | **0:20** | — | Video loncatan kecil di tempat; Movira ikut meloncat. |
 | P2-S15 | K-SIN | **1 · 2 · 3** | — | Sama dengan P1-S01. |
 | P2-S16 | K-JJK | (tanpa teks; grafis **1 → 2** dan **2 → 2**) | Angka di jejak = grafis besar | Dua kartu jejak kaki besar: kartu bingkai bulat berisi satu jejak lalu dua jejak; kartu bingkai persegi berisi dua jejak lalu dua jejak. |
 | P2-S17 | K-GM4 | **1 → 2 · 2 → 2** (grafis jejak) | Lihat bank soal GM4 | Klip gerak pendek di atas, dua kartu jejak di bawah sebagai tempat menyeret. |
 | P2-S18 | K-GM3 | **1 · 2 · 3** (kotak kosong) | Kartu acak di bawah | Tiga kotak kosong bernomor di atas dan tiga kartu langkah acak di bawah. |
-| P2-S19 | K-MIS | **Loncat** + centang grafis | — | Kepingan Loncat masuk ke dada Lumo; Lumo meloncat ke dalam lingkaran. |
+| P2-S19 | K-MIS | **Loncat** + centang grafis | — | Kepingan Loncat masuk ke dada Movira; Movira meloncat ke dalam lingkaran. |
 | P2-S20 | K-POS | **1 2 3 4 5** | — | Denah lapangan dengan lima pos: sungai dua tali, lingkaran simpai, garis katak, kardus rendah, dan pos guru. |
 | P2-S21 | K-LVL | **★ · ★★ · ★★★** | — | Tiga klip lompat sungai: sungai sempit, sedang, dan lebar. |
 | P2-S22 | K-AMN | **Aman** | 3 ikon | Tiga ikon: anak menunggu di belakang garis, anak mendarat dengan lutut menekuk, peluit dengan anak berdiri diam. |
@@ -88,7 +89,7 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 
 ## C. Kartu Langkah Gerak (4 gerak × 3 langkah)
 
-Dipakai di layar K-KRT (TV), game GM3 (kartu yang diseret), dan **versi cetak** (lihat bagian D). Setiap kartu: angka langkah + **satu gambar pose** + kata kunci. Model gambar = **guru/orang dewasa** sesuai keputusan pemilik (gambar ilustrasi digambar dari foto video demonstrasi), **bukan Lumo**, karena kartu menunjukkan gerak yang benar. Semua kartu digambar **tampak samping** (acuan utama). Model memakai **pita merah** (bergaris putih bila perlu) di pergelangan kaki dan pergelangan tangan **sisi yang sama**; kartu dan narasi **tidak memakai kata kanan/kiri** (keputusan pemilik 27-11-2026), karena siswa meniru seperti cermin.
+Dipakai di layar K-KRT (TV), game GM3 (kartu yang diseret), dan **versi cetak** (lihat bagian D). Setiap kartu: angka langkah + **satu gambar pose** + kata kunci. Model gambar = **guru/orang dewasa** sesuai keputusan pemilik (gambar ilustrasi digambar dari foto video demonstrasi), **bukan Movira**, karena kartu menunjukkan gerak yang benar. Semua kartu digambar **tampak samping** (acuan utama). Model memakai **pita merah** (bergaris putih bila perlu) di pergelangan kaki dan pergelangan tangan **sisi yang sama**; kartu dan narasi **tidak memakai kata kanan/kiri** (keputusan pemilik 27-11-2026), karena siswa meniru seperti cermin.
 
 Kata kunci sengaja **sejajar** antara melompat dan meloncat (langkah tolakan memuat jumlah kaki; langkah akhir sama-sama "Mendarat") agar perbedaannya menonjol (signaling). Definisi melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki (dikonfirmasi pemilik 27-11-2026).
 
@@ -157,7 +158,7 @@ Ketentuan cetak: hitam-putih tetap terbaca (jangan bergantung pada warna), kerta
 | UI-02 | Tombol game | **Benar** · **Ups** | Lihat P1-S18 |
 | UI-03 | Level | ★ · ★★ · ★★★ | Alt: "Satu bintang, mudah. Dua bintang, sedang. Tiga bintang, tantangan." |
 | UI-04 | Timer | m:ss (angka besar) | Disertai lingkaran yang menyusut (tanpa perlu membaca angka) |
-| UI-05 | **Kredit (Menu Guru / layar akhir)** | "Suara Lumo dan narator dibuat dengan AI (ElevenLabs). Tokoh Lumo adalah rancangan orisinal." | Wajib tampil bila aplikasi atau cuplikannya dipublikasikan (aturan kejujuran AI) |
+| UI-05 | **Kredit (Menu Guru / layar akhir)** | "Suara Movira dan narator dibuat dengan AI (ElevenLabs). Tokoh Movira (panggilan Movir) adalah rancangan orisinal." | Wajib tampil bila aplikasi atau cuplikannya dipublikasikan (aturan kejujuran AI) |
 
 ---
 

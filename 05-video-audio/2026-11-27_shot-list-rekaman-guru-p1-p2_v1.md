@@ -4,6 +4,7 @@
 - **Tahap:** 3. Pengembangan (ADDIE) — bagian video & audio
 - **Versi:** v1
 - **Status:** disetujui (27 November 2026)
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Tanggal:** 27 November 2026
 - **Dasar:** `02-desain/2026-11-27_desain-instruksional-lokomotor-fase-a_v1.md` (disetujui) — storyboard bagian 8, bank pos 5.3–5.4, rubrik 10.2, daftar aset 11.1, keputusan pemilik bagian 13.
 - **Disusun oleh:** agent `produser-video` (dibuat dengan bantuan AI; teknik gerak wajib dicek pemilik sebagai guru PJOK)
@@ -16,7 +17,7 @@
 | Hal | Isi |
 |---|---|
 | Yang direkam | Guru/orang dewasa memperagakan **berjalan, berlari, melompat, meloncat** + contoh **level ★/★★/★★★** di setiap pos praktik P1–P2 |
-| Yang **tidak** direkam | Contoh gerak **salah** (diperankan animasi Lumo), siswa, adegan cerita |
+| Yang **tidak** direkam | Contoh gerak **salah** (diperankan animasi Movira), siswa, adegan cerita |
 | Jumlah klip berbeda (shot) | **52 shot — versi LENGKAP dipilih pemilik** (P1 = 27, P2 = 25), termasuk 7 shot tampak atas |
 | Jumlah file mentah | ±115–135 file (2–3 kali ulang/take per shot) |
 | Waktu rekam | **±5 jam**, dibagi **2 sesi × ±2,5 jam** (Sesi 1 = P1, Sesi 2 = P2) |
@@ -58,7 +59,7 @@
 
 Kolom "Durasi" = **lama merekam satu take** / **bagian yang kira-kira dipakai** di video akhir.
 
-> **Keputusan pemilik (27-11-2026):** layar P2-S10 (tiru melompat kecil di tempat) **tidak memakai klip video**; guru memperagakan langsung di kelas setelah animasi Lumo ANI-21. Tidak perlu shot tambahan.
+> **Keputusan pemilik (27-11-2026):** layar P2-S10 (tiru melompat kecil di tempat) **tidak memakai klip video**; guru memperagakan langsung di kelas setelah animasi Movira ANI-21. Tidak perlu shot tambahan.
 
 ### Blok A — Lintasan lurus: berjalan & berlari (Sesi 1, P1) · ±35 menit
 
@@ -185,7 +186,7 @@ Direkam **setelah Blok E**, saat semua pos P2 masih terpasang. Cara merekam sama
 | **V-10** Contoh level (28 klip akhir × ±5 dtk: P1 = 15, P2 = 13) | No 11–23 dan 33–45 (26 rekaman) + klip 17–18 dipakai ulang untuk Pos 5 P1 ★/★★ | |
 | **V-11** Siluet untuk game Tebak Gerak (6 × 5 dtk) | V-01-1, V-02-1, V-03-1, V-04-1, V-10-P2-3-1 (loncat katak), V-03-4 | Latar polos membantu membuat siluet |
 | **Game Pasangkan Jejak** (GM4) | V-03-1/V-10-P2-1-2 (melompat sungai), V-10-P2-3-1 (loncat katak), V-04-1 (loncat ke simpai), V-03-4 (lompat dengan awalan) | Desain menulis "klip anak"; sesuai keputusan pemilik diganti **klip guru** |
-| Contoh gerak **salah** (game Benar atau Ups) | — **tidak direkam** | Diperankan animasi Lumo (lihat rencana animasi) |
+| Contoh gerak **salah** (game Benar atau Ups) | — **tidak direkam** | Diperankan animasi Movira (lihat rencana animasi) |
 
 ---
 

@@ -4,6 +4,7 @@
 - **Tahap:** 2. Desain (ADDIE)
 - **Versi:** v1
 - **Status:** disetujui (27 November 2026)
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Tanggal:** 27 November 2026
 - **Dasar:** `00-ide/2026-11-27_brief-proyek-pjok-sd_v2.md`, `01-analisis/2026-11-27_analisis-kebutuhan-pjok-sd_v2.md` (disetujui pemilik)
 - **Disusun oleh:** agent `perancang-instruksional` (dibuat dengan bantuan AI; perlu ditinjau pemilik dan dosen pembimbing)
@@ -283,15 +284,15 @@ Guru menilai **rubrik berlari** di Pos 5 untuk semua siswa (data awal).
 
 Semua opsi adalah **rancangan orisinal**. Pada tahap Visual, desainer wajib memastikan bentuk, warna, dan nama tidak menyerupai karakter yang sudah ada (cek pencarian gambar dan merek dagang sebelum final).
 
-### Opsi A — "Lumo", robot kecil yang belajar bergerak
+### Opsi A — Movira (panggilan "Movir"; semula bernama Lumo), robot kecil yang belajar bergerak
 
 | Aspek | Rancangan |
 |---|---|
 | Sosok | Robot kecil bulat dari bahan daur ulang (badan kaleng, lengan per, kaki bantalan karet), lampu dada berubah warna sesuai perasaan |
 | Sifat | Polos, penasaran, mudah bersemangat, kadang **salah gerak dengan lucu** (lengan kaku saat lari, mendarat satu kaki saat meloncat) |
-| Gaya bicara | Kalimat pendek, ramah, ada bunyi khas "Bip-bip!". Contoh: "Bip-bip! Lumo mau belajar berlari. Teman-teman bisa ajari Lumo?" |
-| Cerita misi | Lumo terdampar dari **Pulau Gerak**. Mesinnya butuh **Kepingan Energi Gerak** (Jalan, Lari, Lompat, Loncat, Variasi, Kombinasi). Setiap pertemuan, kelas "mengajari" Lumo dan mengumpulkan satu/dua kepingan. Pertemuan 6: Lumo pulang. |
-| Kelebihan | Peran terbalik: **siswa menjadi "guru" bagi Lumo** — memancing perhatian dan keinginan menjelaskan (efek protégé pada agen yang diajari; Chase et al., 2009). Kesalahan gerak diperankan Lumo, **bukan anak sungguhan** — aman untuk game "Benar atau Ups". Bentuk sederhana, murah dianimasikan, netral gender. Tema daur ulang selaras dengan alat modifikasi. |
+| Gaya bicara | Kalimat pendek, ramah, ada bunyi khas "Bip-bip!". Contoh: "Bip-bip! Movir mau belajar berlari. Teman-teman bisa ajari Movir?" |
+| Cerita misi | Movira terdampar dari **Pulau Gerak**. Mesinnya butuh **Kepingan Energi Gerak** (Jalan, Lari, Lompat, Loncat, Variasi, Kombinasi). Setiap pertemuan, kelas "mengajari" Movira dan mengumpulkan satu/dua kepingan. Pertemuan 6: Movira pulang. |
+| Kelebihan | Peran terbalik: **siswa menjadi "guru" bagi Movira** — memancing perhatian dan keinginan menjelaskan (efek protégé pada agen yang diajari; Chase et al., 2009). Kesalahan gerak diperankan Movira, **bukan anak sungguhan** — aman untuk game "Benar atau Ups". Bentuk sederhana, murah dianimasikan, tokoh laki-laki (keputusan pemilik 28-11-2026). Tema daur ulang selaras dengan alat modifikasi. |
 | Risiko | Robot banyak dipakai di media anak → perlu desain yang benar-benar khas. |
 
 ### Opsi B — "Gesit", anak belalang dari Kebun Sekolah
@@ -316,7 +317,7 @@ Semua opsi adalah **rancangan orisinal**. Pada tahap Visual, desainer wajib mema
 | Kelebihan | Model sebaya mudah ditiru (sesuai prinsip pemodelan); keseimbangan gender; konteks budaya lokal; mudah diperluas ke kelas 3–6 (tokoh ikut "tumbuh"). |
 | Risiko | Gambar manusia lebih sulit dan mahal dianimasikan konsisten; bila Bayu memerankan kesalahan, perlu hati-hati agar tidak memberi kesan "anak laki-laki selalu salah" (bergantian). |
 
-**Rekomendasi perancang:** **Opsi A (Lumo)** untuk Fase A — paling kuat untuk masalah fokus (siswa diajak "mengajari"), aman untuk menampilkan contoh gerak salah, dan paling murah diproduksi. Opsi C cocok bila pemilik ingin satu tokoh untuk seluruh kelas 1–6. **Keputusan ada pada pemilik.**
+**Rekomendasi perancang:** **Opsi A (Movira)** untuk Fase A — paling kuat untuk masalah fokus (siswa diajak "mengajari"), aman untuk menampilkan contoh gerak salah, dan paling murah diproduksi. Opsi C cocok bila pemilik ingin satu tokoh untuk seluruh kelas 1–6. **Keputusan ada pada pemilik.**
 
 Contoh di bagian 8 memakai Opsi A; bila pemilik memilih opsi lain, cukup ganti nama, bunyi khas, dan latar.
 
@@ -425,37 +426,37 @@ modul:
 
 ## 8. Storyboard Mode Kelas — Pertemuan 1 (Berjalan & Berlari)
 
-Tokoh contoh: **Lumo** (Opsi A). Teks layar sengaja **sangat sedikit** (siswa belum lancar membaca); narasi yang menjelaskan. Total durasi: **35:00**.
+Tokoh contoh: **Movira** (Opsi A). Teks layar sengaja **sangat sedikit** (siswa belum lancar membaca); narasi yang menjelaskan. Total durasi: **35:00**.
 
 | No | Layar/Scene | Teks di layar | Visual | Audio/narasi | Interaksi | Durasi |
 |---|---|---|---|---|---|---|
-| 1 | K-SIN Sinyal Perhatian | **1 · 2 · 3** | Lumo muncul dari bawah layar, lampu dada berkedip; angka besar muncul satu per satu | Bunyi khas (3 nada naik). Lumo: "Satu, dua, tiga — mata ke layar!" (siswa: "Satu, dua — siap!") | Guru sentuh tombol Sinyal | 0:30 |
-| 2 | K-SAL Salam Lumo | **Halo!** | Lumo melambai, latar pantai Pulau Gerak di kejauhan | Lumo: "Bip-bip! Halo teman-teman! Aku Lumo. Aku robot yang belum pandai bergerak. Maukah kalian mengajariku?" | Siswa menjawab "Mau!"; guru sentuh Lanjut | 1:00 |
-| 3 | K-ATR Aturan Bergambar | (tanpa teks; tiap ikon diberi 1 kata kecil di bawahnya: **Lihat**, **Dengar**, **Tenang**, **Antre**) | 4 ikon besar: mata, telinga, jari di bibir, anak berbaris | Lumo membacakan tiap ikon: "Mata melihat. Telinga mendengar. Mulut tenang saat teman bicara. Tunggu giliran." | Guru/siswa sentuh tiap ikon → ikon membesar + narasi; siswa memperagakan isyarat (tunjuk mata, telinga, jari di bibir, tangan di pangkuan) | 1:30 |
-| 4 | K-TIM Papan Tim | **1 2 3 4 5** (di bawah ikon tim) | 5 ikon tim (Matahari, Daun, Ombak, Bunga, Batu), masing-masing 0 bintang | Lumo: "Ini tim kalian. Tim yang fokus dan saling membantu dapat bintang!" | Guru menyentuh ikon tim yang duduk paling rapi (+1 bintang, bunyi "ting") | 1:00 |
-| 5 | K-MIS Misi 1 | **Misi 1** | Peta Pulau Gerak; 6 kepingan berbentuk roda gigi, 2 berkedip: ikon kaki berjalan dan kaki berlari | Lumo: "Mesinku butuh Kepingan Energi. Hari ini kita cari dua: Kepingan Jalan dan Kepingan Lari!" | Siswa maju menyentuh 2 kepingan berkedip → kepingan bergoyang + narasi nama | 1:30 |
-| 6 | K-JDA Jeda Gerak 1 | Timer besar **1:30** | Lumo bergerak sederhana: tepuk tangan, angkat lutut di tempat, putar lengan, jinjit | Musik riang bertempo sedang; Lumo: "Ikuti aku! Tepuk… angkat lutut… putar lengan… jinjit!" | Siswa berdiri di tempat dan meniru; guru mengatur timer | 1:30 |
-| 7 | K-TIR Ingat-ingat | **?** | Dua foto/gambar: anak berjalan ke sekolah; anak berlari bermain kejar-kejaran | Lumo: "Kapan kalian berjalan? Kapan kalian berlari?" | Guru menunjuk 2–3 siswa menjawab; guru sentuh gambar sesuai jawaban → gambar membesar | 1:00 |
+| 1 | K-SIN Sinyal Perhatian | **1 · 2 · 3** | Movira muncul dari bawah layar, lampu dada berkedip; angka besar muncul satu per satu | Bunyi khas (3 nada naik). Movira: "Satu, dua, tiga — mata ke layar!" (siswa: "Satu, dua — siap!") | Guru sentuh tombol Sinyal | 0:30 |
+| 2 | K-SAL Salam Movira | **Halo!** | Movira melambai, latar pantai Pulau Gerak di kejauhan | Movira: "Bip-bip! Halo teman-teman! Aku Movir. Aku robot yang belum pandai bergerak. Maukah kalian mengajariku?" | Siswa menjawab "Mau!"; guru sentuh Lanjut | 1:00 |
+| 3 | K-ATR Aturan Bergambar | (tanpa teks; tiap ikon diberi 1 kata kecil di bawahnya: **Lihat**, **Dengar**, **Tenang**, **Antre**) | 4 ikon besar: mata, telinga, jari di bibir, anak berbaris | Movira membacakan tiap ikon: "Mata melihat. Telinga mendengar. Mulut tenang saat teman bicara. Tunggu giliran." | Guru/siswa sentuh tiap ikon → ikon membesar + narasi; siswa memperagakan isyarat (tunjuk mata, telinga, jari di bibir, tangan di pangkuan) | 1:30 |
+| 4 | K-TIM Papan Tim | **1 2 3 4 5** (di bawah ikon tim) | 5 ikon tim (Matahari, Daun, Ombak, Bunga, Batu), masing-masing 0 bintang | Movira: "Ini tim kalian. Tim yang fokus dan saling membantu dapat bintang!" | Guru menyentuh ikon tim yang duduk paling rapi (+1 bintang, bunyi "ting") | 1:00 |
+| 5 | K-MIS Misi 1 | **Misi 1** | Peta Pulau Gerak; 6 kepingan berbentuk roda gigi, 2 berkedip: ikon kaki berjalan dan kaki berlari | Movira: "Mesinku butuh Kepingan Energi. Hari ini kita cari dua: Kepingan Jalan dan Kepingan Lari!" | Siswa maju menyentuh 2 kepingan berkedip → kepingan bergoyang + narasi nama | 1:30 |
+| 6 | K-JDA Jeda Gerak 1 | Timer besar **1:30** | Movira bergerak sederhana: tepuk tangan, angkat lutut di tempat, putar lengan, jinjit | Musik riang bertempo sedang; Movira: "Ikuti aku! Tepuk… angkat lutut… putar lengan… jinjit!" | Siswa berdiri di tempat dan meniru; guru mengatur timer | 1:30 |
+| 7 | K-TIR Ingat-ingat | **?** | Dua foto/gambar: anak berjalan ke sekolah; anak berlari bermain kejar-kejaran | Movira: "Kapan kalian berjalan? Kapan kalian berlari?" | Guru menunjuk 2–3 siswa menjawab; guru sentuh gambar sesuai jawaban → gambar membesar | 1:00 |
 | 8 | K-VID Video Berjalan | **Berjalan** | Video anak/pemodel berjalan lurus, sudut samping lalu depan; panah kecil menunjuk lengan dan tumit | Narasi: "Ini berjalan. Badan tegak. Lengan berayun. Satu kaki selalu di tanah." Subtitle tampil | Tombol Ulang, Lambat, Sudut (guru) | 1:00 |
-| 9 | K-KRT Kartu Langkah Berjalan | **1 Tegak · 2 Ayun · 3 Tapak** | 3 kartu besar berdampingan: (1) badan tegak, mata ke depan; (2) lengan berayun berlawanan dengan kaki; (3) tumit lalu ujung kaki menapak | Lumo membacakan kartu yang disentuh, tiap kartu memutar klip 3 dtk | Siswa per tim maju menyentuh kartu 1, 2, 3 bergantian | 1:30 |
-| 10 | K-TIR Tiru di Tempat: Berjalan | Timer **0:20** | Video berjalan diulang; Lumo di pojok ikut mencoba, awalnya lengan kaku lalu benar | Lumo: "Ayo jalan di tempat! Lengan ikut berayun… Bip! Lumo juga bisa!" | Seluruh kelas berjalan di tempat 2 × 20 dtk; guru memberi umpan balik lisan | 1:30 |
-| 11 | K-MIS Kepingan Jalan | **Jalan ✓** (centang grafis) | Kepingan Jalan terbang masuk ke dada Lumo, lampu menyala | Bunyi "klik" + Lumo: "Kepingan Jalan terkumpul! Terima kasih!" | Guru beri bintang ke tim paling fokus | 0:30 |
+| 9 | K-KRT Kartu Langkah Berjalan | **1 Tegak · 2 Ayun · 3 Tapak** | 3 kartu besar berdampingan: (1) badan tegak, mata ke depan; (2) lengan berayun berlawanan dengan kaki; (3) tumit lalu ujung kaki menapak | Movira membacakan kartu yang disentuh, tiap kartu memutar klip 3 dtk | Siswa per tim maju menyentuh kartu 1, 2, 3 bergantian | 1:30 |
+| 10 | K-TIR Tiru di Tempat: Berjalan | Timer **0:20** | Video berjalan diulang; Movira di pojok ikut mencoba, awalnya lengan kaku lalu benar | Movira: "Ayo jalan di tempat! Lengan ikut berayun… Bip! Movir juga bisa!" | Seluruh kelas berjalan di tempat 2 × 20 dtk; guru memberi umpan balik lisan | 1:30 |
+| 11 | K-MIS Kepingan Jalan | **Jalan ✓** (centang grafis) | Kepingan Jalan terbang masuk ke dada Movira, lampu menyala | Bunyi "klik" + Movira: "Kepingan Jalan terkumpul! Terima kasih!" | Guru beri bintang ke tim paling fokus | 0:30 |
 | 12 | K-VID Video Berlari | **Berlari** | Video berlari, sudut samping; lalu gerak lambat 0,5× dengan lingkaran menyorot saat kedua kaki melayang | Narasi: "Ini berlari. Lebih cepat dari berjalan. Lihat — ada saat kaki terbang! Lengan menekuk dan berayun." | Ulang, Lambat, Sudut | 1:00 |
-| 13 | K-KRT Kartu Langkah Berlari | **1 Tekuk · 2 Ayun · 3 Terbang** | 3 kartu: (1) lengan menekuk; (2) lengan berayun berlawanan kaki; (3) kedua kaki melayang sebentar | Lumo membacakan kartu yang disentuh + klip 3 dtk | Siswa maju menyentuh kartu | 1:30 |
-| 14 | K-TIR Tiru di Tempat: Berlari | Timer **0:20** | Video lari di tempat; Lumo ikut | Lumo: "Lari di tempat! Lengan tekuk, ayun, ayun! … Berhenti! Patung!" | Kelas lari di tempat 2 × 20 dtk, jeda "patung" | 1:30 |
+| 13 | K-KRT Kartu Langkah Berlari | **1 Tekuk · 2 Ayun · 3 Terbang** | 3 kartu: (1) lengan menekuk; (2) lengan berayun berlawanan kaki; (3) kedua kaki melayang sebentar | Movira membacakan kartu yang disentuh + klip 3 dtk | Siswa maju menyentuh kartu | 1:30 |
+| 14 | K-TIR Tiru di Tempat: Berlari | Timer **0:20** | Video lari di tempat; Movira ikut | Movira: "Lari di tempat! Lengan tekuk, ayun, ayun! … Berhenti! Patung!" | Kelas lari di tempat 2 × 20 dtk, jeda "patung" | 1:30 |
 | 15 | K-SIN Sinyal (reset) | **1 · 2 · 3** | Sama dengan No 1 | Bunyi khas + "Mata ke layar!" | Siswa duduk kembali; guru memberi bintang tim yang paling cepat tenang | 0:30 |
-| 16 | K-GM Tubuhku Bekerja | (tanpa teks) | Lumo berdiri besar dengan bagian tubuh menyala satu per satu: kaki, lengan, lutut | Lumo: "Waktu berlari, bagian tubuh mana yang bekerja? Sentuh!" Lalu: "Bergerak membuat tubuh kuat dan sehat!" | Perwakilan 3 tim maju menyentuh bagian tubuh yang disebut; benar → bagian menyala + "ting" | 2:00 |
-| 17 | K-GM1 Tebak Gerak (4 butir) | **?** | Klip siluet 5 dtk → 2 gambar pilihan besar (berjalan / berlari), lalu 3 pilihan | Lumo: "Gerak apa ini? Tim Matahari, maju!" Benar: "Hebat!" Belum tepat: "Hampir! Lihat lagi, ya." (klip diputar ulang) | Perwakilan tim bergiliran maju menyentuh gambar; diskusi tim 10 dtk (timer) | 4:00 |
-| 18 | K-GM2 Benar atau Ups! (4 butir) | **Benar** / **Ups** (pada 2 tombol: jempol hijau, wajah bingung oranye) | Lumo memperagakan lari: (a) lengan diam kaku, (b) lengan berayun benar, (c) jalan sambil kedua kaki melompat-lompat, (d) berjalan tegak benar | Lumo: "Lumo sudah benar atau ups?" | Seluruh kelas menjawab dengan tubuh (berdiri tangan ke atas = Benar, jongkok = Ups); lalu 1 perwakilan tim menyentuh tombol | 4:00 |
-| 19 | K-MIS Kepingan Lari | **Lari ✓** | Kepingan Lari masuk ke dada Lumo; Lumo berlari kecil keliling layar dengan benar | Lumo: "Aku bisa berlari! Kepingan Lari terkumpul!" | — | 0:30 |
-| 20 | K-POS Peta Pos | **1 2 3 4 5** | Denah lapangan: 5 pos bergambar (Jembatan, Ular, Lari Kilat, Tangga, Pos Guru); ikon tim di pos awalnya; panah rotasi searah jarum jam | Lumo: "Di lapangan ada 5 pos. Tim kalian mulai di sini. Kalau bunyi 'tet-tet', pindah ke pos berikutnya, ikuti panah!" | Guru sentuh tiap pos → kartu pos besar muncul 10 dtk (gambar gerak) | 3:00 |
-| 21 | K-LVL Pilih Level | **★ · ★★ · ★★★** | Tiga contoh klip Pos 3 Lari Kilat: 10 m, 15 m, 15 m + ambil kantong biji | Lumo: "Setiap pos punya 3 bintang. Mulai dari yang kamu bisa. Berhasil 3 kali? Naik bintang!" | Siswa menunjukkan jumlah jari 1/2/3 untuk pilihannya | 1:30 |
-| 22 | K-AMN Aman di Lapangan | **Aman** | 3 ikon: jaga jarak (dua anak berjarak), lihat ke depan saat berlari, berhenti saat peluit | Lumo: "Jaga jarak. Mata ke depan. Peluit berbunyi? Berhenti!" | Siswa memperagakan "berhenti seperti patung" | 1:00 |
-| 23 | K-TUP Penutup | **2/6** (kepingan) | Peta misi: 2 kepingan menyala; papan poin semua tim; 3 gambar jempol (atas/datar/bawah) | Lumo: "Hari ini kita belajar berjalan dan berlari. Di lapangan, ajari aku lagi, ya! Tunjukkan jempolmu: sudah paham?" | Siswa mengangkat jempol; guru dapat menyentuh hitungan cepat (opsional) | 1:30 |
-| 24 | K-TUP Transisi | Timer **0:30** | Ikon barisan per tim, hitung mundur | Musik pendek berbaris; Lumo: "Baris per tim… siap ke lapangan!" | Siswa berbaris per tim | 0:30 |
+| 16 | K-GM Tubuhku Bekerja | (tanpa teks) | Movira berdiri besar dengan bagian tubuh menyala satu per satu: kaki, lengan, lutut | Movira: "Waktu berlari, bagian tubuh mana yang bekerja? Sentuh!" Lalu: "Bergerak membuat tubuh kuat dan sehat!" | Perwakilan 3 tim maju menyentuh bagian tubuh yang disebut; benar → bagian menyala + "ting" | 2:00 |
+| 17 | K-GM1 Tebak Gerak (4 butir) | **?** | Klip siluet 5 dtk → 2 gambar pilihan besar (berjalan / berlari), lalu 3 pilihan | Movira: "Gerak apa ini? Tim Matahari, maju!" Benar: "Hebat!" Belum tepat: "Hampir! Lihat lagi, ya." (klip diputar ulang) | Perwakilan tim bergiliran maju menyentuh gambar; diskusi tim 10 dtk (timer) | 4:00 |
+| 18 | K-GM2 Benar atau Ups! (4 butir) | **Benar** / **Ups** (pada 2 tombol: jempol hijau, wajah bingung oranye) | Movira memperagakan lari: (a) lengan diam kaku, (b) lengan berayun benar, (c) jalan sambil kedua kaki melompat-lompat, (d) berjalan tegak benar | Movira: "Movir sudah benar atau ups?" | Seluruh kelas menjawab dengan tubuh (berdiri tangan ke atas = Benar, jongkok = Ups); lalu 1 perwakilan tim menyentuh tombol | 4:00 |
+| 19 | K-MIS Kepingan Lari | **Lari ✓** | Kepingan Lari masuk ke dada Movira; Movira berlari kecil keliling layar dengan benar | Movira: "Aku bisa berlari! Kepingan Lari terkumpul!" | — | 0:30 |
+| 20 | K-POS Peta Pos | **1 2 3 4 5** | Denah lapangan: 5 pos bergambar (Jembatan, Ular, Lari Kilat, Tangga, Pos Guru); ikon tim di pos awalnya; panah rotasi searah jarum jam | Movira: "Di lapangan ada 5 pos. Tim kalian mulai di sini. Kalau bunyi 'tet-tet', pindah ke pos berikutnya, ikuti panah!" | Guru sentuh tiap pos → kartu pos besar muncul 10 dtk (gambar gerak) | 3:00 |
+| 21 | K-LVL Pilih Level | **★ · ★★ · ★★★** | Tiga contoh klip Pos 3 Lari Kilat: 10 m, 15 m, 15 m + ambil kantong biji | Movira: "Setiap pos punya 3 bintang. Mulai dari yang kamu bisa. Berhasil 3 kali? Naik bintang!" | Siswa menunjukkan jumlah jari 1/2/3 untuk pilihannya | 1:30 |
+| 22 | K-AMN Aman di Lapangan | **Aman** | 3 ikon: jaga jarak (dua anak berjarak), lihat ke depan saat berlari, berhenti saat peluit | Movira: "Jaga jarak. Mata ke depan. Peluit berbunyi? Berhenti!" | Siswa memperagakan "berhenti seperti patung" | 1:00 |
+| 23 | K-TUP Penutup | **2/6** (kepingan) | Peta misi: 2 kepingan menyala; papan poin semua tim; 3 gambar jempol (atas/datar/bawah) | Movira: "Hari ini kita belajar berjalan dan berlari. Di lapangan, ajari aku lagi, ya! Tunjukkan jempolmu: sudah paham?" | Siswa mengangkat jempol; guru dapat menyentuh hitungan cepat (opsional) | 1:30 |
+| 24 | K-TUP Transisi | Timer **0:30** | Ikon barisan per tim, hitung mundur | Musik pendek berbaris; Movira: "Baris per tim… siap ke lapangan!" | Siswa berbaris per tim | 0:30 |
 | | | | | | **Total** | **35:00** |
 
-Catatan produksi storyboard: tanda "✓" dan bintang di kolom teks adalah **elemen grafis**, bukan teks yang perlu dibaca. Semua narasi Lumo ≤ 15 detik per kemunculan.
+Catatan produksi storyboard: tanda "✓" dan bintang di kolom teks adalah **elemen grafis**, bukan teks yang perlu dibaca. Semua narasi Movira ≤ 15 detik per kemunculan.
 
 ---
 
@@ -468,7 +469,7 @@ Semua game dimainkan **klasikal per tim**: tim berdiskusi singkat (timer 10 deti
 | Kode | Jenis game | Tujuan & level | Mekanik | Contoh butir |
 |---|---|---|---|---|
 | **GM1** | **Tebak Gerak** (pilih gambar) | K1 – C1 | Klip siluet 5 dtk → 2–3 gambar pilihan besar → sentuh | (1) Siluet berjalan → pilihan: berjalan / berlari. (2) Siluet berlari dengan kedua kaki melayang → berjalan / berlari / meloncat. (3) Siluet tolakan dua kaki ke simpai → melompat / meloncat / berlari. (4) Siluet tolakan satu kaki melewati tali → melompat / meloncat / berjalan. |
-| **GM2** | **Benar atau Ups!** | K2 – C2 (membedakan gerak benar/kurang tepat), mendukung P1 | Tokoh memperagakan gerak (benar atau dengan 1 kesalahan) → kelas menjawab dengan tubuh → perwakilan sentuh tombol Benar/Ups | (1) Lumo berlari dengan lengan lurus kaku → **Ups** ("lengan harus menekuk dan berayun"). (2) Lumo meloncat dan mendarat dua kaki lutut menekuk → **Benar**. (3) Lumo meloncat lalu mendarat satu kaki dan oleng → **Ups**. (4) Lumo berjalan tegak, lengan berayun → **Benar**. |
+| **GM2** | **Benar atau Ups!** | K2 – C2 (membedakan gerak benar/kurang tepat), mendukung P1 | Tokoh memperagakan gerak (benar atau dengan 1 kesalahan) → kelas menjawab dengan tubuh → perwakilan sentuh tombol Benar/Ups | (1) Movira berlari dengan lengan lurus kaku → **Ups** ("lengan harus menekuk dan berayun"). (2) Movira meloncat dan mendarat dua kaki lutut menekuk → **Benar**. (3) Movira meloncat lalu mendarat satu kaki dan oleng → **Ups**. (4) Movira berjalan tegak, lengan berayun → **Benar**. |
 | **GM3** | **Susun Langkah** (seret–lepas) | K3 – C2 (mengurutkan) | 3 kartu langkah acak di bawah, 3 kotak kosong bernomor di atas → seret ke urutan benar; kartu "nempel" bila benar | (1) Meloncat: [Lutut menekuk, lengan ke belakang] → [Lengan mengayun, kaki menolak] → [Mendarat dua kaki, lutut menekuk]. (2) Berlari (P1): [Siap] → [Lengan tekuk-ayun] → [Kaki melayang]. (3) Kombinasi (P5): [Berjalan] → [Berlari] → [Melompat]. |
 | **GM4** | **Pasangkan Jejak** | K2 – C2 (membedakan melompat vs meloncat) | 2 kartu jejak kaki (1 → 2 dan 2 → 2) dan gambar/klip gerak → seret gerak ke jejak yang cocok | (1) Klip anak melompati "sungai" dengan tolakan satu kaki → jejak **1 → 2**. (2) Klip loncat katak → jejak **2 → 2**. (3) Klip loncat ke dalam simpai → **2 → 2**. (4) (kelas 2) Klip lompat ke depan dengan awalan lari → **1 → 2**. |
 | **GM5** | **Gerak yang Cocok** | K4 – C3 (menerapkan) | Gambar situasi sehari-hari → 3 ikon gerak → sentuh; lalu kelas **memperagakan** gerak itu di tempat 5 dtk | (1) Genangan air kecil di jalan → **melompat**. (2) Lorong perpustakaan yang tenang → **berjalan**. (3) Lomba lari di halaman → **berlari**. (4) Bermain "katak meloncat dari daun ke daun" → **meloncat**. |
@@ -653,7 +654,7 @@ Semua gambar perlu **teks alternatif** dan diuji kontras.
 
 | No | Keputusan | Pilihan | Rekomendasi perancang |
 |---|---|---|---|
-| 1 | **Tokoh pemandu** | A. Lumo (robot kecil yang diajari) · B. Gesit (belalang Kebun Sekolah) · C. Nara & Bayu (dua anak penjelajah) | **A (Lumo)** untuk Fase A; C bila ingin satu tokoh untuk kelas 1–6 |
+| 1 | **Tokoh pemandu** | A. Movira (robot kecil yang diajari) · B. Gesit (belalang Kebun Sekolah) · C. Nara & Bayu (dua anak penjelajah) | **A (Movira)** untuk Fase A; C bila ingin satu tokoh untuk kelas 1–6 |
 | 2 | Jumlah pertemuan modul | 6 pertemuan penuh · 4–5 pertemuan ringkas | **6** untuk kelas uji coba tesis; ringkas untuk pemakaian biasa kelas 2 |
 | 3 | Nama level di kartu dan layar | ★/★★/★★★ (bintang) · nama binatang (Semut/Kelinci/Kanguru) · Level 1/2/3 | **Bintang** — netral, tanpa label "lemah", mudah dipahami |
 | 4 | Model di video demonstrasi | Anak (perlu izin orang tua) · guru/orang dewasa · animasi | Prototipe: **guru/orang dewasa + animasi tokoh**; versi final: anak bila izin lengkap |
@@ -700,19 +701,19 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 ## 13. Keputusan Pemilik (27 November 2026)
 | No | Keputusan | Pilihan pemilik |
 |---|---|---|
-| 1 | Tokoh pemandu | **A. Lumo** (robot kecil dari barang bekas) |
-| 4 | Model di video demonstrasi | **Gabungan:** guru/dewasa untuk video demonstrasi gerak (akurat, tanpa izin orang tua); **animasi Lumo** untuk pembuka, cerita, dan contoh gerak "salah" |
+| 1 | Tokoh pemandu | **A. Movira** (semula Lumo; robot kecil dari barang bekas) |
+| 4 | Model di video demonstrasi | **Gabungan:** guru/dewasa untuk video demonstrasi gerak (akurat, tanpa izin orang tua); **animasi Movira** untuk pembuka, cerita, dan contoh gerak "salah" |
 | 5 | Suara narasi | **ElevenLabs (AI)** — setiap generate memakai kredit dan wajib minta izin pemilik dulu; tandai sebagai suara AI |
 | 9 | Prioritas prototipe | **Pertemuan 1–2 dulu** |
 | 2 | Jumlah pertemuan | Mengikuti rekomendasi: 6 pertemuan (belum dikonfirmasi eksplisit) |
 | 6 | Definisi melompat vs meloncat | **Dikonfirmasi pemilik** sesuai buku/ATP sekolah: melompat = tolakan 1 kaki, meloncat = tolakan 2 kaki |
 | — | Instruksi kanan/kiri (efek cermin) | Diserahkan ke tim: hindari kata kanan/kiri dalam instruksi siswa; pakai penanda visual (pita berwarna di satu kaki/tangan model) dan sudut samping sebagai acuan utama. Pemilik meminta **draf daftar hal yang harus ia siapkan/buat** |
-| — | Gaya visual | **Gaya A: kartun vektor datar** untuk Lumo dan aplikasi; **ikon jempol bergaya 3D** (tetap di dalam lingkaran latar) |
-| — | Layar P2-S10 (tiru melompat di tempat) | **Tanpa klip video**: animasi Lumo (ANI-21) lalu guru memperagakan langsung di kelas |
+| — | Gaya visual | **Gaya A: kartun vektor datar** untuk Movira dan aplikasi; **ikon jempol bergaya 3D** (tetap di dalam lingkaran latar) |
+| — | Layar P2-S10 (tiru melompat di tempat) | **Tanpa klip video**: animasi Movira (ANI-21) lalu guru memperagakan langsung di kelas |
 | — | Versi rekaman video | **Lengkap: 45 klip, ±4 jam dalam 2 sesi** (pemilik: tidak terburu-buru, utamakan kualitas) |
-| — | Suara | **Lumo**: ElevenLabs "Tio" (laki-laki) + **efek robot R2 (sedang)** diproses ffmpeg; **Narator**: ElevenLabs "Mawar" (perempuan). Suara siswa/siswi (teman sekelas virtual): belum diputuskan. Catatan: R2 dipilih (28-11-2026) menggantikan R3; cek kejelasan kata saat uji coba dengan siswa kelas 1 |
+| — | Suara | **Movira**: ElevenLabs "Tio" (laki-laki) + **efek robot R2 (sedang)** diproses ffmpeg; **Narator**: ElevenLabs "Mawar" (perempuan). Suara siswa/siswi (teman sekelas virtual): belum diputuskan. Catatan: R2 dipilih (28-11-2026) menggantikan R3; cek kejelasan kata saat uji coba dengan siswa kelas 1 |
 | 3, 7, 8, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
 
 ---
 
-> ✅ **Butuh approval:** Desain instruksional modul Pola Gerak Dasar Lokomotor Fase A selesai — 12 tujuan ABCD (kognitif C1–C3, psikomotor Dave P1–P3, afektif A1–A3) dengan target berbeda untuk kelas 1 dan kelas 2; strategi Gagné (sesi materi) + demonstrasi–latihan dengan pos & rotasi dan 3 level bintang (sesi praktik) + gamifikasi ringan berbasis tim; peta 6 pertemuan (pengenalan → variasi → kombinasi) dengan jalur kelas 1/kelas 2; alur menit per menit sesi materi 35 menit dan praktik 70 menit (dengan Pos Amatan Guru); 3 opsi tokoh orisinal (rekomendasi: Lumo); sitemap Mode Kelas, Mode Lapangan, Menu Guru, dan template modul yang dapat dipakai ulang; storyboard 24 scene pertemuan 1; 5 jenis game sentuh; rubrik 3 kriteria × 4 predikat, asesmen sikap "catat yang menonjol", tabel constructive alignment dan kisi-kisi; daftar aset produksi; serta 10 keputusan untuk pemilik (bagian 12). Bagian bertanda [perlu verifikasi] (teks CP resmi, definisi melompat/meloncat, kesesuaian dengan TGMD-3) perlu dicek sebelum Development — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Desain instruksional modul Pola Gerak Dasar Lokomotor Fase A selesai — 12 tujuan ABCD (kognitif C1–C3, psikomotor Dave P1–P3, afektif A1–A3) dengan target berbeda untuk kelas 1 dan kelas 2; strategi Gagné (sesi materi) + demonstrasi–latihan dengan pos & rotasi dan 3 level bintang (sesi praktik) + gamifikasi ringan berbasis tim; peta 6 pertemuan (pengenalan → variasi → kombinasi) dengan jalur kelas 1/kelas 2; alur menit per menit sesi materi 35 menit dan praktik 70 menit (dengan Pos Amatan Guru); 3 opsi tokoh orisinal (rekomendasi: Movira); sitemap Mode Kelas, Mode Lapangan, Menu Guru, dan template modul yang dapat dipakai ulang; storyboard 24 scene pertemuan 1; 5 jenis game sentuh; rubrik 3 kriteria × 4 predikat, asesmen sikap "catat yang menonjol", tabel constructive alignment dan kisi-kisi; daftar aset produksi; serta 10 keputusan untuk pemilik (bagian 12). Bagian bertanda [perlu verifikasi] (teks CP resmi, definisi melompat/meloncat, kesesuaian dengan TGMD-3) perlu dicek sebelum Development — balas "lanjut", "revisi: ...", atau "stop".

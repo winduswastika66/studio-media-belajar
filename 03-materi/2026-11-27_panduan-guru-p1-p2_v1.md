@@ -1,9 +1,10 @@
-# Panduan Guru Ringkas — Pertemuan 1 dan 2 (Lumo dan Pulau Gerak)
+# Panduan Guru Ringkas — Pertemuan 1 dan 2 (Movira dan Pulau Gerak)
 
 - **Sasaran:** Guru PJOK kelas 1–2 SD (Fase A), kelas 24–30 siswa. Sesi materi 35 menit di ruangan (TV layar sentuh) + praktik 70 menit di lapangan.
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v1
 - **Status:** disetujui (27 November 2026)
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Tanggal:** 27 November 2026
 - **Dasar:** desain bagian 4, 5, 8; file `03-materi/` lain dengan tanggal yang sama
 - **Disusun oleh:** agent `penulis-materi` (dibuat dengan bantuan AI; perlu ditinjau pemilik)
@@ -28,9 +29,9 @@ Pos disusun melingkar searah jarum jam, jarak antar-pos minimal ±3 m. Pos Guru 
 
 | Menit | Bagian | Yang guru lakukan |
 |---|---|---|
-| 0–4 | Sinyal · Salam Lumo · Aturan · Papan tim | Tekan **Sinyal**. Beri **bintang** ke tim yang duduk paling rapi. |
+| 0–4 | Sinyal · Salam Movira · Aturan · Papan tim | Tekan **Sinyal**. Beri **bintang** ke tim yang duduk paling rapi. |
 | 4–5:30 | Misi | P1: Kepingan Jalan & Lari. P2: Kepingan Lompat & Loncat. Panggil 1–2 siswa menyentuh kepingan. |
-| 5:30–8 | Jeda gerak + Ingat-ingat | Ikut bergerak bersama Lumo. Tunjuk 2–3 siswa menjawab. |
+| 5:30–8 | Jeda gerak + Ingat-ingat | Ikut bergerak bersama Movira. Tunjuk 2–3 siswa menjawab. |
 | 8–17 | Gerak 1 & 2: video → kartu langkah → tiru di tempat | Pakai **Lambat** dan **Ulang** bila perlu. Beri pujian spesifik: "Lengan Dina sudah berayun!" P2: pastikan lompat/loncat **kecil di tempat**, jauh dari meja. |
 | 17–19:30 | Sinyal (reset) · Tubuhku Bekerja (P1) / Jejak Kakiku (P2) | Tekan **Sinyal** dulu, tunggu semua tenang, baru lanjut. |
 | 19:30–27:30 | 2 game sentuh | P1: Tebak Gerak, Benar atau Ups. P2: Pasangkan Jejak, Susun Langkah. Panggil perwakilan **bergiliran**; semua siswa menjawab dengan tubuh dulu. |
@@ -53,7 +54,7 @@ Pos disusun melingkar searah jarum jam, jarak antar-pos minimal ±3 m. Pos Guru 
 | 15–20 | Contoh & menuju pos | Guru peragakan berlari 1 kali; tim ke pos awal | Guru peragakan melompat dan meloncat 1 kali; tim ke pos awal |
 | 20–52 | **Rotasi 5 pos × 6 menit** | Timer HP berbunyi "tet-tet" → pindah searah jarum jam. Guru di **Pos 5** menilai berlari | Sama; guru di Pos 5 menilai meloncat (+ melompat) |
 | 52–60 | Permainan penutup | **Kepingan di Seberang**: tim bergiliran lari ambil 1 kantong biji, jalan cepat kembali, tos teman berikut. Semua kepingan terkumpul = misi kelas berhasil | **Kepingan di Seberang Sungai** *(usulan penulis)*: sama, tetapi di jalan pergi melompati 1 "sungai" kapur dan meloncat ke 2 lingkaran kapur, lalu ambil kantong biji, **jalan** kembali lewat sisi luar |
-| 60–66 | Pendinginan | Jalan pelan keliling; "tarik napas seperti meniup balon" 3 kali; regangkan kaki dan lengan. Guru: "Lumo juga istirahat. Lampu dadanya meredup pelan-pelan…" | Sama; sambil menyebut bagian tubuh yang tadi bekerja: kaki, lutut, lengan |
+| 60–66 | Pendinginan | Jalan pelan keliling; "tarik napas seperti meniup balon" 3 kali; regangkan kaki dan lengan. Guru: "Movir juga istirahat. Lampu dadanya meredup pelan-pelan…" | Sama; sambil menyebut bagian tubuh yang tadi bekerja: kaki, lutut, lengan |
 | 66–70 | Refleksi & bintang | (1) "Siapa yang lengannya mengayun saat berlari?" (2) Jempol: senang / biasa / belum senang (3) "Siapa yang menyemangati teman?" | (1) "Siapa yang mendarat dengan dua kaki?" (2) Jempol (3) "Siapa yang sabar menunggu giliran?" + beri tahu misi minggu depan |
 
 **Di setiap pos:** lihat kartu → pilih bintang → lakukan berulang → **berhasil 3 kali? naik bintang**. Boleh turun bintang kapan saja. **Kapten Pos** (bergilir) memegang kartu dan mengingatkan giliran; teman memberi **jempol** bila temannya mendarat dua kaki (P2) atau lengannya berayun (P1).
@@ -81,11 +82,11 @@ Pos disusun melingkar searah jarum jam, jarak antar-pos minimal ±3 m. Pos Guru 
 3. **Bintang tidak pernah dikurangi.** Pengingat perilaku disampaikan lisan, singkat, ke tim — bukan di layar.
 4. **Pujian spesifik** lebih kuat dari "bagus": sebut bagian tubuh dan geraknya.
 5. **Libatkan semua anak** saat game: semua menjawab dengan tubuh dulu, baru perwakilan maju.
-6. **Lumo yang salah, bukan anak.** Bila ada anak keliru, pakai bahasa Lumo: "Hampir! Coba lihat lagi, ya." Hindari kata "salah".
+6. **Movira yang salah, bukan anak.** Bila ada anak keliru, pakai bahasa Movira: "Hampir! Coba lihat lagi, ya." Hindari kata "salah".
 7. **Pos siap sebelum anak datang.** Transisi ke lapangan tanpa menunggu adalah kunci agar anak tidak berlarian.
 8. **Berdiri menghadap semua pos** dari Pos Guru; sesekali sapu pandangan setiap 1 menit.
 9. **Anak yang belum mau mencoba:** ajak jadi Kapten Pos atau mulai dari ★ bersama teman. Jangan dipaksa di depan teman.
-10. **Kejujuran AI:** suara Lumo dan narator dibuat dengan AI (ElevenLabs). Bila orang tua/rekan bertanya, sampaikan apa adanya.
+10. **Kejujuran AI:** suara Movira dan narator dibuat dengan AI (ElevenLabs). Bila orang tua/rekan bertanya, sampaikan apa adanya.
 
 ---
 
