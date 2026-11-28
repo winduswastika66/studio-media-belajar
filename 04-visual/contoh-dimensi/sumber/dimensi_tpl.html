@@ -1,0 +1,64 @@
+<title>Contoh Tingkat Dimensi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: kepala halaman, lalu tiga kartu bertumpuk (tingkat 1, 2, 3), masing-masing berisi mockup layar TV layar S08 dan catatan singkat */
+:root{
+  --bg:#f2eff5; --paper:#fffdfa; --ink:#221c2a; --muted:#5f566b; --line:#d6cfe0;
+  --accent:#5b3d91; --ok:#2c7a3d; --ok-bg:#dff2e3;
+  --display:"Pixelify Sans","Courier New",monospace;
+  --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#16121b; --paper:#211b29; --ink:#f0eaf6; --muted:#b6abc4; --line:#3a3247;
+  --accent:#b9a0f2; --ok:#7fd193; --ok-bg:#183420; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16121b; --paper:#211b29; --ink:#f0eaf6; --muted:#b6abc4; --line:#3a3247;
+  --accent:#b9a0f2; --ok:#7fd193; --ok-bg:#183420; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1000px;margin:0 auto;padding-block:22px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+h1,h2{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.05}
+h2{font-size:21px}
+p{margin:0}
+.eyebrow{font-family:var(--display);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lead{max-width:68ch;color:var(--muted)}
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:12px;min-width:0}
+.card.rec{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok-bg)}
+.head{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.num{font-family:var(--display);font-size:28px;line-height:1;color:var(--accent)}
+.badge{margin-left:auto;font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--ok-bg);color:var(--ok);border:1.5px solid var(--ok)}
+.card svg{display:block;width:100%;height:auto;border-radius:10px}
+ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:14px}
+.note{font-size:13px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:10px">
+    <span class="eyebrow">Storyboard · Layar S08 "Video Melompat" (Pertemuan 2)</span>
+    <h1>Contoh Tingkat Dimensi</h1>
+    <p class="lead">Layar yang sama digambar dalam tiga tingkat. Pilih tingkat untuk storyboard. Di aplikasi nanti, kotak video berisi rekaman guru yang asli; gambar figur di sini hanya penanda.</p>
+  </header>
+
+  <article class="card">
+    <div class="head"><span class="num">1</span><h2>Figur berbentuk</h2></div>
+    %%L1%%
+    <ul><li>Figur garis diganti figur guru berbaju (seperti kartu langkah), dengan pita merah.</li><li>Masih datar: tanpa bayangan dan tanpa ruang.</li></ul>
+  </article>
+
+  <article class="card rec">
+    <div class="head"><span class="num">2</span><h2>Ditambah kedalaman</h2><span class="badge">Disarankan untuk storyboard</span></div>
+    %%L2%%
+    <ul><li>Lapangan berperspektif (garis menjauh), langit, tembok pembatas.</li><li>Bayangan lembut di bawah kaki, sudut layar lebih gelap (vignette), tombol dan kartu jejak timbul.</li><li>Cukup meyakinkan untuk dosen dan validator ahli media.</li></ul>
+  </article>
+
+  <article class="card">
+    <div class="head"><span class="num">3</span><h2>Seperti hasil jadi (mockup aplikasi)</h2></div>
+    %%L3%%
+    <ul><li>Tampilan mendekati aplikasi akhir: bilah atas dengan kepingan misi, tombol oranye besar, Movir menyapa di pojok dengan balon kata, kartu jejak menyala.</li><li>Paling menarik, tetapi praktis sama dengan membuat tampilan aplikasinya. Lebih efisien dibuat langsung di aplikasi.</li></ul>
+  </article>
+
+  <p class="note">Semua contoh digambar dengan kode (tanpa kredit). Nama aplikasi masih nama sementara.</p>
+</div>
