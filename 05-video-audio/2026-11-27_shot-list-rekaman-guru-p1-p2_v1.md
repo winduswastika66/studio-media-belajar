@@ -17,11 +17,11 @@
 |---|---|
 | Yang direkam | Guru/orang dewasa memperagakan **berjalan, berlari, melompat, meloncat** + contoh **level ★/★★/★★★** di setiap pos praktik P1–P2 |
 | Yang **tidak** direkam | Contoh gerak **salah** (diperankan animasi Lumo), siswa, adegan cerita |
-| Jumlah klip berbeda (shot) | **45 shot lengkap** (P1 = 23, P2 = 22) atau **24 shot versi minimum** (lihat bagian D) |
-| Jumlah file mentah | ±100–120 file (2–3 kali ulang/take per shot) |
-| Waktu rekam | **±4 jam**, dibagi **2 sesi × ±2 jam** (Sesi 1 = P1, Sesi 2 = P2). Versi minimum ±2,5 jam |
-| Kru | 1 model (guru) + 1 pembantu yang menekan tombol rekam dan memegang "papan kode" |
-| Alat | 1 HP, penyangga HP (tripod murah atau tumpukan kursi/buku), lakban warna, kapur, alat pos P1–P2, **2 pita merah** (pergelangan tangan & kaki model) |
+| Jumlah klip berbeda (shot) | **52 shot — versi LENGKAP dipilih pemilik** (P1 = 27, P2 = 25), termasuk 7 shot tampak atas |
+| Jumlah file mentah | ±115–135 file (2–3 kali ulang/take per shot) |
+| Waktu rekam | **±5 jam**, dibagi **2 sesi × ±2,5 jam** (Sesi 1 = P1, Sesi 2 = P2) |
+| Kru | 1 model (guru) + 1 pembantu yang menekan tombol rekam, memegang "papan kode", dan mengangkat tongkat selfie/galah untuk shot tampak atas |
+| Alat | 1 HP, penyangga HP (tripod murah atau tumpukan kursi/buku), lakban warna, kapur, alat pos P1–P2, **tongkat selfie/galah + tali pengaman HP**, **akses lantai 2/tangga** sekolah, **2 pita merah** (pergelangan tangan & kaki model) |
 
 **Definisi gerak (dikonfirmasi pemilik sesuai buku/ATP sekolah, 27 November 2026):** **melompat = tolakan 1 kaki**, **meloncat = tolakan 2 kaki**. Sesi 1 dan Sesi 2 boleh direkam.
 
@@ -39,6 +39,7 @@
 | **Depan** | Model bergerak **mendekati** HP atau berdiri menghadap HP. Untuk melihat lengan tidak menyilang dan kedua kaki bersamaan. |
 | **Dekat kaki** | HP diletakkan rendah (±20–30 cm dari lantai), dekat lintasan, hanya terlihat dari lutut ke bawah. Untuk tumit–ujung kaki dan tolakan. |
 | **Lebar** | HP jauh, seluruh pos/lintasan terlihat. Untuk klip contoh level. |
+| **Tampak atas (-ATAS)** | HP di tempat tinggi (lantai 2, tangga, atau tongkat selfie/galah) melihat ke bawah, sehingga bentuk jalur (garis, zig-zag, kotak, sungai) dan tata letak pos terlihat seperti peta. |
 | **Gerak lambat (slow motion)** | Mode di kamera HP yang merekam sangat banyak gambar per detik sehingga nanti bisa diputar pelan dan tetap halus. Jika HP tidak punya, rekam biasa — penyunting akan memperlambat. |
 | **Pita penanda** | Pita/kain berwarna mencolok (mis. **merah**) yang diikat di **satu pergelangan tangan dan satu pergelangan kaki pada sisi tubuh yang sama**. Anak cukup memperhatikan "tangan berpita" dan "kaki berpita" tanpa kata kanan/kiri. Selalu di sisi yang sama di semua shot. |
 | **Papan kode** | Kertas A4 bertuliskan kode klip (mis. **V-01-1**) yang ditunjukkan ke kamera 2 detik sebelum model bergerak. Memudahkan mencari dan memberi nama file. |
@@ -105,6 +106,17 @@ Untuk layar **Pilih Level** dan kartu pos digital (aset V-10). Pasang 5 pos pers
 
 Catatan: level ★ dan ★★ Pos 5 (lari 10 m dan 15 m) **sama** dengan Pos 3, jadi **tidak perlu direkam ulang** — penyunting memakai klip no 17–18.
 
+### Blok F1 — Tampak atas pos P1 + tata letak (Sesi 1) · ±30 menit
+
+Direkam **setelah Blok C**, saat semua pos P1 masih terpasang. Cara merekam **tanpa drone** (lihat juga panduan rekam HP bagian 3b): (a) dari **lantai 2 / tangga sekolah** yang menghadap lapangan, atau (b) **HP di tongkat selfie/galah** yang diangkat teman setinggi ±2,5–3 m dari **luar jalur**. HP **mendatar (landscape)**, sisi panjang layar **searah jalur**, kamera menunduk ±45–60° (tidak harus tegak lurus). **Seluruh jalur pos masuk layar** (start sampai ujung) dengan sedikit ruang di tepi. Tempat kamera ditandai **lakban KUNING huruf A** (di lantai lapangan untuk galah; di pagar/anak tangga untuk lantai 2) agar semua take sama. HP selalu **diikat tali** ke pergelangan/pagar. Mulai rekam dengan timer 3–5 dtk atau remote Bluetooth tongkat selfie, lalu angkat. Model tetap memakai pita merah dan melakukan level ★★.
+
+| No | Kode klip | Gerakan | Sudut kamera | Durasi (rekam / dipakai) | Kecepatan peragaan | Catatan teknik gerak yang harus terlihat | Contoh kesalahan yang harus dihindari |
+|---|---|---|---|---|---|---|---|
+| 46 | **V-10-P1-1-ATAS** | Pos 1 Jembatan Sempit: berjalan di atas 1 garis (★★) dari ujung ke ujung | **Tampak atas**, posisi A; seluruh "jembatan" masuk layar | 15 dtk / 5–6 dtk | Jalan pelan | Kaki tetap di atas garis sepanjang jalur; lintasan lurus terlihat jelas | Bayangan HP/teman jatuh di jalur; ujung garis terpotong dari layar |
+| 47 | **V-10-P1-2-ATAS** | Pos 2 Jalan Ular: zig-zag kun (★★, jarak ±1 m) | Tampak atas, posisi A; semua kun masuk layar | 15 dtk / 6 dtk | Jalan biasa | Pola belok kiri-kanan di sela kun terbaca sebagai garis berkelok | Menyenggol kun; kun terakhir di luar layar |
+| 48 | **V-10-P1-4-ATAS** | Pos 4 Tangga Kapur: lari kecil satu kaki per kotak (★★) | Tampak atas, posisi A; semua kotak masuk layar | 10 dtk / 4–5 dtk | Lari kecil | Satu kaki masuk satu kotak, kotak terlihat jelas (kapur dipertebal bila samar) | Menginjak garis; garis kapur pudar tak terlihat dari atas |
+| 49 | **V-POS-P1-ATAS** | **Tata letak 5 pos P1** (untuk peta rotasi K-POS): pos terpasang, model berjalan pelan mengikuti arah rotasi Pos 1 → 5 | Tampak atas **paling tinggi** (lantai 2 lebih disarankan); kelima pos + kun penanda masuk layar | 30 dtk / 10–15 dtk (atau ambil 1 bingkai sebagai foto denah) | Jalan pelan | Arah rotasi searah jarum jam terlihat; tiap pos dapat dikenali (beri kertas nomor pos A4 besar di tanah) | Ada siswa/orang lain di lapangan; sebagian pos terpotong |
+
 ### Blok D — Melompat & meloncat (Sesi 2, P2) · ±35 menit
 
 Siapkan "sungai" dari 2 tali rafia di lantai (lebar ±45 cm) dan 1 simpai/lingkaran kapur. Titik tolakan diletakkan **tepat di tengah gambar HP**. Lakukan pemanasan dulu; istirahat 1 menit di antara take (melompat berulang melelahkan).
@@ -146,6 +158,16 @@ Pasang 5 pos seperti desain bagian 5.4 (baris pertemuan 2). HP **lebar, samping*
 | 44 | **V-10-P2-4-3** | Pos 4 ★★★: tinggi 20 cm | Sama | 10 dtk / 4–5 dtk | Sama | Sama | Sama |
 | 45 | **V-10-P2-5** | Pos 5 (Pos Amatan): meloncat ke depan dari garis (tanpa level) | Samping, setinggi pinggang | 10 dtk / 4–5 dtk | Sedang | Persis kriteria rubrik meloncat (siap – ayun & tolak dua kaki – mendarat seimbang) | Seperti no 28 |
 
+### Blok F2 — Tampak atas pos P2 + tata letak (Sesi 2) · ±25 menit
+
+Direkam **setelah Blok E**, saat semua pos P2 masih terpasang. Cara merekam sama dengan Blok F1.
+
+| No | Kode klip | Gerakan | Sudut kamera | Durasi (rekam / dipakai) | Kecepatan peragaan | Catatan teknik gerak yang harus terlihat | Contoh kesalahan yang harus dihindari |
+|---|---|---|---|---|---|---|---|
+| 50 | **V-10-P2-1-ATAS** | Pos 1 Lompat Sungai: 3 "sungai" (30/45/60 cm) dilompati berurutan (★★) | **Tampak atas**, posisi A; ketiga sungai masuk layar | 15 dtk / 5–6 dtk | Sedang | Lebar sungai yang berbeda terlihat; tolak 1 kaki, mendarat 2 kaki di seberang | Tali rafia bergeser/tak terlihat (pakai tali berwarna kontras atau kapur) |
+| 51 | **V-10-P2-3-ATAS** | Pos 3 Loncat Katak di garis (★★, 5 kali) | Tampak atas, posisi A; seluruh garis masuk layar | 15 dtk / 5–6 dtk | Sedang | Lintasan lurus di sepanjang garis, jarak tiap loncatan terlihat | Keluar dari garis; garis terpotong |
+| 52 | **V-POS-P2-ATAS** | **Tata letak 5 pos P2** (peta rotasi): model berjalan pelan Pos 1 → 5 | Tampak atas paling tinggi; kelima pos masuk layar | 30 dtk / 10–15 dtk (atau 1 bingkai foto denah) | Jalan pelan | Sama dengan no 49 | Sama dengan no 49 |
+
 ---
 
 ## C. Peta pemakaian klip (untuk penyunting)
@@ -158,6 +180,8 @@ Pasang 5 pos seperti desain bagian 5.4 (baris pertemuan 2). HP **lebar, samping*
 | **V-04** Meloncat (30–45 dtk) | V-04-1, V-04-2, V-04-3, V-04-4 | Samping + depan |
 | **Tiru di Tempat** (layar K-TIR) | V-01-5, V-02-5, V-04-5 | Dibuat loop 20 dtk |
 | **Klip kartu langkah 3 dtk** (layar K-KRT, 12 klip) | Dipotong dari V-01 s.d. V-04 (rekam 1080p supaya bisa diperbesar/zoom ke lengan atau kaki) | Berjalan: Tegak/Ayun/Tapak · Berlari: Tekuk/Ayun/Terbang · Melompat: Satu Kaki/Ayun/Mendarat · Meloncat: Tekuk/Dua Kaki/Mendarat (sesuai naskah & teks layar 03-materi v1) |
+| **Tampak atas pos** (kartu pos digital, briefing pos K-POS) | V-10-P1-1/2/4-ATAS, V-10-P2-1/3-ATAS | Menunjukkan bentuk jalur; diputar sebelum klip level |
+| **Peta rotasi / denah K-POS & G-POS** | V-POS-P1-ATAS, V-POS-P2-ATAS | Klip pendek atau 1 bingkai sebagai foto acuan bagi desainer denah (04-visual) |
 | **V-10** Contoh level (28 klip akhir × ±5 dtk: P1 = 15, P2 = 13) | No 11–23 dan 33–45 (26 rekaman) + klip 17–18 dipakai ulang untuk Pos 5 P1 ★/★★ | |
 | **V-11** Siluet untuk game Tebak Gerak (6 × 5 dtk) | V-01-1, V-02-1, V-03-1, V-04-1, V-10-P2-3-1 (loncat katak), V-03-4 | Latar polos membantu membuat siluet |
 | **Game Pasangkan Jejak** (GM4) | V-03-1/V-10-P2-1-2 (melompat sungai), V-10-P2-3-1 (loncat katak), V-04-1 (loncat ke simpai), V-03-4 (lompat dengan awalan) | Desain menulis "klip anak"; sesuai keputusan pemilik diganti **klip guru** |
@@ -173,17 +197,19 @@ Pasang 5 pos seperti desain bagian 5.4 (baris pertemuan 2). HP **lebar, samping*
 | | A Lintasan jalan & lari | 8 | 35 menit |
 | | B1 Di tempat | 2 | 7 menit |
 | | C Level pos P1 (termasuk memasang pos ±20 menit) | 13 | 60 menit |
-| | **Subtotal Sesi 1** | **23** | **±2 jam** (+ istirahat 10 menit) |
+| | F1 Tampak atas pos P1 + tata letak | 4 | 30 menit |
+| | **Subtotal Sesi 1** | **27** | **±2,5 jam** (+ istirahat 10 menit) |
 | **Sesi 2 — P2** | Persiapan + pemanasan | — | 20 menit |
 | | D Lompat & loncat | 8 | 35 menit |
 | | B2 Di tempat | 1 | 5 menit |
 | | E Level pos P2 (termasuk memasang pos) | 13 | 60 menit |
-| | **Subtotal Sesi 2** | **22** | **±2 jam** (+ istirahat 10 menit) |
-| **Total** | | **45 shot · ±100–120 file mentah** | **±4 jam** (2 sesi) |
+| | F2 Tampak atas pos P2 + tata letak | 3 | 25 menit |
+| | **Subtotal Sesi 2** | **25** | **±2,5 jam** (+ istirahat 10 menit) |
+| **Total** | | **52 shot · ±115–135 file mentah** | **±5 jam** (2 sesi × ±2,5 jam) |
 
-**Versi minimum (bila waktu sempit): 24 shot, ±2,5 jam.** Rekam Blok A (tanpa no 8), B1, D, B2, dan hanya **3 klip level per pertemuan** untuk layar Pilih Level (P1: Pos 3 Lari Kilat no 17–19; P2: Pos 1 Lompat Sungai no 33–35). Klip level pos lain menyusul; kartu pos cetak tetap bisa dipakai karena berupa gambar.
+**Pemilik memilih versi LENGKAP (52 shot).** Catatan cadangan bila suatu saat waktu sangat sempit — versi minimum 24 shot, ±2,5 jam: Rekam Blok A (tanpa no 8), B1, D, B2, dan hanya **3 klip level per pertemuan** untuk layar Pilih Level (P1: Pos 3 Lari Kilat no 17–19; P2: Pos 1 Lompat Sungai no 33–35). Klip level pos lain menyusul; kartu pos cetak tetap bisa dipakai karena berupa gambar.
 
-**Perkiraan ukuran rekaman mentah:** ±30–40 menit total rekaman 1080p ≈ **5–8 GB** (sediakan ruang kosong HP minimal 10 GB, atau pindahkan ke laptop setelah Sesi 1).
+**Perkiraan ukuran rekaman mentah:** ±35–45 menit total rekaman 1080p ≈ **6–9 GB** (sediakan ruang kosong HP minimal 10 GB, atau pindahkan ke laptop setelah Sesi 1).
 
 ---
 
@@ -199,4 +225,4 @@ Tandai take terbaik langsung di lokasi agar penyunting tidak menonton semua file
 
 ---
 
-> ✅ **Butuh approval:** Shot list rekaman guru P1–P2 — 45 shot dalam 5 blok yang dikelompokkan menurut tata letak (lintasan, di tempat, pos P1, lompat/loncat, pos P2), ±4 jam dalam 2 sesi (versi minimum 24 shot, ±2,5 jam), lengkap dengan sudut kamera, kecepatan, teknik yang harus terlihat, dan kesalahan yang dihindari. Definisi melompat (1 kaki)/meloncat (2 kaki) sudah dikonfirmasi; model memakai pita merah di pergelangan tangan & kaki sisi yang sama, sudut samping sebagai acuan utama — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Shot list rekaman guru P1–P2 versi LENGKAP — 52 shot dalam 7 blok yang dikelompokkan menurut tata letak (lintasan, di tempat, pos P1, tampak atas P1, lompat/loncat, pos P2, tampak atas P2), ±5 jam dalam 2 sesi × ±2,5 jam, lengkap dengan sudut kamera, kecepatan, teknik yang harus terlihat, dan kesalahan yang dihindari. Definisi melompat (1 kaki)/meloncat (2 kaki) sudah dikonfirmasi; model memakai pita merah di pergelangan tangan & kaki sisi yang sama, sudut samping sebagai acuan utama — balas "lanjut", "revisi: ...", atau "stop".

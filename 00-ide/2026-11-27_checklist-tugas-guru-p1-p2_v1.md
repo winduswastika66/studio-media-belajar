@@ -12,7 +12,7 @@ Centang `[x]` saat selesai. Urutan sudah disusun dari yang paling dulu dikerjaka
 ## 1. Keputusan kecil yang masih menunggu jawabanmu
 - [ ] **Storyboard visual**: periksa, lalu setujui atau beri revisi. (jempol 3D dan P2-S10 sudah diperbarui)
 - [x] **Klip "melompat kecil di tempat" (P2-S10)**: tanpa video, guru memperagakan langsung di kelas.
-- [x] **Rekaman lengkap**: 45 klip, ±4 jam dalam 2 sesi.
+- [x] **Rekaman lengkap**: 52 klip (termasuk 7 shot tampak atas), ±5 jam dalam 2 sesi.
 - [ ] **Siapa model dan siapa yang memegang HP?** Bila rekan guru menjadi model, siapkan izin tertulis sederhana.
 - [x] **Gaya Lumo**: gaya A (kartun vektor datar); ikon jempol 3D.
 - [ ] **Izin contoh suara ElevenLabs**: 5–6 kalimat dulu untuk memilih suara Lumo dan narator (memakai sedikit kredit).
@@ -22,6 +22,8 @@ Centang `[x]` saat selesai. Urutan sudah disusun dari yang paling dulu dikerjaka
 ## 2. Perlengkapan rekaman
 - [ ] HP dengan memori cukup; cek apakah ada **mode gerak lambat (slow motion)**.
 - [ ] **Tripod** atau satu teman untuk memegang HP.
+- [ ] **Tongkat selfie/galah + tali pengaman HP**, atau izin akses **lantai 2/tangga**, untuk shot tampak atas.
+- [ ] Kertas A4 bernomor 1–5 (penanda pos untuk shot tata letak).
 - [ ] **3 pita merah** (2 dipakai + 1 cadangan), lebar 3–5 cm, tidak berkibar: di **pergelangan tangan kiri dan pergelangan kaki kiri**.
 - [ ] **Kaos polos bukan merah** (mis. biru/hijau tua) supaya pita menonjol; celana training tidak gombrong; sepatu olahraga.
 - [ ] Kapur/lakban untuk **tanda posisi kamera di lantai**.

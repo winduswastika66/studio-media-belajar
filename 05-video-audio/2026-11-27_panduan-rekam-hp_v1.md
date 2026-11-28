@@ -43,6 +43,14 @@
 - Di semua shot samping, model bergerak **dari kiri ke kanan layar** (pita merah menghadap HP). **Sudut samping adalah acuan utama**; sudut depan hanya pelengkap.
 - Penyangga HP: tripod murah, atau HP disandarkan di tumpukan buku di atas kursi + karet gelang. HP **tidak boleh dipegang tangan** (goyang).
 
+## 3b. Shot tampak atas (tanpa drone)
+
+- **Pilihan 1 — lantai 2/tangga sekolah** yang menghadap lapangan (paling stabil; wajib untuk shot tata letak 5 pos). Jangan bersandar/memanjat pagar; HP diikat tali ke pergelangan.
+- **Pilihan 2 — HP di tongkat selfie/galah** (tongkat selfie dilakban ke galah bambu/sapu bila kurang tinggi), diangkat teman ±2,5–3 m. Teman berdiri **di luar jalur** pada tanda **lakban KUNING huruf A**. HP diikat kuat (karet + lakban + tali). Mulai rekam dengan timer 3–5 dtk atau remote Bluetooth, baru diangkat; tahan diam.
+- HP tetap **mendatar (landscape)**, sisi panjang searah jalur, menunduk ±45–60°. **Seluruh jalur pos harus masuk layar.** Cek dulu dengan satu take uji, lalu tonton.
+- Pertebal garis kapur/pakai tali berwarna kontras agar jalur terlihat dari atas. Beri kertas A4 bernomor pos di tanah untuk shot tata letak.
+- Hindari bayangan HP/teman jatuh di jalur (atur posisi terhadap matahari).
+
 ## 4. Cara merekam satu shot
 
 1. Pembantu menekan **rekam**.
@@ -86,6 +94,9 @@ PJOK-Gerak-Ceria/05-video-audio/
 - [ ] Mode gerak lambat sudah dicoba sekali
 - [ ] Penyangga HP stabil; tanda lantai S/D/K, garis start–masuk gambar–titik tengah–berhenti terpasang
 - [ ] Alat pos lengkap & aman (kun botol tertutup, kardus mudah roboh, tali di lantai)
+- [ ] **Tongkat selfie/galah** + remote/timer + tali pengaman HP; tanda lakban KUNING "A" untuk posisi kamera atas
+- [ ] **Akses lantai 2/tangga** sekolah sudah diizinkan (kunci/izin penjaga sekolah) dan aman
+- [ ] Kertas A4 nomor pos 1–5 untuk shot tata letak
 - [ ] Model: pakaian kontras, sepatu, sudah pemanasan, minum air
 - [ ] **2 pita merah** terpasang di pergelangan tangan kiri & pergelangan kaki kiri (sisi yang menghadap HP), terlihat jelas di layar, tidak berkibar (bawa 1 pita cadangan)
 - [ ] Pembantu: papan kode, spidol, lembar centang
@@ -94,4 +105,4 @@ PJOK-Gerak-Ceria/05-video-audio/
 
 ---
 
-> ✅ **Butuh approval:** Panduan rekam HP 1 halaman — pengaturan HP (landscape, 1080p/30 fps, mode gerak lambat), cahaya/latar/pakaian + pita merah penanda sisi tubuh (pengganti kanan/kiri), tanda lantai S/D/K, cara merekam dengan papan kode, nama file & struktur folder Google Drive, privasi, dan checklist — balas "lanjut", "revisi: ...", atau "stop".
+> ✅ **Butuh approval:** Panduan rekam HP 1 halaman — pengaturan HP (landscape, 1080p/30 fps, mode gerak lambat), cahaya/latar/pakaian + pita merah penanda sisi tubuh (pengganti kanan/kiri), tanda lantai S/D/K/A, shot tampak atas tanpa drone, cara merekam dengan papan kode, nama file & struktur folder Google Drive, privasi, dan checklist — balas "lanjut", "revisi: ...", atau "stop".
