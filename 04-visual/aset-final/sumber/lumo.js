@@ -105,13 +105,13 @@ const EXPR = {
   penasaran: { bR: [-7, -12], bL: [0, -3], eB: { dx: 2, dy: -2 }, eK: { dx: 2, dy: -2 }, mouth: "o", lamp: "biru", arms: { kiri: [70, 95] }, tilt: -4 },
   "bingung-ramah": { bR: [-5, 12], bL: [1, -12], eB: { dx: -2 }, eK: { dy: -2 }, mouth: "miring", lamp: "biru", arms: { kiri: [150, -120] }, tilt: 3 },
   "kaget-oleng": { bR: [-8, -4], bL: [-8, 4], eB: { scale: 0.6 }, eK: { scale: 0.6 }, mouth: "o", lamp: "merahmuda", arms: { kanan: [-120, -150], kiri: [110, 140] }, tilt: 9, efek: "oleng" },
-  bangga: { bR: [-4, -4], bL: [-4, 4], eB: { lid: "senang" }, eK: { lid: "senang" }, mouth: "senyum", lamp: "merahmuda", sinar: true, arms: { kanan: [-48, 42], kiri: [48, -42] } },
+  bangga: { bR: [-4, -4], bL: [-4, 4], eB: { lid: "senang" }, eK: { lid: "senang" }, mouth: "senyum", lamp: "merahmuda", sinar: true, arms: { kanan: [-72, 38], kiri: [72, -38] } },
   "sedih-kecil": { bR: [-1, -16], bL: [-1, 16], eB: { dy: 2 }, eK: { dy: 2 }, mouth: "sedih", lamp: "redup", arms: { kanan: [-12, -2], kiri: [12, 2] }, antena: 24 },
   semangat: { bR: [-5, 10], bL: [-5, -10], eB: { scale: 1.12 }, eK: { scale: 1.12 }, mouth: "lebar", lamp: "kuning", sinar: true, arms: { kanan: [-150, -170], kiri: [150, 170] }, efek: "kilau" },
   berpikir: { bR: [-6, -10], bL: [2, 6], eB: { dx: -2, dy: -2.5 }, eK: { dx: -2, dy: -2.5 }, mouth: "kecil", lamp: "biru", arms: { kiri: [21, -75] }, efek: "pikir" },
 };
 const POSES = {
-  "ups-lengan-kaku": Object.assign({}, EXPR.senang, { arms: { kanan: [-5, -5], kiri: [5, 5] }, legs: { kiri: [16, -14, 0, 14] }, efek: "kaku" }),
+  "ups-lengan-kaku": Object.assign({}, EXPR.senang, { arms: { kanan: [-16, -16], kiri: [16, 16] }, legs: { kiri: [16, -14, 0, 14] }, efek: "kaku" }),
   "ups-mendarat-oleng": Object.assign({}, EXPR["kaget-oleng"], { arms: { kanan: [-115, -150], kiri: [105, 135] }, legs: { kiri: [52, 12, 18, 16] }, tilt: 14, efek: "oleng-kaki" }),
 };
 

@@ -70,7 +70,7 @@ function feetGlow(g, both) {
 }
 
 function stepImage(kode) {
-  const H = 330, X = 400;
+  const UP = ["KL-LMP-2", "KL-LNC-2", "KL-LMP-1"].includes(kode), H = UP ? 320 : 368, X = 400;
   const o = (pose, extra) => Object.assign({ x: X, y: GY, H, pose }, extra || {});
   let s = "";
   switch (kode) {
@@ -137,7 +137,7 @@ function stepImage(kode) {
       break;
     }
     case "KL-LMP-2": {
-      const { svg, g } = human(o("layangLompat", { x: 420 }));
+      const { svg, g } = human(o("layangLompat", { x: 420, }));
       const h = g.na.hand;
       s = river(340, 500) + svg + arrow([g.hip[0] - 90, g.hip[1] + 10], [g.hip[0] - 120, g.sh[1] - 130], [h[0] - 10, h[1] - 50], { w: 7 });
       break;
@@ -175,7 +175,7 @@ function kartuLangkah(k) {
   const jenis = k.kode.split("-")[1];
   const G = GERAK[jenis];
   const body = frame(k.kode, k.no, k.kata, G.warna, stepImage(k.kode));
-  return L.svgFile({ id: k.kode.toLowerCase(), w: 800, h: 600, title: k.alt, desc: `${k.kode} — kartu langkah ${G.nama}. ${DESKRIPSI[k.kode]} Model: guru dewasa (bukan Lumo). Tanpa kata kanan/kiri.`, body });
+  return L.svgFile({ id: k.kode.toLowerCase(), w: 800, h: 600, title: k.alt, desc: `${k.kode} — kartu langkah ${G.nama}. ${DESKRIPSI[k.kode]} Model: guru dewasa (bukan Lumo).`, body });
 }
 
 const JEJAK = [
@@ -190,7 +190,7 @@ function kartuJejak(j) {
     arrow([310, 250], [400, 250], [480, 250], { w: 12, head: 32, color: OUT, halo: false }) +
     `<g id="jejak-akhir">${feet(600, 250, 2, 2.6)}</g>` +
     `<g id="teks-jejak">${text(400, 500, j.teks, 110, { weight: 900 })}</g>` +
-    `<g id="kode-aset">${text(400, 572 - (j.bingkai === "bulat" ? 6 : 0), j.kode, 20, { weight: 700, fill: "#5f566b" })}</g></g>`;
+    `<g id="kode-aset">${text(400, 548, j.kode, 20, { weight: 700, fill: "#5f566b" })}</g></g>`;
   return L.svgFile({ id: j.kode.toLowerCase(), w: 800, h: 600, title: j.alt, desc: `${j.kode} — kartu jejak (${j.bingkai === "bulat" ? "bingkai bulat" : "bingkai persegi"}). Dibedakan dengan jumlah jejak dan bentuk bingkai, bukan hanya warna. Teks grafis: ${j.teks}.`, body });
 }
 

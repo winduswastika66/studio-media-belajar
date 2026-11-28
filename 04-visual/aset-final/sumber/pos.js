@@ -126,7 +126,7 @@ function front(c) {
   const stars = (n) => svgI(`0 0 ${n * 44 + 4} 46`, Array.from({ length: n }, (_, i) => star(24 + i * 44, 24, 19, true, 3)).join(""), ["Satu bintang", "Dua bintang", "Tiga bintang"][n - 1], "bintang");
   const rows = c.lv.map((w, i) => `<li class="lv"><span class="lv-star">${stars(i + 1)}</span>${svgI("0 0 150 90", MINI[c.id][i], `Gambar level ${i + 1}: ${w}`, "mini")}<span class="lv-word">${L.esc(w)}</span></li>`).join("");
   const safety = c.aman.map((k) => svgI("0 0 160 160", I.SAFETY[k].draw(), I.SAFETY[k].alt, "aman")).join("");
-  return `<article class="side depan" aria-label="Sisi depan ${c.id}, untuk siswa">
+  return `<article class="side" aria-label="Sisi depan ${c.id}, untuk siswa"><div class="in depan">
   <span class="lubang" aria-hidden="true"></span>
   <header class="d-head">
     <span class="d-no" aria-label="Pos ${c.no}">${c.no}</span>
@@ -137,10 +137,10 @@ function front(c) {
   <figure class="d-main">${svgI("0 0 600 380", MAIN[c.id](), c.alt, "utama")}</figure>
   <ol class="d-level" aria-label="Tiga level">${rows}</ol>
   <div class="d-aman" aria-label="Ikon keselamatan">${safety}</div>
-</article>`;
+</div></article>`;
 }
 function back(c) {
-  return `<article class="side belakang" aria-label="Sisi belakang ${c.id}, untuk guru">
+  return `<article class="side" aria-label="Sisi belakang ${c.id}, untuk guru"><div class="in belakang">
   <span class="lubang kiri" aria-hidden="true"></span>
   <header class="b-head"><span class="b-no">${c.no}</span><div><p class="b-kode">${c.id} · Pertemuan ${c.p} · sisi guru</p><h3 class="b-nama">${L.esc(c.nama)}</h3></div></header>
   <dl class="b-isi">
@@ -152,7 +152,7 @@ function back(c) {
     <dt>Ceklis guru</dt><dd><ul class="cek">${c.cek.map((x) => `<li>${L.esc(x)}</li>`).join("")}</ul></dd>
   </dl>
   <p class="b-foot">Definisi kerja: melompat = tolakan 1 kaki; meloncat = tolakan 2 kaki. Sisi depan tanpa kata kanan/kiri. Kartu dibuat dengan bantuan AI (gambar SVG buatan kode), ditinjau pemilik.</p>
-</article>`;
+</div></article>`;
 }
 
 const CSS = `
@@ -177,11 +177,12 @@ h1{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.15;margin:.2em 0 .3em}
 .kartu>h2 small{font-weight:600;color:var(--muted);font-size:.9rem}
 .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
 /* kartu A5: latar putih tetap karena untuk dicetak */
-.side{position:relative;container-type:inline-size;aspect-ratio:148/210;background:#ffffff;color:#221c2a;border:2px solid #2b2233;border-radius:5cqw;overflow:hidden;box-shadow:var(--shadow);padding:4.5cqw}
+.side{position:relative;container-type:inline-size;aspect-ratio:148/210;background:#ffffff;color:#221c2a;border:2px solid #2b2233;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.in{position:absolute;inset:0;padding:4.5cqw}
 .side svg{display:block;max-width:100%}
 .lubang{position:absolute;top:2.6cqw;right:2.6cqw;width:4cqw;height:4cqw;border-radius:50%;border:.4cqw dashed #8a8196}
 .lubang.kiri{right:auto;left:2.6cqw}
-.depan{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:2.4cqw}
+.depan{display:grid;height:100%;grid-template-rows:auto minmax(0,1fr) auto auto;gap:2.4cqw}
 .d-head{display:flex;align-items:center;gap:3cqw;padding-right:5cqw}
 .d-no{flex:none;width:17cqw;height:17cqw;border-radius:50%;background:#2b2233;color:#fff;display:grid;place-items:center;font-weight:900;font-size:11cqw;line-height:1;border:.8cqw solid #fff;outline:.5cqw solid #2b2233}
 .d-nama{flex:1;margin:0;font-size:6.8cqw;font-weight:800;line-height:1.08;color:#221c2a}
@@ -196,7 +197,7 @@ h1{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.15;margin:.2em 0 .3em}
 .lv-word{font-size:5cqw;font-weight:800;line-height:1.1;color:#221c2a}
 .d-aman{display:flex;justify-content:space-around;gap:2cqw;border-top:.5cqw solid #2b2233;padding-top:2cqw}
 .aman{width:20cqw;height:20cqw}
-.belakang{display:flex;flex-direction:column;gap:1.6cqw;font-size:2.55cqw;line-height:1.38}
+.belakang{display:flex;height:100%;flex-direction:column;gap:1.6cqw;font-size:2.55cqw;line-height:1.38}
 .b-head{display:flex;gap:2.6cqw;align-items:center;padding-left:5cqw;border-bottom:.5cqw solid #2b2233;padding-bottom:1.8cqw}
 .b-no{flex:none;width:9cqw;height:9cqw;border-radius:50%;background:#2b2233;color:#fff;display:grid;place-items:center;font-weight:900;font-size:5.4cqw}
 .b-kode{margin:0;font-size:2.4cqw;font-weight:700;color:#4e4659;text-transform:uppercase;letter-spacing:.04em}

@@ -1,0 +1,180 @@
+# Aset Visual Final — Prototipe Pertemuan 1–2 (Gaya A)
+
+- **Sasaran:** Siswa SD Fase A kelas 1–2 (layar TV kelas 1920×1080 dan kartu cetak); pengguna file: pemilik/guru PJOK, pengembang aplikasi, penyunting animasi.
+- **Tahap:** 4. Visual (ADDIE)
+- **Versi:** v1 · 28 November 2026
+- **Status:** menunggu approval
+- **Disusun oleh:** agent `desainer-visual`. Semua gambar ditulis tangan sebagai kode SVG. Tidak memakai Canva, ElevenLabs, generator gambar AI, stok gambar, atau tool berkredit apa pun.
+- **Dasar:** keputusan pemilik (02-desain bagian 13), teks layar dan kartu langkah, kartu pos lapangan (03-materi), lembar karakter Lumo (05-video-audio), storyboard P1–P2 dan contoh gaya A (04-visual).
+
+---
+
+## 1. Daftar file (69 file aset + sumber)
+
+```
+aset-final/
+├── README.md
+├── lumo/                         11 SVG (rig berlapis)
+│   ├── lumo-rig.svg              pose netral
+│   ├── lumo-ekspresi-senang.svg  · -penasaran · -bingung-ramah · -kaget-oleng
+│   ├── lumo-ekspresi-bangga.svg  · -sedih-kecil · -semangat · -berpikir
+│   ├── lumo-pose-ups-lengan-kaku.svg
+│   └── lumo-pose-ups-mendarat-oleng.svg
+├── kartu-langkah/                14 SVG 800×600 (4:3)
+│   ├── KL-JLN-1..3.svg  KL-LRI-1..3.svg  KL-LMP-1..3.svg  KL-LNC-1..3.svg
+│   └── JJK-12.svg (bingkai bulat)  JJK-22.svg (bingkai persegi)
+├── ikon/                         43 SVG 160×160 (tombol 360×160, bintang level lebih lebar)
+│   ├── keselamatan/  IK-ANTRE, IK-JARAK, IK-MATA, IK-PELUIT, IK-LUTUT, IK-ALAT        (6)
+│   ├── tim/          tim-1-matahari, tim-2-daun, tim-3-ombak, tim-4-bunga, tim-5-batu (5)
+│   ├── aturan/       aturan-lihat, aturan-dengar, aturan-tenang, aturan-antre        (4)
+│   ├── jempol/       jempol-atas (hijau), jempol-samping (kuning), jempol-bawah (oranye) — 3D (3)
+│   ├── tombol/       tombol-benar, tombol-ups                                         (2)
+│   ├── bintang/      bintang-penuh, bintang-kosong, bintang-level-1/2/3                (5)
+│   ├── kepingan/     kepingan-{jalan,lari,lompat,loncat,variasi,kombinasi}-{menyala,mati} (12)
+│   └── pos/          ikon-pos-guru, nomor-pos-1..5 (tambahan dari rekap kartu pos)    (6)
+├── kartu-pos/
+│   └── kartu-pos-p1-p2.html      10 kartu A5 dua sisi (20 halaman cetak), SVG inline
+└── sumber/                       kode pembuat aset (Node.js, tanpa dependensi)
+    ├── lib.js  lumo.js  kartu.js  ikon.js  pos.js  build.js
+```
+
+Membuat ulang semua aset setelah mengubah kode: `node 04-visual/aset-final/sumber/build.js` (menimpa file di atas; versi lama dipindah dulu ke `99-arsip/` sesuai konvensi).
+
+Setiap SVG punya `<title>` (teks alternatif) dan `<desc>` (deskripsi). Alt text kartu langkah dan kartu jejak disalin persis dari dokumen teks layar.
+
+## 2. Kode aset ↔ layar storyboard
+
+| Aset | Layar / scene | Catatan |
+|---|---|---|
+| `lumo-rig.svg`, ekspresi | semua adegan APL (ANI-02 s.d. ANI-25) | satu rig untuk semua; emosi dari wajah + pose |
+| `lumo-ekspresi-senang` | P1/P2-S02 K-SAL, reaksi "Hebat!" ANI-12 | lampu kuning |
+| `lumo-ekspresi-penasaran` | ANI-07/20 Ingat-ingat, ANI-24 Jejak Kakiku | lampu biru |
+| `lumo-ekspresi-bingung-ramah` | reaksi "Hampir!" ANI-12, tombol Ups | lampu biru |
+| `lumo-ekspresi-kaget-oleng` | ANI-21 (bagian salah), ANI-13c | lampu merah muda |
+| `lumo-ekspresi-bangga` | ANI-17 penutup K-TUP, ANI-09/22 kepingan masuk | lampu merah muda + sinar |
+| `lumo-ekspresi-sedih-kecil` | cadangan (mis. sebelum kepingan terkumpul, S05 "rindu") | ringan, tidak sedih berat |
+| `lumo-ekspresi-semangat` | ANI-01 K-SIN, ANI-05/19 K-MIS, ANI-15 | lampu kuning + sinar |
+| `lumo-ekspresi-berpikir` | ANI-07/20 Ingat-ingat | tangan di dagu |
+| `lumo-pose-ups-lengan-kaku` | P1-S10 ANI-08 (V-12); acuan ANI-13a P1-S18 | [UPS] |
+| `lumo-pose-ups-mendarat-oleng` | P2-S10 ANI-21 (V-12) | [UPS] |
+| `KL-JLN-1..3` | P1-S09 K-KRT | |
+| `KL-LRI-1..3` | P1-S13 K-KRT | |
+| `KL-LMP-1..3` | P2-S09 K-KRT, P2-S18 GM3 | |
+| `KL-LNC-1..3` | P2-S13 K-KRT, P2-S18 GM3 | |
+| `JJK-12`, `JJK-22` | P2-S16 K-JJK, P2-S17 GM4 | jejak grafis "1 → 2", "2 → 2" |
+| `aturan-*` | P1/P2-S03 K-ATR | kata Lihat/Dengar/Tenang/Antre ditulis aplikasi di bawah ikon |
+| `tim-1..5` | P1/P2-S04 K-TIM, papan poin, P1/P2-S20 K-POS | |
+| `kepingan-*` | S05 K-MIS, S11/S19 K-MIS, S23 K-TUP (2/6, 4/6) | menyala/mati |
+| `tombol-benar`, `tombol-ups` | P1-S18 K-GM2 (UI-02) | |
+| `bintang-*` | S21 K-LVL, kartu pos (UI-03) | |
+| `jempol-atas/samping/bawah` | P1/P2-S23 K-TUP | |
+| `IK-*` | P1/P2-S22 K-AMN, kartu pos | P1-S22: IK-JARAK, IK-MATA, IK-PELUIT; P2-S22: IK-ANTRE, IK-LUTUT, IK-PELUIT |
+| `nomor-pos-*`, `ikon-pos-guru` | S20 K-POS, kartu pos | |
+
+## 3. Rig Lumo — lapisan dan titik pivot
+
+- **kiri/kanan pada id = sisi tubuh Lumo sendiri.** Sisi **kiri** Lumo tampak di **kanan penonton** dan memakai `pita-tangan` + `pita-kaki` (gelang lakban merah bergaris putih). Mata besar = `mata-besar` di kiri penonton (sisi kanan Lumo).
+- Hierarki: `lumo` > `bayangan`, `tubuh` (> `kaki-kanan`, `kaki-kiri`, `badan`, `tutup`, `antena` > `antena-ujung`, `wajah` > `wajah-pelat`, `alis-kanan`, `alis-kiri`, `mata-besar` > `pupil-besar`/`kelopak-besar`, `mata-kecil` > `pupil-kecil`/`kelopak-kecil`, `mulut` > `mulut-garis-1..n`, `lampu-dada` > `lampu-dada-sinar`/`lampu-dada-cahaya`/`lampu-dada-tutup`, `lengan-kanan`, `lengan-kiri`), `efek`.
+- Lengan: `lengan-atas-*` > (`lengan-bawah-*` > `pita-tangan`, `tangan-*`) + `siku-*`. Kaki: `kaki-atas-*` > (`kaki-bawah-*` > `pita-kaki`, `sandal-*`) + `lutut-*`. Memutar lengan atas otomatis membawa lengan bawah dan tangan.
+- Setiap grup yang bisa diputar membawa atribut `data-pivot="x y"` (koordinat viewBox `-30 -10 260 260`, posisi istirahat):
+
+| Lapisan | Pivot | Sendi |
+|---|---|---|
+| tubuh | 100, 222 | titik oleng (di antara telapak) |
+| lengan-atas-kanan / -kiri | 60, 102 / 140, 102 | bahu |
+| lengan-bawah-kanan / -kiri | 46.1, 126.1 / 153.9, 126.1 | siku |
+| tangan-kanan / -kiri | 44.2, 148.1 / 155.8, 148.1 | pergelangan tangan |
+| kaki-atas-kanan / -kiri | 88, 165 / 112, 165 | pinggul |
+| kaki-bawah-kanan / -kiri | 85, 190 / 115, 190 | lutut |
+| sandal-kanan / -kiri | 84, 214 / 116, 214 | pergelangan kaki |
+| antena | 112, 72 | pangkal antena |
+| alis-kanan / -kiri | 85, 96 / 113, 96 | tengah alis |
+| mulut | 100, 127.5 | tengah mulut |
+| lampu-dada-tutup | 89, 151 | engsel tutup toples |
+
+- Pose di file ekspresi memakai `transform="rotate(θ px py)"` pada grup yang sama, sehingga semua file punya id identik dan bisa saling ditukar. Untuk animasi CSS: set `transform-box: view-box; transform-origin: <pivot>px` lalu ganti `transform` (atribut pose akan tertimpa). Untuk Remotion/GSAP: putar terhadap `data-pivot`.
+- Kedip: tampilkan `kelopak-*`, sembunyikan `pupil-*`. Bicara: animasikan opacity/warna `mulut-garis-*`. Warna lampu: ubah `fill` pada `lampu-dada-cahaya` (kuning `#ffd24d`, biru muda `#9fd6f2`, merah muda `#f6a6c8`, putih `#ffffff`, redup `#d9d3e3`).
+- Mulut memakai 2–4 garis kisi (lembar karakter: 3–5 garis; 5 garis terlalu rapat untuk ukuran kecil di TV).
+
+## 4. Palet warna gaya A
+
+| Peran | Hex |
+|---|---|
+| Garis tepi (semua) | `#2b2233` |
+| Lumo badan / tutup / bawah kaleng | `#6a4c9c` / `#8466b8` / `#4f3678` |
+| Lumo wajah / mata tutup botol | `#f3e6c8` / `#f4f6fa` |
+| Lumo logam sendi / sarung tangan | `#c3cede` / `#f08a5d` |
+| Lumo kaki kardus / sandal jepit / tutup pulpen / lakban | `#c99b62` / `#9ccf3b` / `#e5533d` / `#d8ceb6` |
+| Pita penanda (guru & Lumo) | merah `#d42a2a` + garis putih `#ffffff` |
+| Guru: kulit / rambut / kaus / celana / sepatu | `#e0a878` / `#3b2a20` / `#2a9d8f` / `#34495e` / `#f4f6fa` (sisi jauh lebih gelap) |
+| Penanda visual (panah, lengkung sudut, lencana 1/2) | `#1f5fa8` (biru, sengaja beda dari merah pita) |
+| Sorot kaki tumpu | `#ffd24d` + garis putus-putus |
+| Angka langkah: Berjalan / Berlari / Melompat / Meloncat | `#2e7d32` / `#b34700` / `#ad1457` / `#6a1b9a` |
+| Tim 1–5: Matahari / Daun / Ombak / Bunga / Batu | `#f5c518` / `#52a447` / `#3d7fd1` / `#ee8fb5` / `#9aa0a8` |
+| Jempol lingkaran: atas / samping / bawah | `#43a047` / `#f2b705` / `#ef6c00` |
+| Tombol Benar / Ups | latar `#dff2e3` tepi `#2c7a3d` teks `#1b4d27` / latar `#ffe8d2` tepi `#9a4300` teks `#6e2f00` |
+| Bintang | `#f2b705` |
+| Kepingan menyala / mati | `#ffc93c` / `#d4cfdd` |
+| Latar kartu | `#fffdf7`, tanah `#e6f0d8` |
+
+**Kontras teks (WCAG):** angka putih di lingkaran langkah 5,1–9,4:1; kata kunci 15,0:1; kode aset 6,8:1; Benar 8,4:1; Ups 8,6:1; nomor tim/pos 15,2:1; teks guru 8,3–9,0:1; halaman kartu pos terang 14,6:1, gelap 15,8:1. Semua ≥ 4,5:1. Panah penanda 6,3:1 terhadap latar.
+
+**Satu-satunya unsur 3D:** jempol (gradasi kulit, kilap, kuku, manset biru, bayangan lembut), dipusatkan pada kotak jempol dan diskalakan agar seluruhnya berada di dalam lingkaran latar (diperiksa juga untuk rotasi samping/bawah).
+
+## 5. Font
+
+- **Nunito** (Google Fonts, lisensi SIL Open Font License), berat 800–900 untuk kata kunci dan angka. Di SVG: `font-family="Nunito, 'Nunito Sans', 'Segoe UI', Arial, sans-serif"`.
+- SVG mandiri **tidak membawa font**: di aplikasi muat Nunito (web font atau bundel offline). Untuk ekspor PNG/cetak dari SVG, pasang Nunito di komputer atau ubah teks menjadi path (Inkscape: Path > Object to Path) agar bentuk huruf sama.
+- Kata kunci memakai huruf besar-kecil biasa (mis. "Satu Kaki"), sesuai aturan A.3 teks layar, bukan semua kapital.
+
+## 6. Panduan pemakaian di aplikasi (TV 1920×1080, ditonton dari 5–8 m)
+
+| Aset | Ukuran tampil minimum di TV | Catatan |
+|---|---|---|
+| Kartu langkah (4:3) | lebar 480 px (tiga kartu berdampingan di K-KRT ±560 px) | kata kunci tetap ≥ 48 px pada lebar 480 px |
+| Kartu jejak | lebar 480 px | |
+| Lumo (badan penuh) | tinggi 360 px; Lumo pojok (K-TIR) tinggi ≥ 240 px | ekspresi masih terbaca di 240 px |
+| Ikon keselamatan, aturan, tim, jempol, kepingan | 160 px (diuji); disarankan 200–240 px | di bawah 160 px detail anak hilang |
+| Tombol Benar/Ups | 360×160 px (target sentuh jauh di atas minimum) | |
+| Bintang level | tinggi 96 px | |
+
+- Pakai SVG langsung (tajam di semua ukuran, ringan untuk mode offline: total ±500 KB). Bila perlu PNG, ekspor 2× ukuran tampil.
+- Jangan mengganti warna tim tanpa ikon dan nomor; jangan menampilkan pita tanpa garis putih (ramah buta warna).
+- Kartu langkah juga dipakai untuk versi cetak A4 mendatar (3 kartu per lembar) — tata letak cetak A4 belum dibuat di paket ini.
+
+## 7. Kartu pos (`kartu-pos/kartu-pos-p1-p2.html`)
+
+- 10 kartu × 2 sisi = 20 halaman A5. Depan: nomor pos, nama pos, ikon tim yang mulai di pos itu (Tim N di Pos N), ikon Pos Guru di pos 5, gambar gerak utama (guru berpita), 3 baris level (bintang + gambar mini + kata), 3 ikon keselamatan. Belakang: gerak, level rinci, alat & cara membuat, aturan keamanan, ceklis guru — teks disalin dari dokumen kartu pos.
+- Mengikuti kontrak Artifact (tanpa doctype/html/head/body, token warna terang/gelap, responsif 400 px tanpa scroll horizontal, `@page A5`, satu sisi kartu per halaman, tanpa tombol cetak). Kartu berlatar putih tetap karena untuk dicetak.
+- Diuji: Chromium 1100 px (terang) dan 400 px (gelap) tanpa luapan/scroll horizontal; PDF cetak 20 halaman A5 tanpa isi terpotong.
+
+## 8. Uji yang sudah dilakukan
+
+- Semua 68 SVG lolos validasi XML (`xmllint`) dan dirender di Chromium headless (Playwright) tanpa error; lembar kontak diperiksa, lalu diperbaiki sekali: atribut ganda yang merusak 5 kartu, piktogram kepingan Loncat/Kombinasi yang tidak terbaca, gambar IK-ALAT, posisi teks tombol Benar, ukuran figur kartu langkah, label kode JJK-22, pose bangga dan lengan kaku Lumo.
+- Ikon diuji pada tinggi 160 px: semua bentuk terbaca.
+- Tidak ada kata kanan/kiri di sisi anak (hanya di id lapisan rig dan README untuk tim produksi).
+
+## 9. Cek orisinalitas
+
+| Cek | Status |
+|---|---|
+| Lumo digambar dari lembar karakter proyek (kaleng biskuit, tutup botol, kisi speaker, per, kardus, sandal jepit), bukan dari karakter siap pakai | sudah |
+| Kombinasi yang dilarang di lembar karakter (badan kotak + mata teropong + roda rantai; robot bola menggelinding; robot balon putih; robot/kucing biru bulat dengan kantong/lonceng; silinder berkubah biru-putih) tidak dipakai | sudah (diperiksa visual oleh agent) |
+| Figur guru, anak, ikon tim, ikon aturan, kepingan: bentuk geometris sederhana buatan sendiri, tanpa logo/merek | sudah |
+| Jempol 3D: digambar ulang dari komponen storyboard proyek sendiri, tidak memakai set emoji pihak lain | sudah |
+| Font Nunito: lisensi OFL, boleh dipakai dan dibundel | sudah |
+| **Pencarian gambar terbalik Lumo** (Google Lens/TinEye) | **belum** — agent tidak punya akses; perlu dilakukan pemilik |
+| **Pencarian nama "Lumo"** (merek dagang PDKI/DJKI, karakter, aplikasi anak di Play Store) | **belum** — perlu dilakukan pemilik sebelum publikasi |
+
+## 10. Hal yang perlu diputuskan pemilik
+
+1. **Pencarian gambar terbalik dan nama "Lumo"** (bagian 9) sebelum desain dikunci/dipublikasikan.
+2. **Lumo tampak samping** belum dibuat. Rig ini tampak depan; cukup untuk adegan di tempat (ANI-08, ANI-21, APL), tetapi klip yang bergerak kiri→kanan (ANI-13a–d, 14, 18, 26) idealnya memakai Lumo tampak samping dengan sisi berpita menghadap penonton. Buat sekarang atau setelah klip uji ANI-13a?
+3. **Ikon tim di kartu pos** diisi Tim N = Pos N (tim mulai). Setuju, atau dikosongkan untuk stiker?
+4. **Ukuran kartu pos** A5 (sesuai dokumen) atau sisi depan diperbesar ke A4 untuk dilihat dari 2–3 m.
+5. **Lampu dada netral** memakai kuning (seperti contoh gaya A yang disetujui); lembar karakter menyebut putih = tenang. Pilih salah satu.
+6. **Huruf kata kunci**: memakai huruf besar-kecil biasa sesuai aturan A.3; bila guru kelas 1 lebih suka huruf kecil semua, ubah di `sumber/kartu.js`.
+7. **Versi cetak kartu langkah A4** (C-KL-JLN dst.) dan denah K-POS belum termasuk paket ini — dibuat sebagai langkah berikutnya?
+8. **Publikasi**: halaman kartu pos siap dipublikasikan sebagai Artifact privat; mohon izin sebelum link dibagikan.
+
+> ✅ **Butuh approval:** Aset visual final P1–P2 gaya A — 11 SVG Lumo berlapis (rig + 8 ekspresi + 2 pose UPS, pivot tercatat), 14 kartu langkah/jejak 4:3 dengan guru berpita merah dan penanda biru, 43 ikon (keselamatan, tim, aturan, jempol 3D di dalam lingkaran, tombol, bintang, 12 kepingan, pos), dan halaman cetak 10 kartu pos A5 dua sisi; semua teks kontras ≥ 4,5:1, diuji di Chromium. Ada 8 keputusan di bagian 10 (terutama cek orisinalitas Lumo dan Lumo tampak samping) — balas "lanjut", "revisi: ...", atau "stop".

@@ -62,12 +62,9 @@ const SAFETY = {
   "IK-ALAT": {
     alt: "Anak menegakkan kembali alat yang roboh sebelum giliran berikutnya.",
     draw() {
-      const skin = ANAK[1].skin;
-      return bgc(SAFE_BG) + ground(128) + bottle(70, 128, 70, { rot: -24 }) +
-        // tangan dari kanan memegang badan botol
-        `<path d="M146,96 L112,92 Q100,90 96,98 Q94,106 104,108 L118,110 Q108,114 110,120 Q114,126 124,122 L146,118 Z" fill="${skin}" stroke="${OUT}" stroke-width="3" stroke-linejoin="round"/>` +
-        `<path d="M146,92 v30" stroke="${ANAK[1].shirt}" stroke-width="10"/>` +
-        arrow([36, 100], [30, 56], [62, 40], { w: 4.5, head: 12 });
+      const k = kid(104, 126, 92, { lean: 34, na: [70, 40], fa: [58, 34], nl: [34, -14, 0], fl: [10, -10, 0] }, 1, { flip: true });
+      return bgc(SAFE_BG) + ground(126) + bottle(50, 126, 58, { rot: -28 }) + k.svg +
+        arrow([30, 92], [24, 52], [58, 38], { w: 4.5, head: 12 });
     },
   },
 };
@@ -145,7 +142,7 @@ function thumbIcon(t, p) {
 function tombolBenar(p) {
   return `<rect x="4" y="4" width="352" height="152" rx="34" fill="#dff2e3" stroke="#2c7a3d" stroke-width="7"/>` +
     `<circle cx="84" cy="80" r="58" fill="#43a047" stroke="${OUT}" stroke-width="4"/>` + thumb3d(p, 84, 80, 0, 2.2) +
-    text(250, 102, "Benar", 64, { fill: "#1b4d27", weight: 900 });
+    text(244, 101, "Benar", 58, { fill: "#1b4d27", weight: 900 });
 }
 function tombolUps() {
   return `<rect x="4" y="4" width="352" height="152" rx="34" fill="#ffe8d2" stroke="#9a4300" stroke-width="7"/>` +
@@ -176,11 +173,11 @@ function gearIcon(name, on) {
   switch (name) {
     case "jalan": ic = P("jalan", 78, 112, 66); break;
     case "lari": ic = P("lari", 80, 112, 64) + `<path d="M40,72 h14 M36,86 h16" stroke="${ink}" stroke-width="4" stroke-linecap="round"/>`; break;
-    case "lompat": ic = P("tolakSatu", 76, 112, 62) + `<path d="M104,108 l6,0" stroke="${ink}" stroke-width="0"/>` + text(112, 72, "1", 22, { fill: ink, weight: 900 }); break;
-    case "loncat": ic = P("tolakDua", 80, 112, 62) + text(114, 72, "2", 22, { fill: ink, weight: 900 }); break;
+    case "lompat": ic = P("tolakSatu", 74, 104, 56) + L.feet(80, 116, 1, 0.16, ink); break;
+    case "loncat": ic = P("layangLoncat", 80, 104, 56) + L.feet(80, 116, 2, 0.16, ink); break;
     case "variasi": ic = `<polyline points="44,104 62,66 80,104 98,66 112,92" fill="none" stroke="${ink}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>` +
       `<polygon points="122,96 106,98 114,84" fill="${ink}" stroke="${ink}" stroke-width="3" stroke-linejoin="round"/>`; break;
-    case "kombinasi": ic = P("jalan", 58, 108, 46) + text(82, 92, "+", 28, { fill: ink, weight: 900 }) + P("tolakDua", 106, 108, 46); break;
+    case "kombinasi": ic = P("jalan", 58, 108, 46) + text(82, 92, "+", 28, { fill: ink, weight: 900 }) + P("layangLoncat", 106, 104, 42); break;
   }
   return rays + `<polygon points="${pts(pp)}" fill="${on ? "#ffc93c" : "#d4cfdd"}" stroke="${ink}" stroke-width="4" stroke-linejoin="round"/>` +
     `<circle cx="80" cy="80" r="44" fill="${on ? "#fff7dc" : "#f1eef5"}" stroke="${ink}" stroke-width="3.5"${on ? "" : ' stroke-dasharray="7 5"'}/>` + ic;
