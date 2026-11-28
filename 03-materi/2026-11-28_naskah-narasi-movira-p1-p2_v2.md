@@ -31,12 +31,12 @@
 | **MOVIRA** | Suara kecil, ceria, hangat, sedikit "robotik" tipis (efek robot R2 setelah generate). Laki-laki (suara ElevenLabs "Tio"). Tidak cempreng. | Pelan–sedang; ada jeda jelas di antara kalimat | Bunyi "Bip-bip!" diucapkan ringan dan pendek, bukan efek suara. |
 | **NARATOR** | Suara dewasa, tenang, jelas, ramah (seperti guru yang sabar). | Pelan; jeda 1 detik di antara kalimat agar sinkron dengan video | Hanya muncul di video demonstrasi (V-01 s.d. V-04). |
 
-### A.2 Kamus cara baca (untuk *pronunciation dictionary* ElevenLabs) [perlu verifikasi hasil dengar]
+### A.2 Kamus cara baca (untuk *pronunciation dictionary* ElevenLabs) (dikonfirmasi pemilik 28-11-2026)
 
 | Kata di naskah | Cara baca | Catatan |
 |---|---|---|
-| Movir | **MO-vir** (o seperti "toko", i seperti "ikan"; tekanan ringan di suku pertama) | Nama panggilan yang diucapkan di semua dialog. Jangan dibaca "mu-VIR" atau "mov-ER" (gaya Inggris). [perlu verifikasi hasil dengar] |
-| Movira | **mo-VI-ra** | Nama lengkap; hanya muncul di P1-S02-L02 [BARU]. [perlu verifikasi hasil dengar] |
+| Movir | **MO-vir** (o seperti "toko", i seperti "ikan"; tekanan ringan di suku pertama) | Nama panggilan yang diucapkan di semua dialog. Jangan dibaca "mu-VIR" atau "mov-ER" (gaya Inggris). (dikonfirmasi pemilik 28-11-2026) |
+| Movira | **mo-VI-ra** | Nama lengkap; hanya muncul di P1-S02-L02 [BARU]. (dikonfirmasi pemilik 28-11-2026) |
 | Bip-bip | **bip, bip** (pendek, naik) | Bukan dibaca "bip strip bip" |
 | Ups | **ups** (seperti "upss", satu suku kata) | Jangan dibaca "U-P-S" |
 | Hop | **hop** (pendek) | — |

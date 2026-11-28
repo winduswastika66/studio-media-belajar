@@ -112,5 +112,9 @@ Catatan: 1 estimasi biaya (`estimate_only`) dijalankan dulu, gratis (tidak ditag
 
 ### Catatan untuk dicek pemilik
 - Durasi efek bunyi dibulatkan oleh model, tidak persis sesuai permintaan. **sfx-klik-v4 berdurasi 14 dtk**, jadi jangan dipakai. sfx-sorak hanya 1–2 dtk, bukan ±3 dtk. Beberapa efek mungkin berakhir dengan sisa sunyi. Bila perlu, file bisa dipangkas gratis dengan ffmpeg.
-- Pelafalan "Movir" (P1-S18-L01, P1-S18-L04) perlu dicek dengan didengar. Bila terbaca gaya Inggris, gunakan *pronunciation dictionary* **[perlu verifikasi hasil dengar]**.
+- Pelafalan "Movir" (P1-S18-L01, P1-S18-L04) perlu dicek dengan didengar. Bila terbaca gaya Inggris, gunakan *pronunciation dictionary* **(dikonfirmasi pemilik 28-11-2026)**.
 - Nama file belum didaftarkan di `aplikasi/data/media-tersedia.js` karena kode aplikasi tidak diubah. Untuk mendaftarkannya, jalankan `python3 alat/daftar-media.py` dari folder `aplikasi/`, atau aktifkan "Cari file audio/video otomatis" di Menu Guru.
+
+## Konfirmasi pemilik (28-11-2026)
+- Efek bunyi (versi perbaikan, v1 dipangkas & disamakan kekerasannya) **sudah terdengar baik**.
+- Pelafalan "Movir" (cek di P1-S18-L01) **sudah benar**; tidak perlu kamus pelafalan.

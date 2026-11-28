@@ -133,12 +133,15 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       /* video: penanda + tombol Ulang/Lambat/Sudut */
       await ke(page, 8);
       cek(await page.locator('.kotak-video .label-kode').first().textContent().then(s => s.includes('V-01')), 'video penanda berlabel V-01');
-      cek((await page.textContent('text=Sudut: samping')).length > 0, 'video: sudut bawaan = samping');
-      await page.click('text=Sudut: samping'); await tunggu(200);
-      cek(await page.locator('text=Sudut: depan').count() === 1, 'video: tombol Sudut → depan');
-      await page.click('text=Sudut: depan'); await tunggu(200);
-      await page.click('text=Lambat'); await page.click('text=Ulang');
-      await tunggu(4500);   // judul dulu memudar setelah 3 dtk; sekarang harus tetap jelas
+      const bSudut = page.locator('#layar .tbl-besar', { hasText: 'Sudut' });
+      cek((await bSudut.textContent()).trim() === 'Sudut: samping', 'video: sudut bawaan = samping');
+      await bSudut.click(); await tunggu(200);
+      cek((await bSudut.textContent()).trim() === 'Sudut: depan', 'video: tombol Sudut → depan');
+      await bSudut.click(); await tunggu(200);
+      await page.locator('#layar .tbl-besar', { hasText: 'Lambat' }).click();
+      await page.evaluate(() => { window.PERCEPAT = 1; });   // kecepatan normal agar penanda audio terlihat
+      await page.locator('#layar .tbl-besar', { hasText: 'Ulang' }).click();
+      await tunggu(3800);   // judul dulu memudar setelah 3 dtk; sekarang harus tetap jelas
       const jd = await page.$eval('.kotak-video .judul-video', e => { const c = getComputedStyle(e); return { op: c.opacity, bg: c.backgroundColor, warna: c.color, teks: e.textContent }; });
       cek(jd.teks === 'Berjalan' && jd.op === '1' && jd.bg === 'rgba(255, 255, 255, 0.92)' && jd.warna === 'rgb(29, 36, 51)', 'video: judul "Berjalan" label putih jelas (' + JSON.stringify(jd) + ')');
       const kotakJudul = await page.locator('.kotak-video .judul-video').boundingBox();
@@ -153,6 +156,7 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       const st = await page.locator('#subtitle').boundingBox();
       cek(pa.y >= st.y - 1 && pa.y + pa.height <= st.y + st.height + 1, 'penanda audio berada di dalam pita subtitle');
       await foto(page, '03-p1-s08-video-penanda.png');
+      await page.evaluate(() => { window.PERCEPAT = 25; });
       /* kartu langkah */
       await ke(page, 9);
       await page.locator('#layar button.sentuh').nth(1).click(); await tunggu(300);
