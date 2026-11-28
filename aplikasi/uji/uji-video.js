@@ -90,7 +90,7 @@ async function ujiS08(page, pid, kode, foto) {
     const c = await caches.open(k); const isi = (await c.keys()).map((r) => new URL(r.url).pathname.split('/').pop());
     return { k, video: isi.filter((n) => /\.mp4$/.test(n)).length, versi: KONFIG.versi };
   });
-  cek(sw && sw.k === 'pjok-0.1.2-prototipe' && sw.video >= 22, `service worker: cache ${sw && sw.k} berisi ${sw && sw.video} video (versi ${sw && sw.versi})`);
+  cek(sw && sw.k === 'pjok-' + sw.versi && sw.versi === '0.1.3-prototipe' && sw.video >= 22, `service worker: cache ${sw && sw.k} berisi ${sw && sw.video} video (versi ${sw && sw.versi})`);
 
   await browser.close();
   console.log(catatan.join('\n'));

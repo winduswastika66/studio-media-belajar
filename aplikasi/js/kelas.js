@@ -104,6 +104,8 @@ var Kelas = (function () {
     if (KURANGI_GERAK) panggung.classList.add('kurangi-gerak');
     // bilah atas
     var bar = el('header', 'bilah-atas');
+    // pojok kiri atas: tombol Beranda (ikon rumah + teks), keluar lewat dialog konfirmasi
+    bar.appendChild(tombolBeranda(tanyaKeluar));
     bar.appendChild(el('div', 'nama-apl', KONFIG.namaAplikasi));
     var misi = el('div', 'misi'); misi.id = 'k-misi'; bar.appendChild(misi);
     var kb = el('div', 'kepingan-bar'); kb.id = 'k-kepingan'; kb.setAttribute('aria-label', 'Kepingan misi'); bar.appendChild(kb);
@@ -121,7 +123,6 @@ var Kelas = (function () {
     tombol('Timer', 'jam', tombolTimer, null, 'Mulai/jeda timer');
     bBaris = tombol('Baris', 'bicara', barisBerikut, null, 'Putar baris narasi berikutnya');
     tombol('', 'info', popupInfo, null, 'Catatan layar untuk guru');
-    tombol('', 'keluar', function () { keluar(); }, null, 'Keluar ke Beranda');
     bar.appendChild(guru);
     panggung.appendChild(bar);
 
@@ -138,6 +139,7 @@ var Kelas = (function () {
     window.addEventListener('resize', skala);
     document.addEventListener('keydown', function (e) {
       if (!document.getElementById('v-kelas').classList.contains('aktif')) return;
+      if (document.querySelector('.dialog-latar')) return;   // dialog terbuka: panah tidak memindah layar
       if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); pindah(idx + 1); }
       else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); pindah(idx - 1); }
     });
@@ -230,7 +232,7 @@ var Kelas = (function () {
   }
   function pindah(i, paksa) {
     if (!P) return;
-    if (i < 0 || i >= P.layar.length) { if (i >= P.layar.length) notifikasi('Ini layar terakhir. Tekan ✕ untuk kembali ke Beranda.'); return; }
+    if (i < 0 || i >= P.layar.length) { if (i >= P.layar.length) notifikasi('Ini layar terakhir. Tekan tombol Beranda (kiri atas) untuk kembali.'); return; }
     if (i === idx && !paksa) return;
     hentikanLayar();
     idx = i; sc = P.layar[i];
@@ -273,6 +275,12 @@ var Kelas = (function () {
     if (semua && !akhirDiputar && sc.akhir) { akhirDiputar = true; daftar = daftar.concat(sc.akhir); }
     if (daftar.length) Suara.urutan(daftar);
     perbaruiTombolBaris();
+  }
+  /* Tombol Beranda: tanya dulu dengan dialog dalam halaman (Escape / klik di luar = Tidak) */
+  function tanyaKeluar() {
+    return konfirmasi('Pelajaran akan berhenti. Poin tim tetap tersimpan.', 'Ya, ke Beranda',
+      { judul: 'Keluar ke Beranda?', labelTidak: 'Tidak', besar: true, fokusTidak: true })
+      .then(function (ya) { if (ya) keluar(); return false; });
   }
   function keluar() {
     hentikanLayar();
@@ -674,7 +682,7 @@ var Kelas = (function () {
         var x = 70 + i * 470;
         var v = buatVideo(lapis, { kode: lv.klip, fig: o.fig, alt: 'Klip level ' + (i + 1) + ': ' + lv.kata });
         letak(v.el, x, 150, 430, 242); v.el.style.borderWidth = '6px';
-        v.el.querySelector('.label-kode').style.fontSize = '18px';
+        var lk = v.el.querySelector('.label-kode'); if (lk) lk.style.fontSize = '18px';   // hanya ada pada penanda (video belum ada)
         bersih.push(v.hentikan);
         var b = el('button', 'sentuh'); b.type = 'button';
         letak(b, x + 15, 440, 400, 400);

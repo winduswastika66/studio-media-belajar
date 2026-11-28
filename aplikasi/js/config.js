@@ -9,7 +9,7 @@
 var KONFIG = {
   namaAplikasi: 'PJOK Gerak Ceria',      // nama SEMENTARA (keputusan pemilik no. 8)
   namaPendek: 'Gerak Ceria',             // dipakai di bawah ikon HP/TV (maks. ±12 huruf)
-  versi: '0.1.2-prototipe',              // naikkan bila isi berubah agar cache offline diperbarui
+  versi: '0.1.3-prototipe',              // naikkan bila isi berubah agar cache offline diperbarui
   deskripsi: 'Media pembelajaran PJOK SD kelas 1–2: pola gerak dasar lokomotor bersama Movira.',
   warnaTema: '#1d2433',
   warnaLatar: '#fff6ea',

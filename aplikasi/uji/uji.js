@@ -130,24 +130,31 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       await page.click('.bilah-guru button[title="Mulai/jeda timer"]'); await tunggu(1200);
       const t = await page.$eval('.timer .angka', e => e.textContent);
       cek(t !== '1:30', 'jeda gerak: timer berjalan (' + t + ')');
-      /* video: penanda + tombol Ulang/Lambat/Sudut */
+      /* video V-01 (animasi sementara) + tombol Ulang/Lambat/Sudut */
       await ke(page, 8);
-      cek(await page.locator('.kotak-video .label-kode').first().textContent().then(s => s.includes('V-01')), 'video penanda berlabel V-01');
+      const infoV = () => page.evaluate(() => { const v = document.querySelector('#layar .kotak-video video'); return v ? { src: v.currentSrc.split('/').pop(), t: v.currentTime, paused: v.paused } : null; });
+      let iv = await infoV();
+      cek(iv && iv.src === 'V-01.mp4', 'S08: elemen <video> memakai V-01.mp4 (' + (iv && iv.src) + ')');
+      cek(await page.locator('#layar .kotak-video .label-kode').count() === 0, 'S08: kotak penanda video tidak tampil (video ada)');
+      if (iv && iv.paused) { await page.locator('#layar .tbl-besar', { hasText: 'Ulang' }).click(); await tunggu(200); }
+      const vt1 = (await infoV()).t; await tunggu(1200); iv = await infoV();
+      cek(iv.t > vt1 + 0.5 && !iv.paused, `S08: video memutar (currentTime ${vt1.toFixed(2)} → ${iv.t.toFixed(2)} dtk)`);
       const bSudut = page.locator('#layar .tbl-besar', { hasText: 'Sudut' });
       cek((await bSudut.textContent()).trim() === 'Sudut: samping', 'video: sudut bawaan = samping');
       await bSudut.click(); await tunggu(200);
       cek((await bSudut.textContent()).trim() === 'Sudut: depan', 'video: tombol Sudut → depan');
-      await bSudut.click(); await tunggu(200);
+      await bSudut.click(); await tunggu(300);
+      cek((await infoV() || {}).src === 'V-01.mp4', 'video: kembali ke sudut samping → <video> V-01.mp4 lagi');
       await page.locator('#layar .tbl-besar', { hasText: 'Lambat' }).click();
+      cek(await page.evaluate(() => document.querySelector('#layar .kotak-video video').playbackRate) === 0.5, 'video: Lambat → playbackRate 0,5');
       await page.evaluate(() => { window.PERCEPAT = 1; });   // kecepatan normal agar penanda audio terlihat
       await page.locator('#layar .tbl-besar', { hasText: 'Ulang' }).click();
       await tunggu(3800);   // judul dulu memudar setelah 3 dtk; sekarang harus tetap jelas
       const jd = await page.$eval('.kotak-video .judul-video', e => { const c = getComputedStyle(e); return { op: c.opacity, bg: c.backgroundColor, warna: c.color, teks: e.textContent }; });
       cek(jd.teks === 'Berjalan' && jd.op === '1' && jd.bg === 'rgba(255, 255, 255, 0.92)' && jd.warna === 'rgb(29, 36, 51)', 'video: judul "Berjalan" label putih jelas (' + JSON.stringify(jd) + ')');
       const kotakJudul = await page.locator('.kotak-video .judul-video').boundingBox();
-      const kotakFigur = await page.locator('.kotak-video .figur').boundingBox();
-      const isiFigur = { y: kotakFigur.y + kotakFigur.height * 0.12 };   // kepala figur ±12% dari atas gambar
-      cek(kotakJudul.y + kotakJudul.height < isiFigur.y, 'video: judul tidak menimpa figur');
+      const kotakVid = await page.locator('#layar .kotak-video').boundingBox();
+      cek(kotakJudul.y + kotakJudul.height < kotakVid.y + kotakVid.height * 0.2, 'video: judul di pita atas kotak video');
       cek(await page.locator('#penanda-audio:not(.tersembunyi)').count() === 1, 'penanda audio tampil');
       const pa = await page.locator('#penanda-audio').boundingBox();
       const bu = await page.locator('#layar .tbl-besar').first().boundingBox();
@@ -284,10 +291,59 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
   }
   cek(!(await page.content()).toLowerCase().includes('salah'), 'tidak ada kata "salah" di layar aktif');
 
+  /* ---------- tombol Beranda (Mode Kelas) + dialog ---------- */
+  await page.goto(BASE + Q + '#beranda'); await page.waitForSelector('#ke-kelas');
+  await page.click('[data-pertemuan="p1"]'); await page.click('#ke-kelas'); await page.waitForSelector('#k-misi');
+  await ke(page, 8); await tunggu(400);
+  const tb = page.locator('#v-kelas .bilah-atas .tbl-beranda');
+  cek(await tb.count() === 1 && (await tb.textContent()).trim() === 'Beranda' && await tb.locator('svg').count() === 1, 'Kelas: tombol Beranda (ikon rumah + teks) ada');
+  const kTb = await tb.boundingBox();
+  const kNama = await page.locator('#v-kelas .bilah-atas .nama-apl').boundingBox();
+  const kMisi = await page.locator('#k-misi').boundingBox();
+  cek(kTb.x < 60 && kTb.y < 20 && kTb.x + kTb.width < kNama.x, `Kelas: tombol Beranda di pojok kiri atas, sebelum nama aplikasi (x=${kTb.x}, y=${kTb.y})`);
+  cek(kTb.height >= 72 && kTb.width >= 190, `Kelas: target sentuh Beranda besar (${Math.round(kTb.width)}×${Math.round(kTb.height)} px di kanvas 1920)`);
+  cek(kNama.width > 0 && kMisi.width > 0 && kMisi.x + kMisi.width < (await page.locator('.bilah-guru').boundingBox()).x, 'Kelas: nama aplikasi & misi tetap terlihat, tidak menimpa bilah guru');
+  cek(await page.locator('.bilah-guru button[title="Keluar ke Beranda"]').count() === 0, 'Kelas: ikon ✕ lama di bilah guru sudah dihapus');
+  const warnaTb = await tb.evaluate(e => { const c = getComputedStyle(e); return [c.backgroundColor, c.color]; });
+  cek(warnaTb[0] === 'rgb(255, 255, 255)' && warnaTb[1] === 'rgb(29, 36, 51)', 'Kelas: Beranda putih/teks gelap (kontras ±15:1) ' + warnaTb.join(' / '));
+  await tb.focus(); await page.keyboard.press('Shift+Tab'); await page.keyboard.press('Tab');
+  const fokus = await tb.evaluate(e => { const c = getComputedStyle(e); return { aktif: document.activeElement === e, garis: c.outlineStyle + ' ' + c.outlineWidth + ' ' + c.outlineColor }; });
+  cek(fokus.aktif && fokus.garis.startsWith('solid 5px') && fokus.garis.includes('255, 201, 40'), 'Kelas: fokus keyboard terlihat (' + fokus.garis + ')');
+  // Tidak → tetap
+  await tb.click(); await tunggu(200);
+  const dlg = page.locator('.dialog-latar .dialog');
+  cek(await dlg.count() === 1 && (await dlg.locator('h2').textContent()) === 'Keluar ke Beranda?', 'Dialog "Keluar ke Beranda?" tampil (dalam halaman, bukan confirm())');
+  cek((await dlg.locator('[data-jawab="ya"]').textContent()) === 'Ya, ke Beranda' && (await dlg.locator('[data-jawab="tidak"]').textContent()) === 'Tidak', 'Dialog: tombol "Ya, ke Beranda" dan "Tidak"');
+  const ukYa = await dlg.locator('[data-jawab="ya"]').boundingBox(), ukTd = await dlg.locator('[data-jawab="tidak"]').boundingBox();
+  cek(ukYa.height >= 88 && ukTd.height >= 88, `Dialog: tombol besar (tinggi ${Math.round(ukYa.height)} / ${Math.round(ukTd.height)} px)`);
+  cek(await page.evaluate(() => document.activeElement && document.activeElement.dataset.jawab) === 'tidak', 'Dialog: fokus awal di "Tidak" (aman)');
+  await page.keyboard.press('ArrowRight'); await tunggu(200);
+  cek((await layar(page)).endsWith('#8'), 'Dialog terbuka: tombol panah tidak memindah layar');
+  await foto(page, '15-p1-dialog-beranda.png');
+  await dlg.locator('[data-jawab="tidak"]').click(); await tunggu(300);
+  cek(await page.locator('.dialog-latar').count() === 0 && (await page.evaluate(() => location.hash)) === '#kelas' && (await layar(page)).endsWith('#8'), 'Dialog: "Tidak" → tetap di Mode Kelas layar 8');
+  // Escape → tetap
+  await tb.click(); await tunggu(200);
+  await page.keyboard.press('Escape'); await tunggu(200);
+  cek(await page.locator('.dialog-latar').count() === 0 && (await page.evaluate(() => location.hash)) === '#kelas', 'Dialog: Escape = Tidak (tetap di Mode Kelas)');
+  // klik di luar → tetap
+  await tb.click(); await tunggu(200);
+  await page.mouse.click(30, 1050); await tunggu(200);
+  cek(await page.locator('.dialog-latar').count() === 0 && (await page.evaluate(() => location.hash)) === '#kelas' && (await layar(page)).endsWith('#8'), 'Dialog: klik di luar = Tidak (tetap di layar 8)');
+  // Ya → Beranda
+  await tb.click(); await tunggu(200);
+  await page.locator('.dialog [data-jawab="ya"]').click(); await tunggu(500);
+  cek((await page.evaluate(() => location.hash)) === '#beranda' && await page.locator('#ke-kelas').isVisible(), 'Dialog: "Ya, ke Beranda" → Beranda');
+  cek(await page.evaluate(() => !document.querySelector('#layar .kotak-video video') || document.querySelector('#layar .kotak-video video').paused), 'Keluar: video berhenti');
+
   /* ---------- Menu Guru & Tentang ---------- */
   await page.goto(BASE + Q + '#tentang'); await tunggu(300);
   cek((await page.textContent('#v-tentang')).includes('Suara Movira dan narator dibuat dengan AI (ElevenLabs)'), 'Tentang: kredit AI tampil');
+  cek(await page.locator('#v-tentang .kepala .tbl-beranda').count() === 1, 'Tentang: tombol Beranda (ikon rumah) di kiri atas');
   await page.goto(BASE + Q + '#guru'); await tunggu(300);
+  const gTb = page.locator('#v-guru .kepala .tbl-beranda');
+  const gk = await gTb.boundingBox();
+  cek(gk && gk.x < 40 && gk.height >= 48 && (await gTb.textContent()).trim() === 'Beranda', 'Menu Guru: tombol Beranda kiri atas, tinggi ≥48 px');
   await page.fill('[data-tim="0"]', 'Mentari'); await page.press('[data-tim="0"]', 'Tab');
   cek(await page.evaluate(() => Store.namaTim(0)) === 'Mentari', 'Menu Guru: ganti nama tim');
   await page.fill('[data-tim="0"]', 'Matahari'); await page.press('[data-tim="0"]', 'Tab');
@@ -307,6 +363,8 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
   const vol = await page.evaluate(() => Store.data.pengaturan.volEfek);
   cek(vol >= 0.5 && vol <= 0.6, 'volume efek bawaan 50–60% dari suara (' + vol + ')');
   await foto(page, '12-menu-guru-1920.png');
+  await gTb.click(); await tunggu(300);
+  cek(await page.locator('.dialog-latar').count() === 0 && (await page.evaluate(() => location.hash)) === '#beranda', 'Menu Guru: Beranda langsung (tanpa dialog, data sudah tersimpan)');
 
   /* ---------- Service worker ---------- */
   const sw = await page.evaluate(async () => { try { const r = await navigator.serviceWorker.getRegistration(); return !!r; } catch (e) { return 'err'; } });
@@ -326,6 +384,8 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
   const hp = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, acceptDownloads: true });
   const ph = await hp.newPage(); pantau(ph, 'hp');
   await ph.goto(BASE + Q + '#lapangan'); await ph.waitForSelector('.tab-bawah');
+  const lTb = await ph.locator('#v-lapangan .kepala .tbl-beranda').boundingBox();
+  cek(lTb && lTb.x < 30 && lTb.y < 20 && lTb.height >= 48 && lTb.width >= 48, `Lapangan: tombol Beranda kiri atas (${Math.round(lTb.width)}×${Math.round(lTb.height)} px)`);
   await ph.click('text=P1 Jalan & Lari');
   await ph.click('.timer-rotasi .tbl >> nth=0'); await tunggu(1500);
   const sisa = await ph.textContent('.angka-besar');
@@ -359,6 +419,9 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
   // data tetap ada setelah muat ulang
   await ph.reload(); await ph.waitForSelector('.tab-bawah');
   cek(await ph.evaluate(() => Object.keys(Store.data.nilai).length) === 2, 'nilai tersimpan di perangkat setelah muat ulang');
+  await ph.locator('#v-lapangan .tbl-beranda').click(); await tunggu(300);
+  cek(await ph.locator('.dialog-latar').count() === 0 && (await ph.evaluate(() => location.hash)) === '#beranda', 'Lapangan: Beranda langsung (tanpa dialog, nilai sudah tersimpan)');
+  await ph.screenshot({ path: path.join(DIR, '18-hp-beranda.png') }); catatan.push('foto: uji/18-hp-beranda.png');
 
   /* ---------- tanpa service worker: file:// dan iframe sandbox ---------- */
   const f = await ctx.newPage(); pantau(f, 'file');

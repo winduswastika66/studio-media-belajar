@@ -2,7 +2,7 @@
 
 - **Sasaran:** guru PJOK & siswa SD kelas 1–2 (Fase A); TV sentuh 1920×1080 (Mode Kelas) dan HP guru (Mode Lapangan)
 - **Status:** draf prototipe — menunggu approval pemilik
-- **Tanggal:** 28 November 2026 · versi `0.1.1-prototipe` (revisi: suara game, efek bunyi, perbaikan layar video)
+- **Tanggal:** 28 November 2026 · versi `0.1.3-prototipe` (revisi terakhir: tombol Beranda bergambar rumah + dialog keluar)
 - **Dibangun oleh:** agent `pengembang-aplikasi` (kode dibuat dengan bantuan AI) dari bahan yang sudah disetujui
   (02-desain, 03-materi, 04-visual). Nama aplikasi masih **sementara**.
 
@@ -125,8 +125,12 @@ menimpa tombol Ulang. Tombol sudut menampilkan **"Sudut: samping"** sejak awal (
 ## 6. Yang sudah jadi
 
 - Beranda: pilih Pertemuan 1/2, kelas 1/2, Mode Kelas, Mode Lapangan, Menu Guru, Tentang; status online/offline.
+- **Tombol Beranda** (ikon rumah + teks "Beranda", putih di bilah gelap, fokus keyboard bergaris kuning) di **pojok kiri atas**
+  Mode Kelas, Mode Lapangan, Menu Guru, dan Tentang. Di Mode Kelas (76 px tinggi di kanvas 1920) muncul dialog dalam halaman
+  "Keluar ke Beranda?" dengan tombol besar **Tidak** (fokus awal) dan **Ya, ke Beranda**; Escape atau klik di luar = Tidak.
+  Di Mode Lapangan/Menu Guru/Tentang langsung ke Beranda (data sudah tersimpan otomatis, jadi tanpa dialog).
 - **Mode Kelas** 24 layar × 2 pertemuan sesuai storyboard; bilah guru kecil di kanan atas (Kembali, Lanjut, Sinyal, Poin,
-  Timer, Baris, Info layar, Keluar); target sentuh siswa ≥160 px di dua pertiga bawah; subtitle selalu tampil.
+  Timer, Baris, Info layar); target sentuh siswa ≥160 px di dua pertiga bawah; subtitle selalu tampil.
 - Movira B1 dengan ekspresi sesuai baris (dari kolom emosi naskah + pengaturan per baris), napas & kedip pelan,
   balon kata; gerak dimatikan bila perangkat meminta *reduced motion*.
 - Game: Tubuhku Bekerja, Tebak Gerak, Benar atau Ups!, Jejak Kakiku, Pasangkan Jejak (seret), Susun Langkah (seret);
@@ -161,4 +165,7 @@ game (sentuh dan seret), Menu Guru, Mode Lapangan (2 siswa + ekspor CSV), servic
 serta memeriksa 0 error konsol. Sejak 0.1.1 uji juga mencatat setiap pemutaran audio (`play()`) dan efek bunyi: tiap game diuji
 dengan skenario **2× belum tepat** (tanpa bintang, `GM-UMUM-L01` + `sfx-coba-lagi` diputar), sfx tepat/bintang/klik/letak/sorak,
 tombol Poin, sakelar Efek bunyi, judul & penanda audio di layar video, dan 65 audio + 6 sfx tersimpan di cache service worker.
+Sejak 0.1.3: S08 memeriksa `<video>` V-01 memutar (bukan kotak penanda), serta tombol Beranda di semua halaman dan dialognya
+(Tidak / Escape / klik di luar → tetap; Ya → Beranda; panah tidak memindah layar selama dialog terbuka).
+`node uji/uji-video.js` menguji video animasi S08 P1/P2, siluet GM1, dan cache video.
 Tangkapan layar ada di `uji/`.

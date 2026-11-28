@@ -96,21 +96,59 @@ function notifikasi(teks) {
   document.body.appendChild(n);
   setTimeout(function () { n.remove(); }, 2600);
 }
-function konfirmasi(teks, labelYa) {
+/* Dialog dalam halaman (pengganti confirm()). Escape atau klik di luar = jawaban "tidak".
+   opsi: { judul, labelTidak, besar (tombol & huruf besar), fokusTidak (fokus awal di tombol "tidak") } */
+function konfirmasi(teks, labelYa, opsi) {
+  opsi = opsi || {};
   return new Promise(function (selesai) {
+    var asal = document.activeElement;
     var latar = el('div', 'dialog-latar');
-    var d = el('div', 'dialog');
-    d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true');
-    d.appendChild(el('p', null, teks));
+    var d = el('div', 'dialog' + (opsi.besar ? ' besar' : ''));
+    d.setAttribute('role', 'alertdialog'); d.setAttribute('aria-modal', 'true');
+    var idT = 'dlg-' + Date.now();
+    if (opsi.judul) { var h = el('h2', null, opsi.judul); h.id = idT; d.appendChild(h); d.setAttribute('aria-labelledby', idT); }
+    var p = el('p', null, teks); p.id = idT + '-isi'; d.appendChild(p); d.setAttribute('aria-describedby', p.id);
+    if (!opsi.judul) d.setAttribute('aria-labelledby', p.id);
     var aksi = el('div', 'aksi');
-    var tidak = el('button', 'tbl sekunder', 'Batal');
-    var ya = el('button', 'tbl', labelYa || 'Ya');
+    var tidak = el('button', 'tbl sekunder', opsi.labelTidak || 'Batal'); tidak.type = 'button'; tidak.dataset.jawab = 'tidak';
+    var ya = el('button', 'tbl', labelYa || 'Ya'); ya.type = 'button'; ya.dataset.jawab = 'ya';
     aksi.appendChild(tidak); aksi.appendChild(ya); d.appendChild(aksi); latar.appendChild(d);
     document.body.appendChild(latar);
-    ya.focus();
-    tidak.onclick = function () { latar.remove(); selesai(false); };
-    ya.onclick = function () { latar.remove(); selesai(true); };
+    function tutup(hasil) {
+      document.removeEventListener('keydown', tombolKunci, true);
+      latar.remove();
+      try { if (asal && asal.focus && document.contains(asal)) asal.focus(); } catch (e) { /* */ }
+      selesai(hasil);
+    }
+    function tombolKunci(e) {
+      if (e.key === 'Escape' || e.key === 'Esc') { e.preventDefault(); e.stopPropagation(); tutup(false); return; }
+      if (e.key === 'Tab') {   // fokus tetap di dalam dialog
+        e.preventDefault();
+        (document.activeElement === ya ? tidak : ya).focus();
+        return;
+      }
+      // tombol lain (mis. panah untuk pindah layar) tidak diteruskan selama dialog terbuka
+      if (e.key !== 'Enter' && e.key !== ' ') e.stopPropagation();
+    }
+    document.addEventListener('keydown', tombolKunci, true);
+    latar.addEventListener('click', function (e) { if (e.target === latar) tutup(false); });
+    tidak.onclick = function () { tutup(false); };
+    ya.onclick = function () { tutup(true); };
+    (opsi.fokusTidak ? tidak : ya).focus();
   });
+}
+/* Tombol Beranda (ikon rumah + teks) untuk pojok kiri atas setiap bilah atas.
+   fnSebelum (opsional) mengembalikan Promise<boolean>: false = batal keluar. */
+function tombolBeranda(fnSebelum) {
+  var b = el('button', 'tbl-beranda'); b.type = 'button';
+  b.innerHTML = IKON.rumah + '<span>Beranda</span>';
+  b.setAttribute('aria-label', 'Beranda');
+  b.title = 'Kembali ke Beranda';
+  b.onclick = function () {
+    var lanjut = fnSebelum ? fnSebelum() : Promise.resolve(true);
+    Promise.resolve(lanjut).then(function (ok) { if (ok) location.hash = '#beranda'; });
+  };
+  return b;
 }
 var IKON = {
   speaker: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
@@ -122,6 +160,7 @@ var IKON = {
   bintang: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z" fill="#f2b705" stroke="#2b2233" stroke-width="1.4" stroke-linejoin="round"/></svg>',
   jam: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 9v4l3 2M9 2h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>',
   sinyal: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18h3v-4H5zM10.5 18h3V10h-3zM16 18h3V6h-3z" fill="currentColor"/></svg>',
+  rumah: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.2 12 3.5l9 7.7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 9.8V20h5v-5.5h3V20h5V9.8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>',
   keluar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>',
   info: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg>',
   bicara: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>'

@@ -233,7 +233,7 @@ function buatVideo(wadah, o) {
   return {
     el: kotak,
     ulang: function () {
-      if (video) { try { video.currentTime = 0; video.play(); } catch (e) { /* */ } }
+      if (video) { try { video.currentTime = 0; var pr = video.play(); if (pr && pr.catch) pr.catch(function () { /* dihentikan/diblokir: abaikan */ }); } catch (e) { /* */ } }
       else { kotak.classList.remove('ulang-anim'); void kotak.offsetWidth; kotak.classList.add('ulang-anim'); }
     },
     lambat: function (nyala) {

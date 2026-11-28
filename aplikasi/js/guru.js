@@ -6,8 +6,7 @@ var Guru = (function () {
     var akar = document.getElementById('v-guru');
     akar.innerHTML = '';
     var kep = el('header', 'kepala');
-    var kembali = el('a', null, '‹ Beranda'); kembali.href = '#beranda'; kembali.style.fontWeight = '800';
-    kep.appendChild(kembali);
+    kep.appendChild(tombolBeranda());
     var j = el('div'); j.appendChild(el('div', 'nama-apl', 'Menu Guru')); j.appendChild(el('div', 'sub', KONFIG.namaAplikasi));
     kep.appendChild(j);
     akar.appendChild(kep);

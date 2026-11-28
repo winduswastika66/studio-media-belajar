@@ -64,6 +64,20 @@ img { max-width: 100%; }
 .kepala .sub { color: var(--kuning); font-weight: 700; }
 .kepala .isi-kanan { margin-left: auto; display: flex; gap: 8px; align-items: center; }
 .kepala a, .kepala button.kembali { color: #fff; }
+
+/* ---------- tombol Beranda (ikon rumah + teks), selalu di pojok kiri atas ---------- */
+.tbl-beranda {
+  display: inline-flex; align-items: center; justify-content: center; gap: .45em; flex: none;
+  min-height: 52px; min-width: 52px; padding: .35em 1em .35em .8em; border-radius: 16px;
+  background: #fff; color: var(--teks); border: 3px solid #fff;
+  font-family: inherit; font-weight: 900; font-size: 1.1rem; line-height: 1; cursor: pointer;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, .35);
+}
+.tbl-beranda svg { width: 1.45em; height: 1.45em; flex: none; color: var(--oranye-tua); }
+.tbl-beranda:hover { background: #fff3e6; }
+.tbl-beranda:active { transform: translateY(2px); box-shadow: none; }
+/* fokus terlihat di bilah gelap: garis kuning tebal (kontras tinggi dengan #1d2433) */
+.kepala :focus-visible, .bilah-atas :focus-visible { outline: 5px solid var(--kuning); outline-offset: 3px; }
 .status-offline { font-size: .85rem; padding: 4px 10px; border-radius: 999px; background: #2e3a52; color: #fff; }
 .status-offline.siap { background: #1e5c2f; }
 
@@ -105,7 +119,9 @@ h2 { margin: 0 0 12px; font-size: 1.4rem; }
   position: absolute; left: 0; top: 0; width: 1920px; height: 96px; background: var(--bilah); color: #fff;
   display: flex; align-items: center; padding: 0 24px; gap: 26px; z-index: 30;
 }
-.bilah-atas .nama-apl { font-size: 34px; font-weight: 900; white-space: nowrap; }
+.bilah-atas .tbl-beranda { height: 76px; min-width: 200px; padding: 0 26px 0 20px; font-size: 30px; border-radius: 18px; gap: 12px; }
+.bilah-atas .tbl-beranda svg { width: 42px; height: 42px; }
+.bilah-atas .nama-apl { font-size: 30px; font-weight: 900; white-space: nowrap; }
 .bilah-atas .misi { font-size: 24px; font-weight: 800; color: var(--kuning); white-space: nowrap; }
 .kepingan-bar { display: flex; gap: 6px; }
 .kepingan-bar img { width: 50px; height: 50px; transition: filter .6s; }
@@ -391,6 +407,15 @@ input[type=range] { width: 100%; min-height: 40px; }
 .dialog-latar { position: fixed; inset: 0; background: rgba(20, 16, 25, .55); z-index: 200; display: flex; align-items: center; justify-content: center; padding: 16px; }
 .dialog { background: #fff; border-radius: 22px; padding: 22px; max-width: 460px; width: 100%; box-shadow: var(--bayang); }
 .dialog .aksi { display: flex; gap: 10px; justify-content: flex-end; margin-top: 16px; flex-wrap: wrap; }
+.dialog h2 { margin: 0 0 8px; }
+.dialog .tbl:focus-visible { outline: 5px solid #1f5fa8; outline-offset: 3px; }
+/* dialog besar (Mode Kelas, TV sentuh): judul & tombol besar */
+.dialog.besar { max-width: 880px; padding: clamp(20px, 3vw, 40px); border: 5px solid var(--bilah); border-radius: 30px; }
+.dialog.besar h2 { font-size: clamp(1.6rem, 3.2vw, 2.6rem); font-weight: 900; }
+.dialog.besar p { font-size: clamp(1.05rem, 1.8vw, 1.5rem); margin: 0; }
+.dialog.besar .aksi { justify-content: stretch; gap: clamp(12px, 2vw, 24px); margin-top: clamp(18px, 2.5vw, 32px); }
+.dialog.besar .tbl { flex: 1 1 200px; white-space: nowrap; min-height: clamp(64px, 8vw, 100px); font-size: clamp(1.2rem, 2.4vw, 2rem); border-radius: 24px; }
+.dialog.besar .tbl.sekunder { border-width: 4px; }
 details.panduan { border-bottom: 2px solid #f1e6d6; padding: 8px 0; }
 details.panduan summary { font-weight: 900; cursor: pointer; min-height: 44px; display: flex; align-items: center; }
 .kredit-ai { background: #fff3e6; border-left: 8px solid var(--oranye); padding: 12px 16px; border-radius: 12px; font-weight: 800; }

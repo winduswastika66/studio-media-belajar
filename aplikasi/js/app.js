@@ -100,8 +100,7 @@ var App = (function () {
     var akar = document.getElementById('v-tentang');
     akar.innerHTML = '';
     var kep = el('header', 'kepala');
-    var kembali = el('a', null, '‹ Beranda'); kembali.href = '#beranda'; kembali.style.fontWeight = '800';
-    kep.appendChild(kembali); kep.appendChild(el('div', 'nama-apl', 'Tentang'));
+    kep.appendChild(tombolBeranda()); kep.appendChild(el('div', 'nama-apl', 'Tentang'));
     akar.appendChild(kep);
     var hal = el('div', 'halaman'); akar.appendChild(hal);
     var k = el('section', 'kartu-putih');
