@@ -57,6 +57,7 @@ var Game = (function () {
     elm.addEventListener('pointerup', lepas);
     elm.addEventListener('pointercancel', function () { if (awal) { awal = null; elm.classList.remove('diseret'); kembalikan(elm); } });
   }
+  function kecilkan(elm) { elm.style.transformOrigin = '0 0'; elm.style.transform = 'scale(.5)'; }
   function kembalikan(elm) {
     elm.classList.add('kembali');
     elm.style.left = elm.dataset.asalX + 'px'; elm.style.top = elm.dataset.asalY + 'px';
@@ -87,7 +88,7 @@ var Game = (function () {
       var t = timAktif(), info = KONFIG.tim[t];
       gil.innerHTML = '';
       gil.appendChild(gambar(info.ikon, ''));
-      gil.appendChild(el('span', null, 'Giliran: Tim ' + info.no + ' ' + Store.namaTim(t)));
+      gil.appendChild(el('span', null, 'Tim ' + info.no + ' ' + Store.namaTim(t)));
       gil.setAttribute('aria-label', 'Giliran Tim ' + info.no + ' ' + Store.namaTim(t) + '. Sentuh untuk mengganti tim.');
     }
     gil.onclick = function () { majukanGiliran(); gambarGiliran(); if (o.gantiTim) o.gantiTim(); };
@@ -285,12 +286,12 @@ var Game = (function () {
      ========================================================= */
   function GM2(ctx) {
     var def = window.SOAL.GM2;
-    var lat = el('div', 'kotak-video'); letak(lat, 300, 116, 900, 480);
+    var lat = el('div', 'kotak-video'); letak(lat, 160, 116, 900, 480);
     lat.appendChild(el('div', 'lapangan-lembut'));
     var lab = el('div', 'label-kode'); lat.appendChild(lab);
     ctx.lapis.appendChild(lat);
-    ctx.posisiMovira(590, 140, 320, 370, 'senang');
-    ctx.aturBalon({ left: 1220, top: 150, ekor: 'kiri', lebar: 260 });
+    ctx.posisiMovira(450, 140, 320, 370, 'senang');
+    ctx.aturBalon({ left: 1090, top: 150, ekor: 'kiri', lebar: 380 });
     var m = mesin(ctx, 'GM2', {
       render: function (st) {
         var b = st.butir;
@@ -342,6 +343,7 @@ var Game = (function () {
       letak(c, 110 + j * 680, 380, 620, 500);
       c.appendChild(gambar(def.kartu[k].gambar, def.kartu[k].alt)).style.cssText = 'width:580px;height:435px;';
       c.setAttribute('aria-label', def.kartu[k].alt);
+      c.dataset.jejak = k;
       ctx.lapis.appendChild(c);
       kartu[k] = c;
     });
@@ -408,7 +410,7 @@ var Game = (function () {
         bisaSeret(tok, ctx, function (s) {
           if (!s) { kembalikan(tok); return; }
           var k = s.dataset.lepas;
-          if (k === b.kunci) { tempelKe(tok, s, 100, 60); }
+          if (k === b.kunci) { kecilkan(tok); tempelKe(tok, s, 330, 10); }
           else kembalikan(tok);
           m.jawab(k === b.kunci, k);
         });
@@ -418,7 +420,7 @@ var Game = (function () {
       barisBelum: function () { return [def.belum]; },
       ulang: function (st, manual) { st.video.lambat(!manual); st.video.ulang(); },
       tandaiTepat: function (st) { sasaran[st.butir.kunci].style.borderColor = '#e0a800'; },
-      tunjukkan: function (st) { tempelKe(st.token, sasaran[st.butir.kunci], 100, 60); sasaran[st.butir.kunci].style.borderColor = '#e0a800'; }
+      tunjukkan: function (st) { kecilkan(st.token); tempelKe(st.token, sasaran[st.butir.kunci], 330, 10); sasaran[st.butir.kunci].style.borderColor = '#e0a800'; }
     });
     ctx.bersih(function () { Object.keys(sasaran).forEach(function (k) { sasaran[k].style.borderColor = ''; }); });
   }

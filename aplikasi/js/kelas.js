@@ -129,8 +129,9 @@ var Kelas = (function () {
     wadahMovira = el('div', 'pojok'); wadahMovira.id = 'movira-wadah'; panggung.appendChild(wadahMovira);
     mov = Movira.buat(wadahMovira);
     balon = el('div', 'kosong'); balon.id = 'balon'; balon.setAttribute('aria-hidden', 'true'); panggung.appendChild(balon);
-    penandaAudio = el('div', 'tersembunyi'); penandaAudio.id = 'penanda-audio'; panggung.appendChild(penandaAudio);
-    subtitle = el('div', 'kosong'); subtitle.id = 'subtitle'; subtitle.setAttribute('aria-live', 'polite'); panggung.appendChild(subtitle);
+    var pita = el('div'); pita.id = 'pita-bawah'; panggung.appendChild(pita);
+    penandaAudio = el('div', 'tersembunyi'); penandaAudio.id = 'penanda-audio'; pita.appendChild(penandaAudio);
+    subtitle = el('div', 'kosong'); subtitle.id = 'subtitle'; subtitle.setAttribute('aria-live', 'polite'); pita.appendChild(subtitle);
     lapisan = el('div'); lapisan.id = 'lapisan'; panggung.appendChild(lapisan);
 
     Suara.tampil = tampilBaris;
@@ -198,7 +199,7 @@ var Kelas = (function () {
   }
   function perbaruiBilah(nyalaKhusus) {
     var kelas = Store.data.pengaturan.kelas;
-    document.getElementById('k-misi').textContent = P.misi + ' · Pertemuan ' + P.no + ' · Kelas ' + kelas;
+    document.getElementById('k-misi').textContent = P.misi + ' · P' + P.no + ' · Kelas ' + kelas;
     var nyala = nyalaKhusus || kepinganMenyala(sc && sc.jenis === 'keping' ? idx - 1 : idx);
     var kb = document.getElementById('k-kepingan'); kb.innerHTML = '';
     KEPINGAN.forEach(function (k) {
@@ -378,7 +379,7 @@ var Kelas = (function () {
   function gambarPapanTim(wadah, opsi) {
     wadah._opsi = opsi; wadah.innerHTML = '';
     KONFIG.tim.forEach(function (t, i) {
-      var kol = el('button', 'sentuh'); kol.type = 'button';
+      var kol = el(opsi.bisaSentuh ? 'button' : 'div', 'sentuh'); if (opsi.bisaSentuh) kol.type = 'button';
       var w = opsi.lebar, x = opsi.x + i * (w + opsi.jarak);
       letak(kol, x, opsi.y, w, opsi.tinggi);
       kol.style.borderColor = t.warna; kol.style.borderWidth = '8px';
@@ -551,7 +552,7 @@ var Kelas = (function () {
       tb.forEach(function (t, i) {
         var b = el('button', 'tbl-besar'); b.type = 'button';
         b.innerHTML = IKON[t[1]] + '<span>' + t[0] + '</span>';
-        letak(b, 270 + i * 340, 852, 300, 104);
+        letak(b, 190 + i * 390, 852, 360, 104); b.style.fontSize = '36px';
         if (t[1] === 'ulang') b.onclick = function () { v.ulang(); putar(); };
         if (t[1] === 'lambat') { b.setAttribute('aria-pressed', 'false'); b.onclick = function () { var on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); v.lambat(on); b.querySelector('span').textContent = on ? 'Lambat 0,5×' : 'Lambat'; }; }
         if (t[1] === 'sudut') b.onclick = function () { var s = v.gantiSudut(); b.querySelector('span').textContent = 'Sudut: ' + s; };
@@ -562,13 +563,12 @@ var Kelas = (function () {
       putar();
     },
     kartu: function () {
-      var kartu = sc.isi.kartu, w = 440, h = 400;
+      var kartu = sc.isi.kartu, w = 440, h = 350;
       kartu.forEach(function (k, i) {
         var b = el('button', 'sentuh'); b.type = 'button';
-        letak(b, 60 + i * (w + 40), 390, w, h);
+        letak(b, 60 + i * (w + 40), 420, w, h);
         b.style.padding = '10px';
-        b.appendChild(gambar('aset/kartu-langkah/' + k.kode + '.svg', window.SOAL.kartu[k.kode].alt)).style.cssText = 'width:410px;height:308px;';
-        var kata = el('div', 'kata', (i + 1) + ' ' + k.kata); kata.style.fontSize = '48px'; b.appendChild(kata);
+        b.appendChild(gambar('aset/kartu-langkah/' + k.kode + '.svg', window.SOAL.kartu[k.kode].alt)).style.cssText = 'width:416px;height:312px;';
         b.setAttribute('aria-label', window.SOAL.kartu[k.kode].alt);
         b.onclick = function () {
           lapis.querySelectorAll('.sentuh.aktif').forEach(function (e) { e.classList.remove('aktif'); e.classList.add('sudah'); });
@@ -724,6 +724,7 @@ var Kelas = (function () {
         b.appendChild(gambar('aset/ikon/jempol/jempol-' + j[0] + '.svg', 'Jempol ke ' + j[0] + ': ' + j[1])).style.cssText = 'width:230px;height:230px;';
         var n = el('div', 'bintang-angka', String(Store.data.jempol[P.id][j[0]] || 0)); b.appendChild(n);
         b.setAttribute('aria-label', 'Hitung jempol ke ' + j[0] + ' (' + j[1] + ')');
+        b.dataset.jempol = j[0];
         b.onclick = function () {
           Store.atur(function (d) { d.jempol[P.id][j[0]] = (d.jempol[P.id][j[0]] || 0) + 1; });
           n.textContent = Store.data.jempol[P.id][j[0]]; Efek.klik();

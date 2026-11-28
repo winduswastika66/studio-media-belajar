@@ -7,7 +7,7 @@
    ========================================================= */
 var Movira = (function () {
   var cache = {};
-  var bisaInline = /^https?:/.test(location.protocol) && !!window.fetch;
+  var bisaInline = /^https?:/.test(location.protocol) && !!window.fetch && String(window.origin || location.origin) !== 'null';  // iframe sandbox: origin 'null' → pakai <img>
   var kurangiGerak = false;
   try { kurangiGerak = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { /* */ }
 
