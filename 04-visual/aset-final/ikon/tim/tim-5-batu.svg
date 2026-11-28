@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="tim-5-title tim-5-desc" lang="id">
+<title id="tim-5-title">Tim 5, Batu.</title>
+<desc id="tim-5-desc">Ikon tim Batu bernomor 5; warna tim selalu disertai bentuk dan nomor.</desc>
+<circle cx="80" cy="80" r="74" fill="#ffffff" stroke="#2b2233" stroke-width="4"/><polygon points="26,102.8 40.4,57.2 69.2,38 105.2,52.4 122,102.8" fill="#9aa0a8" stroke="#2b2233" stroke-width="4.3" stroke-linejoin="round"/><path d="M64.4,54.8 l7.2,16.8 l-5.8,12 M90.8,76.4 l12,4.8" fill="none" stroke="#2b2233" stroke-width="3.4" stroke-linecap="round"/><g class="nomor-tim"><circle cx="124" cy="124" r="26" fill="#2b2233" stroke="#ffffff" stroke-width="3"/><text x="124" y="135" font-family="Nunito, 'Nunito Sans', 'Segoe UI', Arial, sans-serif" font-weight="900" font-size="32" text-anchor="middle" fill="#ffffff">5</text></g>
+</svg>

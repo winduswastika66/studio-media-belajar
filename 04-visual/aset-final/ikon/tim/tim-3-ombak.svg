@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="tim-3-title tim-3-desc" lang="id">
+<title id="tim-3-title">Tim 3, Ombak.</title>
+<desc id="tim-3-desc">Ikon tim Ombak bernomor 3; warna tim selalu disertai bentuk dan nomor.</desc>
+<circle cx="80" cy="80" r="74" fill="#ffffff" stroke="#2b2233" stroke-width="4"/><path d="M26,100.4 C30.8,50 69.2,30.8 88.4,52.4 C98,64.4 86,78.8 74,71.6 C69.2,86 98,88.4 122,78.8 L122,100.4 Z" fill="#3d7fd1" stroke="#2b2233" stroke-width="4.3" stroke-linejoin="round"/><path d="M28.4,112.4 q15.4,-9.6 30.7,0 t30.7,0 t30.7,0" fill="none" stroke="#3d7fd1" stroke-width="5.8" stroke-linecap="round"/><g class="nomor-tim"><circle cx="124" cy="124" r="26" fill="#2b2233" stroke="#ffffff" stroke-width="3"/><text x="124" y="135" font-family="Nunito, 'Nunito Sans', 'Segoe UI', Arial, sans-serif" font-weight="900" font-size="32" text-anchor="middle" fill="#ffffff">3</text></g>
+</svg>

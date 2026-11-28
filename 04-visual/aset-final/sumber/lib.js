@@ -25,7 +25,7 @@ function line2(points, w, color, ow, extra) {
     `<polyline points="${p}" fill="none" stroke="${color}" stroke-width="${f(w)}" stroke-linecap="round" stroke-linejoin="round"${extra || ""}/>`;
 }
 function circ(c, r, fill, ow, extra) {
-  return `<circle cx="${f(c[0])}" cy="${f(c[1])}" r="${f(r)}" fill="${fill}"${ow ? ` stroke="${OUT}" stroke-width="${f(ow)}"` : ""}${extra || ""}/>`;
+  return `<circle cx="${f(c[0])}" cy="${f(c[1])}" r="${f(r)}" fill="${fill}"${ow ? `${/stroke=/.test(extra || "") ? "" : ` stroke="${OUT}"`} stroke-width="${f(ow)}"` : ""}${extra || ""}/>`;
 }
 function text(x, y, s, size, opt) {
   opt = opt || {};

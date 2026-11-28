@@ -21,3 +21,8 @@
 | lumo-robot-R3-kuat.mp3 | Modulasi cincin 80 Hz, bitcrush ringan, gema kaleng, band-pass: paling robotik |
 
 **Keputusan pemilik (28-11-2026):** Lumo memakai suara Tio + efek **R2 (sedang)** (semula R3, diganti pemilik); narator memakai Mawar.
+
+## Resep ffmpeg efek R2 (dipakai untuk semua klip Lumo)
+```bash
+ffmpeg -i INPUT.mp3 -filter_complex "[0:a]asetrate=44100*1.08,aresample=44100,atempo=0.93[v];sine=f=55:sample_rate=44100[s];[v][s]amultiply,volume=2[rm];[0:a]asetrate=44100*1.08,aresample=44100,atempo=0.93[d];[d][rm]amix=inputs=2:weights='1 0.6',aecho=0.8:0.5:8|16:0.3|0.2,highpass=f=150,loudnorm" -ar 44100 OUTPUT.mp3
+```

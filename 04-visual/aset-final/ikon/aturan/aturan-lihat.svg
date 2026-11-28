@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="aturan-lihat-title aturan-lihat-desc" lang="id">
+<title id="aturan-lihat-title">Aturan Lihat: gambar mata.</title>
+<desc id="aturan-lihat-desc">Ikon aturan kelas &quot;lihat&quot; untuk layar K-ATR; kata di bawah ikon ditampilkan aplikasi.</desc>
+<circle cx="80" cy="80" r="74" fill="#efe8f8" stroke="#2b2233" stroke-width="4"/><path d="M22,80 Q80,22 138,80 Q80,138 22,80 Z" fill="#ffffff" stroke="#2b2233" stroke-width="5" stroke-linejoin="round"/><circle cx="80" cy="80" r="24" fill="#5a7d3a" stroke="#2b2233" stroke-width="4"/><circle cx="80" cy="80" r="11" fill="#2b2233"/><circle cx="73" cy="73" r="5" fill="#ffffff"/><path d="M40,52 l-8,-10 M60,40 l-4,-12 M80,36 v-13 M100,40 l4,-12 M120,52 l8,-10" stroke="#2b2233" stroke-width="4" stroke-linecap="round"/>
+</svg>
