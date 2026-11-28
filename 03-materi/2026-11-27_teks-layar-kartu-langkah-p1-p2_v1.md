@@ -31,7 +31,7 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 
 | Scene | Layar | Teks layar | Catatan tampilan | Alt text layar |
 |---|---|---|---|---|
-| P1-S01 | K-SIN | **1 · 2 · 3** | Angka muncul satu per satu mengikuti nada | Movira muncul dari bawah layar dengan lampu dada berkedip; angka satu, dua, tiga muncul bergantian. |
+| P1-S01 | K-SIN | **1 · 2 · 3** | Angka muncul satu per satu mengikuti nada | Movira muncul dari bawah layar dengan lambang petir di dada berkedip; angka satu, dua, tiga muncul bergantian. |
 | P1-S02 | K-SAL | **Halo!** | Di atas kepala Movira | Movira, robot kecil bulat, melambai; di belakangnya pantai sebuah pulau. |
 | P1-S03 | K-ATR | **Lihat · Dengar · Tenang · Antre** (1 kata di bawah tiap ikon) | Ikon yang disentuh membesar | Empat gambar aturan: mata, telinga, jari di bibir, anak-anak berbaris. |
 | P1-S04 | K-TIM | **1 2 3 4 5** (di bawah ikon tim) | Bintang di bawah angka | Lima ikon tim bernomor: matahari, daun, ombak, bunga, batu, masing-masing dengan kolom bintang. |
@@ -41,7 +41,7 @@ Kolom "Teks layar" = semua teks yang tampil di area anak (di luar subtitle dan b
 | P1-S08 | K-VID | **Berjalan** | Judul hilang setelah 3 dtk; panah ke lengan dan tumit | Video guru berjalan lurus dilihat dari samping lalu dari depan; panah kecil menunjuk lengan dan tumit. |
 | P1-S09 | K-KRT | **1 Tegak · 2 Ayun · 3 Tapak** | Lihat kartu KL-JLN-1 s.d. 3 | Tiga kartu langkah berjalan berdampingan. |
 | P1-S10 | K-TIR | **0:20** (timer) | Movira di pojok kanan bawah | Video berjalan diulang; Movira kecil di pojok mencoba berjalan, awalnya lengan kaku lalu berayun. |
-| P1-S11 | K-MIS | **Jalan** + centang grafis | Centang = grafis | Kepingan Jalan terbang masuk ke dada Movira dan lampu dadanya menyala. |
+| P1-S11 | K-MIS | **Jalan** + centang grafis | Centang = grafis | Kepingan Jalan terbang masuk ke dada Movira dan lambang petir di dadanya menyala. |
 | P1-S12 | K-VID | **Berlari** | Lingkaran sorot saat kedua kaki melayang | Video guru berlari dari samping, lalu diperlambat; lingkaran menyorot saat kedua kaki tidak menyentuh tanah. |
 | P1-S13 | K-KRT | **1 Tekuk · 2 Ayun · 3 Terbang** | Lihat kartu KL-LRI-1 s.d. 3 | Tiga kartu langkah berlari berdampingan. |
 | P1-S14 | K-TIR | **0:20** (timer) | — | Video lari di tempat; Movira ikut berlari di tempat. |

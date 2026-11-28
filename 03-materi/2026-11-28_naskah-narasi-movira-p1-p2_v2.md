@@ -57,7 +57,7 @@
 ## B. PERTEMUAN 1 — Berjalan & Berlari (mengikuti storyboard desain bagian 8)
 
 ### P1-S01 · K-SIN Sinyal Perhatian (0:30)
-Visual: Movira muncul dari bawah layar, lampu dada berkedip; angka 1 · 2 · 3 muncul. Diputar setelah bunyi A-SIN (3 nada naik).
+Visual: Movira muncul dari bawah layar, lambang petir di dada berkedip; angka 1 · 2 · 3 muncul. Diputar setelah bunyi A-SIN (3 nada naik).
 
 | ID | Pembicara | Teks | Emosi/nada | Durasi | Catatan |
 |---|---|---|---|---|---|
