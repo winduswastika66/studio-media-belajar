@@ -3,7 +3,7 @@
 - **Sasaran:** Pemilik proyek/rekan guru PJOK sebagai **model gerak** dan juru kamera (bukan videografer). Video akhirnya ditonton siswa SD Fase A (kelas 1–2) di TV kelas.
 - **Tahap:** 3. Pengembangan (ADDIE) — bagian video & audio
 - **Versi:** v1
-- **Status:** disetujui (27 November 2026)
+- **Status:** disetujui (27 November 2026); versi 52 shot termasuk 7 shot tampak atas disetujui 28 November 2026
 - **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
 - **Tanggal:** 27 November 2026
 - **Dasar:** `02-desain/2026-11-27_desain-instruksional-lokomotor-fase-a_v1.md` (disetujui) — storyboard bagian 8, bank pos 5.3–5.4, rubrik 10.2, daftar aset 11.1, keputusan pemilik bagian 13.
