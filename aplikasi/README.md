@@ -2,7 +2,7 @@
 
 - **Sasaran:** guru PJOK & siswa SD kelas 1–2 (Fase A); TV sentuh 1920×1080 (Mode Kelas) dan HP guru (Mode Lapangan)
 - **Status:** draf prototipe — menunggu approval pemilik
-- **Tanggal:** 28 November 2026 · versi `0.1.0-prototipe`
+- **Tanggal:** 28 November 2026 · versi `0.1.1-prototipe` (revisi: suara game, efek bunyi, perbaikan layar video)
 - **Dibangun oleh:** agent `pengembang-aplikasi` (kode dibuat dengan bantuan AI) dari bahan yang sudah disetujui
   (02-desain, 03-materi, 04-visual). Nama aplikasi masih **sementara**.
 
@@ -30,7 +30,7 @@ aplikasi/
 ├── js/
 │   ├── config.js           ★ NAMA APLIKASI dan pengaturan dasar (satu-satunya tempat)
 │   ├── store.js            penyimpanan di perangkat (localStorage + cadangan memori), unduh CSV
-│   ├── media.js            narasi per ID baris, efek bunyi Web Audio, video/penanda video
+│   ├── media.js            narasi per ID baris, efek bunyi file (Sfx) + Web Audio cadangan, video/penanda video
 │   ├── movira.js           Movira: ekspresi SVG, napas & kedip pelan
 │   ├── kelas.js            Mode Kelas (kanvas 1920×1080, bilah guru, 22 tata letak layar)
 │   ├── game.js             TB, GM1, GM2, Jejak Kakiku, GM4 (seret), GM3 (seret)
@@ -38,17 +38,17 @@ aplikasi/
 │   ├── guru.js             Menu Guru
 │   └── app.js              rute halaman, Beranda, Tentang, pendaftaran service worker
 ├── data/                   ISI (boleh direvisi tanpa menyentuh kode)
-│   ├── naskah.js           243 baris naskah v2: ID, pembicara, teks/subtitle, emosi, durasi
+│   ├── naskah.js           243 baris naskah v2 + GM-UMUM-L01: ID, pembicara, teks/subtitle, emosi, durasi
 │   ├── p1.js, p2.js        24 layar per pertemuan (urutan storyboard) + baris yang diputar
 │   ├── soal.js             bank soal game (kunci, umpan balik, butir per kelas, cadangan)
 │   ├── rubrik.js           kriteria rubrik, aturan predikat, kolom CSV, data 5 pos per pertemuan
 │   ├── panduan.js          panduan guru ringkas
-│   └── media-tersedia.js   daftar file audio/video yang sudah ada
+│   └── media-tersedia.js   daftar file audio, efek bunyi, dan video yang sudah ada (juga dibaca sw.js)
 ├── aset/                   salinan aset final (aslinya di 04-visual/aset-final tidak diubah)
 │   ├── movira/ kartu-langkah/ ikon/ denah/
 │   ├── figur/              figur guru dari kartu langkah (untuk kotak video penanda)
 │   └── app/                ikon PWA (dari Movira B1)
-├── audio/README.md         aturan nama file narasi
+├── audio/                  <ID>.mp3 (65 suara Movira game) · sfx/sfx-*.mp3 (6 efek bunyi) · README.md
 ├── video/README.md         aturan nama file video
 ├── alat/                   alat bantu opsional (Python): impor-naskah.py, daftar-media.py
 └── uji/                    uji.js (Playwright), tangkapan layar PNG, contoh CSV
@@ -68,13 +68,51 @@ Judul tab, bilah atas, Beranda, Tentang dan manifest PWA ikut berubah. Naikkan j
 2. Taruh video di `video/` dengan nama **kode**: `V-01.mp4`, `V-01-depan.mp4` (sudut depan), `V-11-1.mp4`, dst.
 3. Daftarkan nama file di `data/media-tersedia.js` — atau jalankan `python3 alat/daftar-media.py` dari folder `aplikasi/`,
    atau Menu Guru → Pengaturan → "Cari file audio/video otomatis".
-4. Naikkan `versi` di `config.js` agar file baru ikut tersimpan offline.
+4. Naikkan `versi` di `config.js` agar file baru ikut tersimpan offline (service worker menyimpan semua audio
+   yang terdaftar saat pemasangan, termasuk efek bunyi, dan bisa memutarnya saat offline).
 
 Selama file belum ada: muncul **penanda** (ikon speaker + ID baris / kotak video lapangan lembut + figur + kode),
 subtitle tetap tampil, dan lama tampil mengikuti kolom durasi naskah, sehingga pelajaran tetap bisa berjalan.
 
 Bila naskah direvisi: edit `data/naskah.js` langsung, atau jalankan `python3 aplikasi/alat/impor-naskah.py` dari folder proyek
 (membaca naskah terbaru di `03-materi/`).
+
+## 4a. Audio yang sudah terpasang & efek bunyi
+
+**Suara Movira (65 file, ElevenLabs + efek robot R2)** — semua baris game: `P1-S16-L01…L09` (Tubuhku Bekerja),
+`P1-S17-L01…L13` (Tebak Gerak), `P1-S18-L01…L15` (Benar atau Ups!), `P2-S16-L01…L09` (Jejak Kakiku),
+`P2-S17-L01…L08` (Pasangkan Jejak), `P2-S18-L01…L10` (Susun Langkah), dan **`GM-UMUM-L01`**. Detail & kredit:
+`05-video-audio/audio-final/README.md`. Baris lain (layar non-game, narator) masih penanda.
+
+**Baris baru `GM-UMUM-L01`** (Movira, ekspresi senang/ramah): *"Ayo kita lihat jawabannya bersama! Lain kali pasti bisa!"*
+Diputar di **semua game** (TB, GM1, GM2, JJ, GM4, GM3) ketika tim sudah **2 kali belum tepat** lalu jawaban ditunjukkan
+tanpa bintang — menggantikan baris "tepat" pada kasus itu. Ada di `data/naskah.js` (dan di daftar `TAMBAHAN`
+`alat/impor-naskah.py` agar tidak hilang saat naskah diimpor ulang).
+
+**Efek bunyi (`audio/sfx/`, 6 file):**
+
+| File | Kapan |
+|---|---|
+| `sfx-tepat` | jawaban tepat (semua game) |
+| `sfx-coba-lagi` | belum tepat (lembut, bukan buzzer), termasuk kartu Susun Langkah yang belum cocok |
+| `sfx-klik` | kartu/pilihan/ikon disentuh (game, aturan, kepingan, kartu langkah, pos, level, jempol) dan saat kartu mulai diseret |
+| `sfx-letak` | kartu diletakkan di slot (Pasangkan Jejak, Susun Langkah) |
+| `sfx-bintang` | tim mendapat bintang: jawaban tepat di game (menyusul ±0,9 dtk setelah `sfx-tepat`), papan tim, tombol **Poin** guru |
+| `sfx-sorak` | game selesai (tombol "Selesai ▶" setelah butir terakhir), diputar **setelah** baris penutup Movira selesai |
+
+- **Volume** efek bunyi = volume narasi × "Volume efek bunyi" (Menu Guru, bawaan **55%**), jadi efek bunyi selalu lebih pelan
+  dari suara Movira walau diputar bersamaan. Data lama dengan 70% otomatis diturunkan ke 55%.
+- **Menu Guru → Pengaturan → "Efek bunyi: Nyala/Mati"**. Saat mati, efek bunyi file dan bunyi kecil Web Audio (ting/klik)
+  diam; bunyi fungsi untuk guru (Sinyal 1·2·3, "tet-tet" pindah pos di Mode Lapangan) tetap berbunyi.
+- Efek bunyi baru berbunyi setelah ada sentuhan/klik pertama (kebijakan autoplay). Galat pemutaran diabaikan diam-diam.
+  Efek bunyi yang belum terdaftar diganti bunyi Web Audio sederhana.
+- Mengganti variasi efek bunyi: timpa file di `audio/sfx/` dengan nama yang sama (variasi lain ada di
+  `05-video-audio/audio-final/sfx-variasi/`), lalu naikkan `versi`.
+
+**Perbaikan layar video (K-VID):** judul (mis. "Berjalan") kini label putih membulat yang tetap jelas (putih 92%, teks #1d2433)
+di kiri atas, di atas kepala figur — tidak lagi memudar setelah 3 dtk (menyimpang dari catatan storyboard "judul hilang
+setelah 3 dtk"; menunggu persetujuan). Penanda "audio belum ada" dipindah ke dalam pita subtitle sisi kiri sehingga tidak
+menimpa tombol Ulang. Tombol sudut menampilkan **"Sudut: samping"** sejak awal (samping = acuan utama).
 
 ## 5. Memasang di TV/HP sebagai aplikasi (PWA)
 
@@ -104,7 +142,8 @@ Bila naskah direvisi: edit `data/naskah.js` langsung, atau jalankan `python3 apl
 
 ## 7. Keterbatasan prototipe & yang belum dibuat
 
-- **Audio narasi (206 klip) dan video (V-01 … V-12, klip V-10/V-11) belum ada** → masih penanda.
+- **Audio narasi di luar game (layar non-game dan narator) dan video (V-01 … V-12, klip V-10/V-11) belum ada** → masih penanda.
+  Suara game (65 file) dan 6 efek bunyi sudah terpasang.
 - Animasi Movira (ANI-xx) masih berupa pergantian ekspresi + gerak ringan, belum animasi rig penuh.
 - Gambar Ingat-ingat (ANI-07, ANI-20), peta Pulau Gerak, ikon pilihan GM1 khusus dan musik jeda/berbaris **belum ada asetnya**
   (dipakai figur kartu langkah / latar penanda sederhana).
@@ -119,4 +158,7 @@ Bila naskah direvisi: edit `data/naskah.js` langsung, atau jalankan `python3 apl
 
 `python3 -m http.server 8765` (di `aplikasi/`), lalu `node uji/uji.js`. Uji menjalani 24 layar P1 dan P2, mencoba setiap jenis
 game (sentuh dan seret), Menu Guru, Mode Lapangan (2 siswa + ekspor CSV), service worker, `file://`, dan iframe sandbox,
-serta memeriksa 0 error konsol. Tangkapan layar ada di `uji/`.
+serta memeriksa 0 error konsol. Sejak 0.1.1 uji juga mencatat setiap pemutaran audio (`play()`) dan efek bunyi: tiap game diuji
+dengan skenario **2× belum tepat** (tanpa bintang, `GM-UMUM-L01` + `sfx-coba-lagi` diputar), sfx tepat/bintang/klik/letak/sorak,
+tombol Poin, sakelar Efek bunyi, judul & penanda audio di layar video, dan 65 audio + 6 sfx tersimpan di cache service worker.
+Tangkapan layar ada di `uji/`.

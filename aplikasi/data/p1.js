@@ -80,7 +80,7 @@ window.PERTEMUAN.p1 = {
 
     { kode: 'K-VID', nama: 'Video Berjalan', durasi: 60, jenis: 'video', teks: 'Berjalan', media: ['V-01 (V-01-1…4)'],
       kegiatan: 'Siswa menonton.',
-      interaksi: 'Guru: Ulang, Lambat (0,5×), Sudut (samping/depan). Subtitle tampil. Judul hilang setelah 3 dtk.',
+      interaksi: 'Guru: Ulang, Lambat (0,5×), Sudut (samping/depan). Subtitle tampil. Judul tetap tampil sebagai label putih (revisi 0.1.1; storyboard: hilang setelah 3 dtk).',
       alt: 'Video guru berjalan lurus dilihat dari samping lalu dari depan; panah kecil menunjuk lengan dan tumit.',
       isi: { video: 'V-01', judul: 'Berjalan', fig: 'KL-JLN-2', catatan: 'guru berpita merah',
              baris: ['P1-S08-N01', 'P1-S08-N02', 'P1-S08-N03', 'P1-S08-N04'] } },

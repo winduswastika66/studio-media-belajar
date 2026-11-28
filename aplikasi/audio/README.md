@@ -10,3 +10,8 @@
 - Format disarankan: MP3 mono 44,1 kHz, 96–128 kbps, tanpa jeda panjang di awal/akhir. Movira: ElevenLabs "Tio" + efek robot R2; narator: ElevenLabs "Mawar".
 - Selama file belum ada, aplikasi menampilkan penanda (ikon speaker + ID) dan subtitle selama durasi baris di naskah.
 - Pembuatan suara memakai kredit ElevenLabs → **wajib izin pemilik** sebelum generate.
+
+## Isi saat ini (28-11-2026)
+- 65 suara Movira untuk semua game P1–P2 + baris umum `GM-UMUM-L01` (sudah terdaftar di `data/media-tersedia.js`).
+- `sfx/`: 6 efek bunyi `sfx-tepat`, `sfx-coba-lagi`, `sfx-klik`, `sfx-letak`, `sfx-bintang`, `sfx-sorak` (.mp3).
+  Nama file tetap; ganti isinya untuk memakai variasi lain. Dibuat dengan AI (ElevenLabs).

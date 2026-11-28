@@ -17,7 +17,7 @@ var KONFIG = {
   tokoh: { nama: 'Movira', panggilan: 'Movir' },
 
   // Kalimat kejujuran AI (teks layar UI-05). Wajib tampil di Tentang & Menu Guru.
-  kredit: 'Suara Movira dan narator dibuat dengan AI (ElevenLabs). Tokoh Movira (panggilan Movir) adalah rancangan orisinal.',
+  kredit: 'Suara Movira dan narator dibuat dengan AI (ElevenLabs). Efek bunyi juga dibuat dengan AI (ElevenLabs). Tokoh Movira (panggilan Movir) adalah rancangan orisinal.',
 
   // 5 tim bawaan (warna selalu disertai ikon dan nomor). Nama bisa diubah di Menu Guru.
   tim: [
