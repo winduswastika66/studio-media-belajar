@@ -95,7 +95,7 @@ const EXPR = {
 };
 const POSES = {
   "ups-lengan-kaku": { eyes: ["senyum", "senyum"], arms: { kanan: [-8, -8], kiri: [8, 8] }, legs: { kiri: [18, -14, 0, 16] }, efek: "kaku" },
-  "ups-mendarat-oleng": { eyes: ["O", "O"], arms: { kanan: [-115, -150], kiri: [78, 108] }, legs: { kiri: [50, 12, 18, 18] }, tilt: 12, efek: "oleng-kaki" },
+  "ups-mendarat-oleng": { eyes: ["O", "O"], arms: { kanan: [-115, -150], kiri: [58, 80] }, legs: { kiri: [50, 12, 18, 18] }, tilt: 12, efek: "oleng-kaki" },
 };
 
 function efek(kind) {
