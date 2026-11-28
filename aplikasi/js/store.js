@@ -11,7 +11,7 @@ var Store = (function () {
   function bawaan() {
     return {
       pengaturan: {
-        pertemuan: 'p1', kelas: 1, ukuranSubtitle: 'besar', volNarasi: 1, volEfek: 0.7,
+        pertemuan: 'p1', kelas: 1, ukuranSubtitle: 'besar', volNarasi: 1, volEfek: 0.55, efekBunyi: true,
         cariOtomatis: false, durasiRotasi: KONFIG.durasiRotasiMenitBawaan, jumlahSiswa: KONFIG.jumlahSiswaBawaan
       },
       namaTim: KONFIG.tim.map(function (t) { return t.nama; }),
@@ -35,7 +35,12 @@ var Store = (function () {
     data = bawaan();
     try {
       var s = window.localStorage.getItem(KUNCI);
-      if (s) data = gabung(bawaan(), JSON.parse(s));
+      if (s) {
+        var lama = JSON.parse(s);
+        // data dari versi 0.1.0: volume efek bawaan 70% → 55% (efek bunyi lebih pelan dari suara Movira)
+        if (lama && lama.pengaturan && lama.pengaturan.efekBunyi == null && lama.pengaturan.volEfek === 0.7) lama.pengaturan.volEfek = 0.55;
+        data = gabung(bawaan(), lama);
+      }
     } catch (e) { bisaSimpan = false; }
     return data;
   }

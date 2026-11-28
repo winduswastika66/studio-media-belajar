@@ -247,4 +247,5 @@ window.NASKAH = {
   "P2-S23-L06": {"siapa": "movira", "teks": "Belum paham juga tidak apa-apa. Kita latihan lagi di lapangan!", "emosi": "Hangat, menenangkan", "durasi": 6, "catatan": "[PAKAI ULANG] P1-S23-L05", "audio": "P1-S23-L05"},
   "P2-S24-L01": {"siapa": "movira", "teks": "Baris per tim... siap ke lapangan!", "emosi": "Semangat, berirama", "durasi": 4, "catatan": "[PAKAI ULANG] P1-S24-L01", "audio": "P1-S24-L01"},
   "P2-S24-L02": {"siapa": "movira", "teks": "Sampai jumpa di lapangan! Bip-bip!", "emosi": "Ceria", "durasi": 4, "catatan": "[PAKAI ULANG] P1-S24-L02", "audio": "P1-S24-L02"},
+  "GM-UMUM-L01": {"siapa": "movira", "teks": "Ayo kita lihat jawabannya bersama! Lain kali pasti bisa!", "emosi": "Hangat, ramah; ceria di \"Lain kali pasti bisa!\"", "durasi": 5, "ekspresi": "senang", "catatan": "[BARU] baris umum semua game: diputar saat tim 2 kali belum tepat lalu jawaban ditunjukkan tanpa bintang"},
 };

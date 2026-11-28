@@ -85,7 +85,10 @@ var Suara = (function () {
   return api;
 })();
 
-/* ---------- Efek bunyi sederhana (Web Audio, tanpa file) ---------- */
+/* ---------- Efek bunyi sederhana (Web Audio, tanpa file) ----------
+   Dipakai untuk sinyal perhatian, bunyi timer, dan cadangan bila file efek
+   bunyi belum ada. ting/klik/pop/selesai ikut sakelar "Efek bunyi" di Menu Guru;
+   sinyal & tetTet (penanda fungsi untuk guru/lapangan) selalu berbunyi. */
 var Efek = (function () {
   var ctx = null;
   function konteks() {
@@ -109,14 +112,63 @@ var Efek = (function () {
       o.start(t); o.stop(t + lama + 0.05);
     } catch (e) { /* abaikan */ }
   }
+  function bolehMain() { return Store.data.pengaturan.efekBunyi !== false; }
   document.addEventListener('pointerdown', function () { if (ctx && ctx.state === 'suspended') { try { ctx.resume(); } catch (e) { /* */ } } }, true);
   return {
-    ting: function () { nada(1318, 0, 0.35, 'sine', 0.35); nada(1976, 0.09, 0.45, 'sine', 0.25); },
-    klik: function () { nada(660, 0, 0.08, 'triangle', 0.25); },
-    pop: function () { nada(520, 0, 0.12, 'sine', 0.2); nada(780, 0.05, 0.12, 'sine', 0.15); },
+    ting: function () { if (!bolehMain()) return; nada(1318, 0, 0.35, 'sine', 0.35); nada(1976, 0.09, 0.45, 'sine', 0.25); },
+    klik: function () { if (!bolehMain()) return; nada(660, 0, 0.08, 'triangle', 0.25); },
+    pop: function () { if (!bolehMain()) return; nada(520, 0, 0.12, 'sine', 0.2); nada(780, 0.05, 0.12, 'sine', 0.15); },
     sinyal: function () { nada(523, 0, 0.35, 'sine', 0.35); nada(659, 0.5, 0.35, 'sine', 0.35); nada(784, 1.0, 0.5, 'sine', 0.35); },
     tetTet: function () { nada(880, 0, 0.22, 'square', 0.25); nada(880, 0.32, 0.22, 'square', 0.25); },
-    selesai: function () { nada(784, 0, 0.2, 'sine', 0.3); nada(988, 0.18, 0.2, 'sine', 0.3); nada(1175, 0.36, 0.4, 'sine', 0.3); }
+    selesai: function () { if (!bolehMain()) return; nada(784, 0, 0.2, 'sine', 0.3); nada(988, 0.18, 0.2, 'sine', 0.3); nada(1175, 0.36, 0.4, 'sine', 0.3); }
+  };
+})();
+
+/* ---------- Efek bunyi dari file (audio/sfx/<nama>.mp3) ----------
+   Sfx.putar('tepat' | 'coba-lagi' | 'klik' | 'letak' | 'bintang' | 'sorak', {jeda: ms})
+   - Volume = volume narasi × volume efek bunyi (Menu Guru; bawaan 55%), jadi efek
+     bunyi selalu lebih pelan dari suara Movira walau diputar bersamaan.
+   - Sakelar Menu Guru "Efek bunyi: nyala/mati" (pengaturan.efekBunyi).
+   - Baru berbunyi setelah ada interaksi pengguna (kebijakan autoplay peramban).
+   - File yang belum terdaftar di data/media-tersedia.js (sfx) → bunyi Web Audio
+     sederhana sebagai cadangan. Semua galat diabaikan diam-diam. */
+var Sfx = (function () {
+  var CADANGAN = { 'tepat': 'ting', 'coba-lagi': null, 'klik': 'pop', 'letak': 'klik', 'bintang': 'ting', 'sorak': 'selesai' };
+  var sudahInteraksi = false, pramuat = {};
+  function tandai() {
+    if (sudahInteraksi) return;
+    sudahInteraksi = true;
+    // pramuat file efek bunyi agar tidak terlambat saat pertama diputar
+    try {
+      Object.keys(CADANGAN).forEach(function (n) {
+        if (!ada(n)) return;
+        var a = new Audio(); a.preload = 'auto'; a.src = berkas(n); pramuat[n] = a;
+      });
+    } catch (e) { /* */ }
+  }
+  ['pointerdown', 'keydown', 'touchstart'].forEach(function (ev) { document.addEventListener(ev, tandai, true); });
+  function berkas(n) { return KONFIG.folderAudio + 'sfx/sfx-' + n + '.mp3'; }
+  function ada(n) { return mediaAda('sfx', 'sfx-' + n); }
+  function nyala() { return Store.data.pengaturan.efekBunyi !== false; }
+  function bunyikan(n, o) {
+    if (!nyala() || !sudahInteraksi) return;
+    try { if (window.__logSfx) window.__logSfx.push(n); } catch (e) { /* */ }
+    if (!ada(n)) { var c = CADANGAN[n]; if (c && Efek[c]) Efek[c](); return; }
+    try {
+      var a = new Audio(berkas(n));
+      var p = Store.data.pengaturan;
+      a.volume = Math.max(0, Math.min(1, (p.volNarasi == null ? 1 : p.volNarasi) * (p.volEfek == null ? 0.55 : p.volEfek) * (o && o.skala || 1)));
+      a.onerror = function () { /* diam */ };
+      var pr = a.play();
+      if (pr && pr.catch) pr.catch(function () { /* diam: autoplay/berkas */ });
+    } catch (e) { /* diam */ }
+  }
+  return {
+    putar: function (n, o) {
+      if (o && o.jeda) { setTimeout(function () { bunyikan(n, o); }, o.jeda / PERCEPAT); return; }
+      bunyikan(n, o);
+    },
+    sudahInteraksi: function () { return sudahInteraksi; }
   };
 })();
 

@@ -58,6 +58,17 @@ for pid in order:
     if 'waktu' not in r and r.get('audio') in rows and 'waktu' in rows[r['audio']]:
         r['waktu'] = rows[r['audio']]['waktu']
 
+# baris tambahan di luar dokumen naskah (disetujui pemilik; lihat 05-video-audio/audio-final/README.md)
+TAMBAHAN = {
+    'GM-UMUM-L01': {'siapa': 'movira', 'teks': 'Ayo kita lihat jawabannya bersama! Lain kali pasti bisa!',
+                    'emosi': 'Hangat, ramah; ceria di "Lain kali pasti bisa!"', 'durasi': 5, 'ekspresi': 'senang',
+                    'catatan': '[BARU] baris umum semua game: diputar saat tim 2 kali belum tepat lalu jawaban ditunjukkan tanpa bintang'},
+}
+for pid, r in TAMBAHAN.items():
+    if pid not in rows:
+        rows[pid] = r
+        order.append(pid)
+
 out = ['/* NASKAH (dibuat otomatis oleh alat/impor-naskah.py dari ' + os.path.basename(src) + ').',
        '   Satu ID = satu file audio: audio/<ID>.mp3 (atau audio/<id "audio">.mp3 untuk baris pakai ulang).',
        '   siapa: movira | narator | siswa (siswa tidak direkam; hanya jeda + subtitle).',

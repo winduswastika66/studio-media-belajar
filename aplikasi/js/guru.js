@@ -83,7 +83,8 @@ var Guru = (function () {
     }
     pilihan('Ukuran subtitle (subtitle selalu tampil)', [['normal', 'Normal'], ['besar', 'Besar'], ['sangat-besar', 'Sangat besar']], d.pengaturan.ukuranSubtitle, function (v) { Store.atur(function (x) { x.pengaturan.ukuranSubtitle = v; }); });
     geser('Volume narasi', d.pengaturan.volNarasi, function (v) { Store.atur(function (x) { x.pengaturan.volNarasi = v; }); });
-    geser('Volume efek bunyi', d.pengaturan.volEfek, function (v) { Store.atur(function (x) { x.pengaturan.volEfek = v; }); Efek.ting(); });
+    pilihan('Efek bunyi', [['1', 'Nyala'], ['0', 'Mati']], d.pengaturan.efekBunyi === false ? '0' : '1', function (v) { Store.atur(function (x) { x.pengaturan.efekBunyi = v === '1'; }); if (v === '1') Sfx.putar('tepat'); });
+    geser('Volume efek bunyi (dibanding suara; disarankan 50–60%)', d.pengaturan.volEfek, function (v) { Store.atur(function (x) { x.pengaturan.volEfek = v; }); Sfx.putar('tepat'); });
     pilihan('Durasi rotasi pos', [[4, '4 menit'], [5, '5 menit'], [6, '6 menit'], [7, '7 menit']], d.pengaturan.durasiRotasi, function (v) { Store.atur(function (x) { x.pengaturan.durasiRotasi = +v; }); });
     pilihan('Cari file audio/video otomatis', [['0', 'Tidak — hanya file di data/media-tersedia.js'], ['1', 'Ya — coba setiap ID (file yang belum ada diganti penanda)']], d.pengaturan.cariOtomatis ? '1' : '0', function (v) { Store.atur(function (x) { x.pengaturan.cariOtomatis = v === '1'; }); });
     hal.appendChild(k4);
