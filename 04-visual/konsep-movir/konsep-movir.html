@@ -1,0 +1,246 @@
+<title>Konsep Wujud Movir</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: kepala halaman, lalu tiga lembar turnaround (A, B, C) bertumpuk, masing-masing dengan panggung kertas desain dan catatan plus-minus */
+:root{
+  --bg:#f2eff5; --paper:#fffdfa; --ink:#221c2a; --muted:#5f566b; --line:#d6cfe0;
+  --accent:#5b3d91; --ok:#2c7a3d; --ok-bg:#dff2e3; --warn:#8a5a00;
+  --sheet:#e9e6df; --grid:#cfcac0; --grid-strong:#b9b3a7;
+  --display:"Pixelify Sans","Courier New",monospace;
+  --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#16121b; --paper:#211b29; --ink:#f0eaf6; --muted:#b6abc4; --line:#3a3247;
+  --accent:#b9a0f2; --ok:#7fd193; --ok-bg:#183420; --warn:#ffd27a;
+  --sheet:#dcd8cf; --grid:#c4beb2; --grid-strong:#aaa395;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#16121b; --paper:#211b29; --ink:#f0eaf6; --muted:#b6abc4; --line:#3a3247;
+  --accent:#b9a0f2; --ok:#7fd193; --ok-bg:#183420; --warn:#ffd27a;
+  --sheet:#dcd8cf; --grid:#c4beb2; --grid-strong:#aaa395;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1100px;margin:0 auto;padding-block:22px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+h1,h2{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.05}
+h2{font-size:22px}
+p{margin:0}
+.eyebrow{font-family:var(--display);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lead{max-width:70ch;color:var(--muted)}
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:12px;min-width:0}
+.card.rec{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok-bg)}
+.head{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.letter{font-family:var(--display);font-size:30px;line-height:1;color:var(--accent)}
+.badge{margin-left:auto;font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--ok-bg);color:var(--ok);border:1.5px solid var(--ok)}
+.stage{border-radius:10px;overflow:hidden;background:var(--sheet)}
+.stage svg{display:block;width:100%;height:auto}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px 22px;font-size:14px}
+.cols h3{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cols ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.plus{color:var(--ok)} .minus{color:var(--warn)}
+.note{font-size:13px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:10px">
+    <span class="eyebrow">Tokoh pemandu · lembar depan, samping, belakang</span>
+    <h1>Konsep Wujud Movir</h1>
+    <p class="lead">Tiga arah desain untuk Movir, masing-masing dalam format <i>character turnaround</i> (tampak depan, samping, belakang) seperti contoh yang dikirim. Semua digambar orisinal dengan kode dalam gaya kartun vektor datar. Ini contoh cepat untuk memilih arah, bukan desain final.</p>
+  </header>
+
+  <article class="card rec">
+    <div class="head"><span class="letter">A</span><h2>Movir Kaleng Biskuit (sekarang)</h2><span class="badge">Disarankan</span></div>
+    <div class="stage"><svg id="sheet-a" viewBox="-20 0 940 420" role="img" aria-label="Lembar karakter A: robot dari kaleng biskuit ungu dengan wajah krem, mata tutup botol beda ukuran, mulut kisi speaker, lengan per, kaki gulungan kardus dan sandal jepit hijau, pita merah di pergelangan tangan dan kaki kiri; tampak depan, samping, dan belakang dengan tutup baterai."></svg></div>
+    <div class="cols">
+      <div><h3 class="plus">+ Kelebihan</h3><ul><li>Paling khas dan orisinal, sulit tertukar dengan robot lain.</li><li>Cerita barang bekas sejalan dengan alat olahraga modifikasi (nilai tambah untuk tesis).</li><li>Semua gambar, storyboard, dan kartu sudah jadi; tinggal ditambah tampak samping dan belakang.</li></ul></div>
+      <div><h3 class="minus">− Kekurangan</h3><ul><li>Terlihat lebih "rakitan", kurang modern dibanding robot di contoh.</li></ul></div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="head"><span class="letter">B</span><h2>Movir Ramping (desain ulang)</h2></div>
+    <div class="stage"><svg id="sheet-b" viewBox="-20 0 940 420" role="img" aria-label="Lembar karakter B: robot ramping putih dengan aksen hijau toska dan oranye, kepala helm bulat dengan layar gelap dan dua mata menyala hijau mint, ikat kepala olahraga oranye, peluit di dada, sendi bulat toska, sepatu toska, pita merah di pergelangan kiri; tampak depan, samping, dan belakang."></svg></div>
+    <div class="cols">
+      <div><h3 class="plus">+ Kelebihan</h3><ul><li>Modern, bersih, dan "keren" untuk konten medsos.</li><li>Mata di layar mudah dianimasikan untuk ekspresi.</li><li>Ikat kepala dan peluit memberi ciri khas guru olahraga.</li></ul></div>
+      <div><h3 class="minus">− Kekurangan</h3><ul><li>Bentuk robot putih bermata layar sangat umum; risiko mirip robot lain lebih besar.</li><li>Cerita barang bekas hilang.</li><li>11 gambar tokoh, storyboard, dan halaman gaya harus digambar ulang.</li></ul></div>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="head"><span class="letter">C</span><h2>Movir Gabungan</h2></div>
+    <div class="stage"><svg id="sheet-c" viewBox="-20 0 940 420" role="img" aria-label="Lembar karakter C: kepala dari kaleng biskuit bulat ungu dengan wajah layar HP bekas berwarna gelap dan mata kuning menyala, telinga tutup botol, antena per; badan kaleng cat ungu muda dengan pita label krem dan lampu dada, lengan per rapi dengan sendi bulat, kaki kardus dan sandal jepit hijau, pita merah di sisi kiri; tampak depan, samping, dan belakang."></svg></div>
+    <div class="cols">
+      <div><h3 class="plus">+ Kelebihan</h3><ul><li>Tetap dari barang bekas, jadi ceritanya tetap sama.</li><li>Lebih rapi dan modern; mata menyala di layar mudah dianimasikan.</li><li>Tetap khas karena bahan dan warnanya.</li></ul></div>
+      <div><h3 class="minus">− Kekurangan</h3><ul><li>11 gambar tokoh dan storyboard perlu digambar ulang.</li><li>Sebagian ekspresi lama (alis lakban, mulut kisi) berubah menjadi ekspresi di layar.</li></ul></div>
+    </div>
+  </article>
+
+  <p class="note">Balas di percakapan dengan Claude: A, B, atau C, boleh dengan catatan (misalnya "C tapi warna biru"). Pita merah tetap di pergelangan tangan dan kaki kiri pada semua konsep, sesuai keputusan pengganti kata kanan/kiri.</p>
+</div>
+
+<script>
+(function(){
+"use strict";
+var O="#2b2233", RIB="#d42a2a";
+function zig(a,b,n,amp){var dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L,p=[a];for(var i=1;i<n*2;i++){var t=i/(n*2),s=(i%2?1:-1)*amp;p.push([a[0]+dx*t+nx*s,a[1]+dy*t+ny*s]);}p.push(b);return p.map(function(q){return q[0].toFixed(1)+","+q[1].toFixed(1);}).join(" ");}
+function spring(a,b,n){return '<polyline points="'+zig(a,b,n||4,4)+'" fill="none" stroke="'+O+'" stroke-width="3" stroke-linejoin="round"/>';}
+function st(w){return ' stroke="'+O+'" stroke-width="'+(w||3)+'" stroke-linejoin="round" stroke-linecap="round"';}
+function ribbon(x,y,w,h,vert){var s='<g><rect x="'+(x-w/2)+'" y="'+(y-h/2)+'" width="'+w+'" height="'+h+'" rx="2" fill="'+RIB+'"'+st(1.5)+'/>';
+  if(vert){s+='<line x1="'+(x-w/2)+'" y1="'+(y-h/6)+'" x2="'+(x+w/2)+'" y2="'+(y-h/6)+'" stroke="#fff" stroke-width="2"/><line x1="'+(x-w/2)+'" y1="'+(y+h/6)+'" x2="'+(x+w/2)+'" y2="'+(y+h/6)+'" stroke="#fff" stroke-width="2"/>';}
+  else{s+='<line x1="'+(x-w/6)+'" y1="'+(y-h/2)+'" x2="'+(x-w/6)+'" y2="'+(y+h/2)+'" stroke="#fff" stroke-width="2"/><line x1="'+(x+w/6)+'" y1="'+(y-h/2)+'" x2="'+(x+w/6)+'" y2="'+(y+h/2)+'" stroke="#fff" stroke-width="2"/>';}
+  return s+'</g>';}
+function sheet(){
+  var s='<defs><pattern id="g10" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="var(--grid)" stroke-width=".8"/></pattern><pattern id="g100" width="100" height="100" patternUnits="userSpaceOnUse"><rect width="100" height="100" fill="url(#g10)"/><path d="M100 0H0V100" fill="none" stroke="var(--grid-strong)" stroke-width="1.2"/></pattern></defs>';
+  s+='<rect x="-20" width="940" height="420" fill="url(#g100)"/>';
+  s+='<g fill="none" stroke="var(--grid-strong)" stroke-width="1.2" opacity=".8"><circle cx="150" cy="95" r="60"/><path d="M95 40L205 150M205 40L95 150"/><circle cx="450" cy="70" r="45"/><circle cx="450" cy="70" r="8"/><circle cx="760" cy="90" r="50"/><circle cx="760" cy="90" r="25"/><rect x="420" y="330" width="60" height="50"/><path d="M60 330l50 50M110 330l-50 50"/></g>';
+  s+='<line x1="30" y1="384" x2="870" y2="384" stroke="#8a8476" stroke-width="2"/>';
+  [["DEPAN",150],["SAMPING",450],["BELAKANG",750]].forEach(function(l){s+='<text x="'+l[1]+'" y="408" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#5a5448" letter-spacing="2">'+l[0]+'</text>';});
+  return s;}
+function shadow(cx,w){return '<ellipse cx="'+cx+'" cy="384" rx="'+(w||60)+'" ry="7" fill="#000" opacity=".12"/>';}
+
+/* ===== A: kaleng biskuit ===== */
+var A={body:"#6a4c9c",lid:"#8466b8",dark:"#4f3678",face:"#f3e6c8",cap:"#f4f6fa",metal:"#c3cede",glove:"#f08a5d",kardus:"#c99b62",sandal:"#9ccf3b",lamp:"#ffd24d",pen:"#e5533d",tape:"#d8ceb6"};
+function legA(x,yTop,ribbonOn){var s='<line x1="'+x+'" y1="'+yTop+'" x2="'+x+'" y2="'+366+'" stroke="'+O+'" stroke-width="19" stroke-linecap="round"/><line x1="'+x+'" y1="'+yTop+'" x2="'+x+'" y2="366" stroke="'+A.kardus+'" stroke-width="14" stroke-linecap="round"/>';
+  s+='<circle cx="'+x+'" cy="330" r="9" fill="'+A.metal+'"'+st(2.5)+'/>';
+  if(ribbonOn){s+=ribbon(x,355,20,8,false);}
+  s+='<ellipse cx="'+x+'" cy="372" rx="22" ry="8" fill="'+A.sandal+'"'+st(2.5)+'/>';return s;}
+function gloveA(x,y){return '<circle cx="'+x+'" cy="'+y+'" r="11" fill="'+A.glove+'"'+st(2.5)+'/>';}
+function aFront(cx){var s=shadow(cx,70);
+  s+=legA(cx-24,295,false)+legA(cx+24,295,true);
+  s+=spring([cx-55,190],[cx-95,192])+spring([cx-95,192],[cx-128,194])+'<circle cx="'+(cx-95)+'" cy="192" r="8" fill="'+A.metal+'"'+st(2.5)+'/>'+gloveA(cx-138,194);
+  s+=spring([cx+55,190],[cx+95,192])+spring([cx+95,192],[cx+128,194])+'<circle cx="'+(cx+95)+'" cy="192" r="8" fill="'+A.metal+'"'+st(2.5)+'/>'+ribbon(cx+120,194,8,16,true)+gloveA(cx+138,194);
+  s+='<rect x="'+(cx-55)+'" y="148" width="110" height="150" rx="14" fill="'+A.body+'"'+st()+'/>';
+  s+='<ellipse cx="'+cx+'" cy="298" rx="55" ry="9" fill="'+A.dark+'"'+st(2.5)+'/>';
+  s+='<ellipse cx="'+cx+'" cy="148" rx="60" ry="13" transform="rotate(-5 '+cx+' 148)" fill="'+A.lid+'"'+st()+'/>';
+  s+='<polyline points="'+zig([cx+14,136],[cx+20,96],4,4)+'" fill="none" stroke="'+O+'" stroke-width="3"/><rect x="'+(cx+14)+'" y="78" width="12" height="20" rx="5" fill="'+A.pen+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-40)+'" y="166" width="80" height="56" rx="16" fill="'+A.face+'"'+st()+'/>';
+  s+='<rect x="'+(cx-34)+'" y="168" width="22" height="6" rx="2" transform="rotate(-8 '+(cx-23)+' 171)" fill="'+A.tape+'"'+st(1.5)+'/><rect x="'+(cx+8)+'" y="168" width="20" height="6" rx="2" transform="rotate(8 '+(cx+18)+' 171)" fill="'+A.tape+'"'+st(1.5)+'/>';
+  s+='<circle cx="'+(cx-16)+'" cy="191" r="14" fill="'+A.cap+'"'+st(2.5)+' stroke-dasharray="4 2"/><circle cx="'+(cx-16)+'" cy="191" r="6.5" fill="'+O+'"/><circle cx="'+(cx-18.5)+'" cy="188.5" r="2.2" fill="#fff"/>';
+  s+='<circle cx="'+(cx+18)+'" cy="191" r="11" fill="'+A.cap+'"'+st(2.5)+' stroke-dasharray="4 2"/><circle cx="'+(cx+18)+'" cy="191" r="5" fill="'+O+'"/><circle cx="'+(cx+16)+'" cy="189" r="1.8" fill="#fff"/>';
+  s+='<rect x="'+(cx-15)+'" y="206" width="30" height="11" rx="3" fill="'+O+'"/><line x1="'+(cx-11)+'" y1="210" x2="'+(cx+11)+'" y2="210" stroke="'+A.lamp+'" stroke-width="2"/><line x1="'+(cx-11)+'" y1="214" x2="'+(cx+11)+'" y2="214" stroke="'+A.lamp+'" stroke-width="2"/>';
+  s+='<circle cx="'+cx+'" cy="255" r="15" fill="'+A.lamp+'"'+st()+'/><path d="M'+(cx-7)+' 249q3-4 8-4" stroke="#fff" stroke-width="2" fill="none"/>';
+  s+='<rect x="'+(cx+24)+'" y="270" width="20" height="9" transform="rotate(16 '+(cx+34)+' 274)" fill="'+A.tape+'"'+st(1.5)+'/>';
+  return s;}
+function aSide(cx){var s=shadow(cx,50);
+  s+=legA(cx-4,295,false)+legA(cx+6,295,true);
+  s+='<rect x="'+(cx-34)+'" y="148" width="68" height="150" rx="12" fill="'+A.body+'"'+st()+'/>';
+  s+='<ellipse cx="'+cx+'" cy="298" rx="34" ry="8" fill="'+A.dark+'"'+st(2.5)+'/>';
+  s+='<ellipse cx="'+cx+'" cy="148" rx="37" ry="11" transform="rotate(-5 '+cx+' 148)" fill="'+A.lid+'"'+st()+'/>';
+  s+='<polyline points="'+zig([cx+2,136],[cx+6,96],4,4)+'" fill="none" stroke="'+O+'" stroke-width="3"/><rect x="'+cx+'" y="78" width="12" height="20" rx="5" fill="'+A.pen+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx+28)+'" y="166" width="12" height="56" rx="5" fill="'+A.face+'"'+st()+'/>';
+  s+='<ellipse cx="'+(cx+44)+'" cy="191" rx="6" ry="13" fill="'+A.cap+'"'+st(2.5)+'/><circle cx="'+(cx+47)+'" cy="191" r="4" fill="'+O+'"/>';
+  s+='<rect x="'+(cx+38)+'" y="206" width="6" height="11" rx="2" fill="'+O+'"/>';
+  s+='<ellipse cx="'+(cx+36)+'" cy="255" rx="5" ry="14" fill="'+A.lamp+'"'+st(2.5)+'/>';
+  s+=spring([cx,188],[cx+6,232],3)+'<circle cx="'+(cx+6)+'" cy="232" r="8" fill="'+A.metal+'"'+st(2.5)+'/>'+spring([cx+6,232],[cx+18,268],3)+ribbon(cx+15,260,16,8,false)+gloveA(cx+22,276);
+  s+='<circle cx="'+cx+'" cy="188" r="7" fill="'+A.metal+'"'+st(2.5)+'/>';
+  return s;}
+function aBack(cx){var s=shadow(cx,70);
+  s+=legA(cx-24,295,true)+legA(cx+24,295,false);
+  s+=spring([cx-55,190],[cx-95,192])+spring([cx-95,192],[cx-128,194])+'<circle cx="'+(cx-95)+'" cy="192" r="8" fill="'+A.metal+'"'+st(2.5)+'/>'+ribbon(cx-120,194,8,16,true)+gloveA(cx-138,194);
+  s+=spring([cx+55,190],[cx+95,192])+spring([cx+95,192],[cx+128,194])+'<circle cx="'+(cx+95)+'" cy="192" r="8" fill="'+A.metal+'"'+st(2.5)+'/>'+gloveA(cx+138,194);
+  s+='<rect x="'+(cx-55)+'" y="148" width="110" height="150" rx="14" fill="'+A.body+'"'+st()+'/>';
+  s+='<ellipse cx="'+cx+'" cy="298" rx="55" ry="9" fill="'+A.dark+'"'+st(2.5)+'/>';
+  s+='<ellipse cx="'+cx+'" cy="148" rx="60" ry="13" transform="rotate(5 '+cx+' 148)" fill="'+A.lid+'"'+st()+'/>';
+  s+='<polyline points="'+zig([cx-14,136],[cx-20,96],4,4)+'" fill="none" stroke="'+O+'" stroke-width="3"/><rect x="'+(cx-26)+'" y="78" width="12" height="20" rx="5" fill="'+A.pen+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-32)+'" y="190" width="64" height="70" rx="8" fill="'+A.lid+'"'+st()+'/>';
+  [[-24,198],[24,198],[-24,252],[24,252]].forEach(function(p){s+='<circle cx="'+(cx+p[0])+'" cy="'+p[1]+'" r="3" fill="'+O+'"/>';});
+  s+='<rect x="'+(cx-14)+'" y="210" width="28" height="12" rx="2" fill="'+A.tape+'"'+st(1.5)+' transform="rotate(-6 '+cx+' 216)"/>';
+  s+='<text x="'+cx+'" y="244" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="13" fill="#fff">BATERAI</text>';
+  return s;}
+
+/* ===== B: ramping ===== */
+var B={white:"#f7f8fb",teal:"#1aa39a",tealD:"#0f7a73",visor:"#1d2433",eye:"#7dffd0",band:"#ff8a3d",whistle:"#ffd24d"};
+function limbB(x1,y1,x2,y2,w){return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+O+'" stroke-width="'+(w+6)+'" stroke-linecap="round"/><line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+B.white+'" stroke-width="'+w+'" stroke-linecap="round"/>';}
+function jointB(x,y,r){return '<circle cx="'+x+'" cy="'+y+'" r="'+(r||9)+'" fill="'+B.teal+'"'+st(2.5)+'/>';}
+function handB(x,y,dir){return '<path d="M'+x+' '+(y-10)+'q'+(dir*18)+' -2 '+(dir*20)+' 10q'+(-dir*2)+' 12 '+(-dir*20)+' 10z" fill="'+B.white+'"'+st(2.5)+'/>';}
+function bootB(x,y,dir){return '<path d="M'+(x-16)+' '+(y+12)+'q0-16 16-16q'+(16+dir*4)+' 0 18 16z" fill="'+B.teal+'"'+st(2.5)+'/>';}
+function bFront(cx){var s=shadow(cx,60);
+  s+=limbB(cx-20,290,cx-22,355,22)+limbB(cx+20,290,cx+22,355,22)+jointB(cx-21,322)+jointB(cx+21,322)+ribbon(cx+22,345,22,8,false)+bootB(cx-22,358,-1)+bootB(cx+22,358,1);
+  s+=limbB(cx-46,200,cx-120,204,18)+limbB(cx+46,200,cx+120,204,18)+jointB(cx-50,200,11)+jointB(cx+50,200,11)+jointB(cx-86,202,8)+jointB(cx+86,202,8)+ribbon(cx+110,204,8,18,true)+handB(cx-124,204,-1)+handB(cx+124,204,1);
+  s+='<path d="M'+(cx-46)+' 190q0-12 46-12t46 12l-6 92q-40 16-80 0z" fill="'+B.white+'"'+st()+'/>';
+  s+='<ellipse cx="'+cx+'" cy="236" rx="24" ry="30" fill="'+B.teal+'"'+st(2.5)+'/><path d="M'+(cx-6)+' 222l12 0-8 14h10l-16 18 4-14h-8z" fill="'+B.white+'"/>';
+  s+='<path d="M'+(cx-26)+' 186q26 18 52 0" fill="none" stroke="'+B.band+'" stroke-width="3"/><rect x="'+(cx+16)+'" y="190" width="18" height="9" rx="4" fill="'+B.whistle+'"'+st(2)+'/>';
+  s+='<rect x="'+(cx-10)+'" y="168" width="20" height="14" fill="'+B.tealD+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-62)+'" y="80" width="124" height="96" rx="44" fill="'+B.white+'"'+st()+'/>';
+  s+='<rect x="'+(cx-62)+'" y="86" width="124" height="16" rx="6" fill="'+B.band+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-46)+'" y="108" width="92" height="58" rx="24" fill="'+B.visor+'"'+st(2.5)+'/>';
+  s+='<ellipse cx="'+(cx-18)+'" cy="136" rx="9" ry="13" fill="'+B.eye+'"/><ellipse cx="'+(cx+18)+'" cy="136" rx="9" ry="13" fill="'+B.eye+'"/>';
+  s+='<rect x="'+(cx-72)+'" y="112" width="14" height="34" rx="6" fill="'+B.teal+'"'+st(2.5)+'/><rect x="'+(cx+58)+'" y="112" width="14" height="34" rx="6" fill="'+B.teal+'"'+st(2.5)+'/>';
+  s+='<line x1="'+cx+'" y1="80" x2="'+cx+'" y2="62" stroke="'+O+'" stroke-width="3"/><circle cx="'+cx+'" cy="58" r="7" fill="'+B.band+'"'+st(2.5)+'/>';
+  return s;}
+function bSide(cx){var s=shadow(cx,48);
+  s+=limbB(cx-4,290,cx-6,355,22)+limbB(cx+6,290,cx+8,355,22)+jointB(cx+7,322)+ribbon(cx+8,345,22,8,false)+bootB(cx+10,358,1);
+  s+='<path d="M'+(cx-30)+' 192q0-14 30-14t30 14l-4 90q-26 14-52 0z" fill="'+B.white+'"'+st()+'/>';
+  s+='<ellipse cx="'+(cx+24)+'" cy="236" rx="8" ry="28" fill="'+B.teal+'"'+st(2.5)+'/><rect x="'+(cx+24)+'" y="190" width="14" height="9" rx="4" fill="'+B.whistle+'"'+st(2)+'/>';
+  s+='<rect x="'+(cx-8)+'" y="168" width="16" height="14" fill="'+B.tealD+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-52)+'" y="80" width="104" height="96" rx="44" fill="'+B.white+'"'+st()+'/>';
+  s+='<rect x="'+(cx-52)+'" y="86" width="104" height="16" rx="6" fill="'+B.band+'"'+st(2.5)+'/>';
+  s+='<path d="M'+(cx+30)+' 108h14q8 0 8 10v38q0 10-8 10h-14z" fill="'+B.visor+'"'+st(2.5)+'/><ellipse cx="'+(cx+46)+'" cy="136" rx="4" ry="12" fill="'+B.eye+'"/>';
+  s+='<circle cx="'+(cx-6)+'" cy="128" r="20" fill="'+B.teal+'"'+st(2.5)+'/><circle cx="'+(cx-6)+'" cy="128" r="9" fill="'+B.white+'"'+st(2)+'/>';
+  s+='<line x1="'+cx+'" y1="80" x2="'+cx+'" y2="62" stroke="'+O+'" stroke-width="3"/><circle cx="'+cx+'" cy="58" r="7" fill="'+B.band+'"'+st(2.5)+'/>';
+  s+=limbB(cx,200,cx+4,240,18)+jointB(cx,200,11)+jointB(cx+4,240,8)+limbB(cx+4,240,cx+12,272,18)+ribbon(cx+10,264,20,8,false)+'<ellipse cx="'+(cx+14)+'" cy="282" rx="11" ry="13" fill="'+B.white+'"'+st(2.5)+'/>';
+  return s;}
+function bBack(cx){var s=shadow(cx,60);
+  s+=limbB(cx-20,290,cx-22,355,22)+limbB(cx+20,290,cx+22,355,22)+jointB(cx-21,322)+jointB(cx+21,322)+ribbon(cx-22,345,22,8,false)+bootB(cx-22,358,-1)+bootB(cx+22,358,1);
+  s+=limbB(cx-46,200,cx-120,204,18)+limbB(cx+46,200,cx+120,204,18)+jointB(cx-50,200,11)+jointB(cx+50,200,11)+jointB(cx-86,202,8)+jointB(cx+86,202,8)+ribbon(cx-110,204,8,18,true)+handB(cx-124,204,-1)+handB(cx+124,204,1);
+  s+='<path d="M'+(cx-46)+' 190q0-12 46-12t46 12l-6 92q-40 16-80 0z" fill="'+B.white+'"'+st()+'/>';
+  s+='<rect x="'+(cx-24)+'" y="210" width="48" height="52" rx="10" fill="'+B.teal+'"'+st(2.5)+'/><circle cx="'+cx+'" cy="236" r="9" fill="'+B.white+'"'+st(2)+'/>';
+  s+='<rect x="'+(cx-10)+'" y="168" width="20" height="14" fill="'+B.tealD+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-62)+'" y="80" width="124" height="96" rx="44" fill="'+B.white+'"'+st()+'/>';
+  s+='<rect x="'+(cx-62)+'" y="86" width="124" height="16" rx="6" fill="'+B.band+'"'+st(2.5)+'/><path d="M'+(cx-6)+' 100l-8 22M'+(cx+6)+' 100l8 22" stroke="'+B.band+'" stroke-width="6" stroke-linecap="round"/>';
+  s+='<rect x="'+(cx-72)+'" y="112" width="14" height="34" rx="6" fill="'+B.teal+'"'+st(2.5)+'/><rect x="'+(cx+58)+'" y="112" width="14" height="34" rx="6" fill="'+B.teal+'"'+st(2.5)+'/>';
+  s+='<line x1="'+cx+'" y1="80" x2="'+cx+'" y2="62" stroke="'+O+'" stroke-width="3"/><circle cx="'+cx+'" cy="58" r="7" fill="'+B.band+'"'+st(2.5)+'/>';
+  return s;}
+
+/* ===== C: gabungan ===== */
+var C={head:"#7a58b0",headL:"#9677cc",body:"#b49ae0",bodyD:"#8466b8",label:"#f3e6c8",screen:"#1d2433",eye:"#ffd24d",cap:"#f4f6fa",metal:"#c3cede",glove:"#f08a5d",kardus:"#c99b62",sandal:"#9ccf3b",lamp:"#7dd3ff",pen:"#e5533d"};
+function legC(x,rib){var s='<rect x="'+(x-10)+'" y="292" width="20" height="72" rx="10" fill="'+C.kardus+'"'+st()+'/><path d="M'+(x-10)+' 312h20M'+(x-10)+' 340h20" stroke="'+O+'" stroke-width="1.5" opacity=".5"/>';
+  s+='<circle cx="'+x+'" cy="326" r="9" fill="'+C.metal+'"'+st(2.5)+'/>';if(rib){s+=ribbon(x,352,24,8,false);}
+  s+='<ellipse cx="'+x+'" cy="372" rx="22" ry="8" fill="'+C.sandal+'"'+st(2.5)+'/>';return s;}
+function armC(x1,x2,y,rib,ribX){var mid=(x1+x2)/2;var s='<polyline points="'+zig([x1,y],[mid,y],3,5)+'" fill="none" stroke="'+O+'" stroke-width="3.5"/><polyline points="'+zig([mid,y],[x2,y],3,5)+'" fill="none" stroke="'+O+'" stroke-width="3.5"/>';
+  s+='<circle cx="'+x1+'" cy="'+y+'" r="9" fill="'+C.metal+'"'+st(2.5)+'/><circle cx="'+mid+'" cy="'+y+'" r="8" fill="'+C.metal+'"'+st(2.5)+'/>';
+  if(rib){s+=ribbon(ribX,y,8,18,true);}
+  s+='<circle cx="'+x2+'" cy="'+y+'" r="12" fill="'+C.glove+'"'+st(2.5)+'/>';return s;}
+function cFront(cx){var s=shadow(cx,66);
+  s+=legC(cx-22,false)+legC(cx+22,true);
+  s+=armC(cx-48,cx-130,212,false)+armC(cx+48,cx+130,212,true,cx+114);
+  s+='<rect x="'+(cx-48)+'" y="192" width="96" height="104" rx="22" fill="'+C.body+'"'+st()+'/>';
+  s+='<rect x="'+(cx-48)+'" y="222" width="96" height="30" fill="'+C.label+'"'+st(2.5)+'/><circle cx="'+cx+'" cy="237" r="11" fill="'+C.lamp+'"'+st(2.5)+'/>';
+  s+='<ellipse cx="'+cx+'" cy="192" rx="48" ry="9" fill="'+C.bodyD+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-64)+'" y="86" width="128" height="104" rx="40" fill="'+C.head+'"'+st()+'/>';
+  s+='<ellipse cx="'+cx+'" cy="90" rx="62" ry="12" fill="'+C.headL+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-44)+'" y="108" width="88" height="62" rx="16" fill="'+C.screen+'"'+st(2.5)+'/>';
+  s+='<path d="M'+(cx-28)+' 140q10-14 20 0M'+(cx+8)+' 140q10-14 20 0" fill="none" stroke="'+C.eye+'" stroke-width="6" stroke-linecap="round"/><path d="M'+(cx-8)+' 154q8 6 16 0" fill="none" stroke="'+C.eye+'" stroke-width="3" stroke-linecap="round"/>';
+  s+='<circle cx="'+(cx-70)+'" cy="138" r="12" fill="'+C.cap+'"'+st(2.5)+' stroke-dasharray="4 2"/><circle cx="'+(cx+70)+'" cy="138" r="12" fill="'+C.cap+'"'+st(2.5)+' stroke-dasharray="4 2"/>';
+  s+='<polyline points="'+zig([cx+16,80],[cx+22,48],4,4)+'" fill="none" stroke="'+O+'" stroke-width="3"/><rect x="'+(cx+16)+'" y="32" width="12" height="18" rx="5" fill="'+C.pen+'"'+st(2.5)+'/>';
+  return s;}
+function cSide(cx){var s=shadow(cx,46);
+  s+=legC(cx-4,false)+legC(cx+6,true);
+  s+='<rect x="'+(cx-34)+'" y="192" width="68" height="104" rx="20" fill="'+C.body+'"'+st()+'/><rect x="'+(cx-34)+'" y="222" width="68" height="30" fill="'+C.label+'"'+st(2.5)+'/><ellipse cx="'+(cx+34)+'" cy="237" rx="5" ry="11" fill="'+C.lamp+'"'+st(2)+'/>';
+  s+='<rect x="'+(cx-46)+'" y="86" width="92" height="104" rx="34" fill="'+C.head+'"'+st()+'/><ellipse cx="'+cx+'" cy="90" rx="44" ry="10" fill="'+C.headL+'"'+st(2.5)+'/>';
+  s+='<path d="M'+(cx+38)+' 108h6q6 0 6 8v46q0 8-6 8h-6z" fill="'+C.screen+'"'+st(2.5)+'/><path d="M'+(cx+42)+' 140q4-8 6 0" fill="none" stroke="'+C.eye+'" stroke-width="5" stroke-linecap="round"/>';
+  s+='<circle cx="'+(cx-4)+'" cy="138" r="15" fill="'+C.cap+'"'+st(2.5)+' stroke-dasharray="4 2"/><circle cx="'+(cx-4)+'" cy="138" r="5" fill="'+C.metal+'"'+st(1.5)+'/>';
+  s+='<polyline points="'+zig([cx+2,80],[cx+6,48],4,4)+'" fill="none" stroke="'+O+'" stroke-width="3"/><rect x="'+cx+'" y="32" width="12" height="18" rx="5" fill="'+C.pen+'"'+st(2.5)+'/>';
+  s+='<polyline points="'+zig([cx,210],[cx+6,246],3,5)+'" fill="none" stroke="'+O+'" stroke-width="3.5"/><polyline points="'+zig([cx+6,246],[cx+14,278],3,5)+'" fill="none" stroke="'+O+'" stroke-width="3.5"/>';
+  s+='<circle cx="'+cx+'" cy="210" r="9" fill="'+C.metal+'"'+st(2.5)+'/><circle cx="'+(cx+6)+'" cy="246" r="8" fill="'+C.metal+'"'+st(2.5)+'/>'+ribbon(cx+12,270,18,8,false)+'<circle cx="'+(cx+16)+'" cy="286" r="12" fill="'+C.glove+'"'+st(2.5)+'/>';
+  return s;}
+function cBack(cx){var s=shadow(cx,66);
+  s+=legC(cx-22,true)+legC(cx+22,false);
+  s+=armC(cx-48,cx-130,212,true,cx-114)+armC(cx+48,cx+130,212,false);
+  s+='<rect x="'+(cx-48)+'" y="192" width="96" height="104" rx="22" fill="'+C.body+'"'+st()+'/><rect x="'+(cx-48)+'" y="222" width="96" height="30" fill="'+C.label+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-20)+'" y="258" width="40" height="28" rx="6" fill="'+C.bodyD+'"'+st(2.5)+'/><text x="'+cx+'" y="277" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="10" fill="#fff">BATERAI</text>';
+  s+='<ellipse cx="'+cx+'" cy="192" rx="48" ry="9" fill="'+C.bodyD+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-64)+'" y="86" width="128" height="104" rx="40" fill="'+C.head+'"'+st()+'/><ellipse cx="'+cx+'" cy="90" rx="62" ry="12" fill="'+C.headL+'"'+st(2.5)+'/>';
+  s+='<rect x="'+(cx-30)+'" y="118" width="60" height="16" rx="3" fill="'+C.label+'"'+st(2)+'/><text x="'+cx+'" y="130" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="10" fill="#5a3e2b">BISKUIT</text>';
+  s+='<circle cx="'+(cx-70)+'" cy="138" r="12" fill="'+C.cap+'"'+st(2.5)+' stroke-dasharray="4 2"/><circle cx="'+(cx+70)+'" cy="138" r="12" fill="'+C.cap+'"'+st(2.5)+' stroke-dasharray="4 2"/>';
+  s+='<polyline points="'+zig([cx-16,80],[cx-22,48],4,4)+'" fill="none" stroke="'+O+'" stroke-width="3"/><rect x="'+(cx-28)+'" y="32" width="12" height="18" rx="5" fill="'+C.pen+'"'+st(2.5)+'/>';
+  return s;}
+
+document.getElementById("sheet-a").innerHTML=sheet()+aFront(150)+aSide(450)+aBack(750);
+document.getElementById("sheet-b").innerHTML=sheet()+bFront(150)+bSide(450)+bBack(750);
+document.getElementById("sheet-c").innerHTML=sheet()+cFront(150)+cSide(450)+cBack(750);
+})();
+</script>

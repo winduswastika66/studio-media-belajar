@@ -712,6 +712,7 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 | — | Layar P2-S10 (tiru melompat di tempat) | **Tanpa klip video**: animasi Movira (ANI-21) lalu guru memperagakan langsung di kelas |
 | — | Versi rekaman video | **Lengkap: 45 klip, ±4 jam dalam 2 sesi** (pemilik: tidak terburu-buru, utamakan kualitas) |
 | — | Suara | **Movira**: ElevenLabs "Tio" (laki-laki) + **efek robot R2 (sedang)** diproses ffmpeg; **Narator**: ElevenLabs "Mawar" (perempuan). Suara siswa/siswi (teman sekelas virtual): belum diputuskan. Catatan: R2 dipilih (28-11-2026) menggantikan R3; cek kejelasan kata saat uji coba dengan siswa kelas 1 |
+| — | **Nama tokoh (28-11-2026)** | Tokoh "Lumo" **diganti menjadi Movira** (nama lengkap; makna: MOVement + Intelligence + RAga), **panggilan "Movir"**; tokoh **laki-laki**. "Pulau Gerak" tetap. Teks yang diucapkan/dibaca siswa memakai "Movir"; deskripsi dan dokumen perencanaan memakai "Movira". ID baris dan kode ANI-xx tidak diubah. Nama aplikasi belum diputuskan (tetap nama sementara). Naskah: `03-materi/2026-11-28_naskah-narasi-movira-p1-p2_v2.md` |
 | 3, 7, 8, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
 
 ---

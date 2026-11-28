@@ -1,7 +1,7 @@
 # Contoh Suara Movira & Narator (uji pilih suara)
 
 - **Status:** contoh untuk dipilih pemilik
-- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026.
+- **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026. **Nama file contoh tetap bernama lama `lumo-*.mp3`** (tidak diganti); isinya adalah suara tokoh Movira. Kalimat contoh di tabel tidak menyebut nama tokoh, jadi audio tetap bisa dipakai untuk memilih suara.
 - **Tanggal:** 27 November 2026
 - **Dibuat dengan:** ElevenLabs (model eleven_v4) — **suara dibuat dengan AI**
 - **Kredit terpakai:** ±584 kredit (3 suara Movira × 2 take × ±81 + 1 suara narator × 2 take × ±49)

@@ -35,7 +35,7 @@
 **Catatan teknis:**
 - `[slowly]` tidak bisa diatur angkanya di v4; bila hasil masih terlalu cepat, atur *speed* di pengaturan suara **[perlu verifikasi di akun ElevenLabs]**.
 - Tag jeda menambah durasi ±0,4 dtk (`[short pause]`) dan ±0,9 dtk (`[pause]`); perkiraan baru ada di kolom Catatan. Ucapan terpanjang menjadi ±10,7 dtk (masih di bawah batas 15 dtk).
-- Panjang teks kirim lebih banyak dari teks asli karena tag. Apakah tag ikut dihitung kredit **[perlu verifikasi di akun ElevenLabs]**; hitungan di bagian E memuat keduanya.
+- Panjang teks kirim lebih banyak dari teks asli karena tag. Menurut uji arahan 28-11-2026 (`05-video-audio/contoh-suara/uji-arahan/README.md`), **tag ikut dihitung** sebagai karakter; jadi angka "dengan tag" di bagian E yang dipakai untuk memperkirakan kredit.
 - Pengucapan kata sulit tetap mengikuti kamus cara baca di naskah v2 (bagian A.2).
 - **Pelafalan nama (baru):** "Movir" dibaca **MO-vir** (o seperti "toko", i seperti "ikan"); "Movira" dibaca **mo-VI-ra**. Teks kirim tidak diberi ejaan khusus (aturan: tidak mengubah kata). Bila hasil dengar keliru (mis. dibaca gaya Inggris "MOO-ver"), tambahkan aturan *alias* di *pronunciation dictionary* ElevenLabs: `Movir → Mo-vir`, `Movira → Mo-vi-ra` **[perlu verifikasi hasil dengar]**. Nama muncul di 4 baris yang di-generate: P1-S02-L02 [BARU], P1-S10-L04, P1-S18-L01, P1-S18-L04 — sertakan P1-S02-L02 saat uji suara.
 
