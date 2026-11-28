@@ -3,7 +3,7 @@
 - **Sasaran:** Siswa SD Fase A, kelas 1 dan kelas 2 (usia 6–8 tahun, belum lancar membaca), 24–30 siswa per kelas. Dipakai di Mode Kelas (TV layar sentuh), sesi materi 35 menit.
 - **Tahap:** 3. Pengembangan materi (ADDIE)
 - **Versi:** v2 (v1 disetujui 27-11-2026, diarsipkan di `99-arsip/2026-11-27_naskah-narasi-lumo-p1-p2_v1.md`)
-- **Status:** menunggu approval (hanya perubahan nama tokoh + 1 baris [BARU]; isi lain sama dengan v1 yang disetujui)
+- **Status:** disetujui (28 November 2026; baris [BARU] P1-S02-L02 disetujui pemilik) (hanya perubahan nama tokoh + 1 baris [BARU]; isi lain sama dengan v1 yang disetujui)
 - **Tanggal:** 28 November 2026
 - **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026. Aturan: kalimat yang diucapkan/dibaca siswa memakai **"Movir"**; deskripsi, label pembicara, dan catatan memakai **"Movira"**. Movira adalah tokoh laki-laki. ID baris (mis. `-L02`) tidak diubah; huruf **L** kini berarti baris Movira.
 - **Dasar:** `02-desain/2026-11-27_desain-instruksional-lokomotor-fase-a_v1.md` (disetujui; bagian 4, 8, 9, 13)

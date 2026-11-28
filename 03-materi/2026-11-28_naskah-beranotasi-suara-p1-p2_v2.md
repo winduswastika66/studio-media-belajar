@@ -3,7 +3,7 @@
 - **Sasaran:** Produser audio (ElevenLabs `eleven_v4`) untuk narasi Mode Kelas; pendengar akhir siswa SD Fase A kelas 1–2 (usia 6–8 tahun, belum lancar membaca).
 - **Tahap:** 3. Pengembangan materi → bahan untuk tahap 5 (Video & audio)
 - **Versi:** v2 (v1 diarsipkan di `99-arsip/2026-11-28_naskah-beranotasi-suara-p1-p2_v1.md`)
-- **Status:** menunggu approval
+- **Status:** disetujui (28 November 2026; baris [BARU] P1-S02-L02 disetujui pemilik)
 - **Catatan:** Nama tokoh diganti dari Lumo menjadi Movira (panggilan Movir), 28-11-2026. Teks yang diucapkan memakai "Movir"; label dan catatan memakai "Movira" (tokoh laki-laki). Baris P1-S02-L02 diganti sesuai usulan [BARU] di naskah v2.
 - **Tanggal:** 28 November 2026
 - **Dasar:** naskah `03-materi/2026-11-28_naskah-narasi-movira-p1-p2_v2.md` (v2: nama Movira + 1 baris [BARU]; menunggu approval); `05-video-audio/panduan-arahan-suara.md` Bagian A–C; skill `arahan-suara`

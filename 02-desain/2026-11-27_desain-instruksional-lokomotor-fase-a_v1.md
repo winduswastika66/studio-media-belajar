@@ -714,7 +714,9 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 | — | Suara | **Movira**: ElevenLabs "Tio" (laki-laki) + **efek robot R2 (sedang)** diproses ffmpeg; **Narator**: ElevenLabs "Mawar" (perempuan). Suara siswa/siswi (teman sekelas virtual): belum diputuskan. Catatan: R2 dipilih (28-11-2026) menggantikan R3; cek kejelasan kata saat uji coba dengan siswa kelas 1 |
 | — | **Nama tokoh (28-11-2026)** | Tokoh "Lumo" **diganti menjadi Movira** (nama lengkap; makna: MOVement + Intelligence + RAga), **panggilan "Movir"**; tokoh **laki-laki**. "Pulau Gerak" tetap. Teks yang diucapkan/dibaca siswa memakai "Movir"; deskripsi dan dokumen perencanaan memakai "Movira". ID baris dan kode ANI-xx tidak diubah. Nama aplikasi belum diputuskan (tetap nama sementara). Naskah: `03-materi/2026-11-28_naskah-narasi-movira-p1-p2_v2.md` |
 | — | Wujud Movira (28-11-2026) | **Konsep B "Movir Ramping", warna B1 "Oranye Semangat"**: robot putih ramping, aksen oranye terang (#ff7a1a), ikat kepala kuning (#ffc928), kepala helm dengan layar biru tua dan mata biru muda menyala, peluit di dada, sendi bulat oranye, sepatu oranye; pita merah bergaris putih di pergelangan tangan & kaki kiri. Menggantikan desain kaleng biskuit. Referensi: 04-visual/konsep-movir/konsep-movir.html |
-| 3, 7, 8, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
+| — | Kalimat perkenalan & uji suara (28-11-2026) | P1-S02-L02 "Namaku Movira. Panggil aku Movir! Aku robot kecil dari Pulau Gerak." **disetujui**. Hasil uji 4 kalimat beranotasi (Tio + R2, Mawar) dinilai **sudah pas**. |
+| 8 | Nama aplikasi | Tetap nama sementara **"PJOK Gerak Ceria"**; bisa diganti kapan saja (nama disimpan di satu tempat konfigurasi aplikasi). |
+| 3, 7, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
 
 ---
 

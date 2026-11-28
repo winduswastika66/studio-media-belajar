@@ -3,7 +3,6 @@
 const fs = require("fs");
 const path = require("path");
 const L = require("./lib");
-const { movira } = require("./movira");
 const K = require("./kartu");
 const I = require("./ikon");
 
@@ -16,36 +15,45 @@ function write(rel, content) {
   written.push(rel);
 }
 
-/* ---------- Movira ---------- */
-const MOVIRA_VB = "-30 -10 260 260";
+/* ---------- Movira (konsep B1 "Movir Ramping", Oranye Semangat) ---------- */
+const MV = require("./movira");
+const MOVIRA_VB = "-10 20 320 370";
+const RIG_NOTE = "Rig Movira gaya A, konsep B1 Movir Ramping (Oranye Semangat). kiri/kanan = sisi tubuh Movira sendiri; sisi KIRI Movira tampak di kanan penonton (tampak depan), menghadap penonton saat bergerak kiri→kanan, dan memakai pita merah bergaris putih. " +
+  "Putar setiap lapisan pada data-pivot (koordinat viewBox, posisi istirahat). Hierarki: lengan-atas > lengan-bawah > tangan; paha > betis > sepatu; kepala > antena, visor > mata. Titik pivot: ";
+function pivText(pivots) { return pivots.map((p) => `${p[0]} = (${L.f(p[1][0])}, ${L.f(p[1][1])}) ${p[2]}`).join("; "); }
 function moviraFile(name, file, title, desc) {
-  const { body, pivots } = movira(name);
-  const pv = pivots.map((p) => `${p[0]} = (${L.f(p[1][0])}, ${L.f(p[1][1])}) ${p[2]}`).join("; ");
-  write("movira/" + file, L.svgFile({
-    id: file.replace(".svg", ""), vb: MOVIRA_VB, w: 520, h: 520, title, desc,
-    comment: "Rig Movira gaya A. kiri/kanan = sisi tubuh Movira sendiri; sisi KIRI Movira tampak di kanan penonton dan memakai pita. " +
-      "Putar setiap lapisan pada data-pivot (koordinat viewBox, posisi istirahat). Hierarki: lengan-atas > lengan-bawah > tangan; kaki-atas > kaki-bawah > sandal. " +
-      "Titik pivot: " + pv,
-    body,
-  }));
+  const { body, pivots } = MV.movira(name);
+  write("movira/" + file, L.svgFile({ id: file.replace(".svg", ""), vb: MOVIRA_VB, w: 480, h: 555, title, desc, comment: RIG_NOTE + pivText(pivots), body }));
 }
-moviraFile("netral", "movira-rig.svg", "Movira, robot kecil dari kaleng biskuit ungu, berdiri tegak dengan pose netral.",
-  "Rig berlapis Movira gaya A (kartun vektor datar) tampak depan: badan kaleng biskuit ungu, tutup kaleng, wajah krem, mata tutup botol besar dan kecil, mulut kisi speaker, lampu dada tutup toples, antena per bertutup pulpen, lengan per bersiku, kaki gulungan kardus berlutut, telapak sandal jepit hijau limau, gelang lakban merah bergaris putih di pergelangan tangan dan kaki sisi yang sama.");
+const BASE = "robot ramping putih dengan kepala bulat, ikat kepala kuning, layar visor biru tua dengan mata biru muda menyala, penutup telinga dan sendi oranye, lambang petir oranye di dada, peluit kuning pucat berkalung tali kuning, sepatu oranye, dan pita merah bergaris putih di pergelangan tangan dan kaki kiri";
+moviraFile("netral", "movira-rig.svg", "Movira, robot ramping putih-oranye berikat kepala kuning, berdiri tegak dengan pose netral.",
+  `Rig berlapis Movira gaya A (kartun vektor datar), tampak depan: ${BASE}.`);
 const EXPRS = [
-  ["senang", "Movira tersenyum dan melambai, lampu dada kuning."],
-  ["penasaran", "Movira penasaran: satu alis terangkat, mata melirik ke atas, mulut bulat kecil, tangan menunjuk, lampu dada biru muda."],
-  ["bingung-ramah", "Movira bingung tapi ramah: alis miring, mulut miring, menggaruk kepala, lampu dada biru muda."],
-  ["kaget-oleng", "Movira kaget dan oleng: badan miring, mata membulat kecil, mulut bulat, lengan terangkat, lampu dada merah muda."],
-  ["bangga", "Movira bangga: mata tersenyum terpejam, tangan di pinggang, lampu dada merah muda bersinar."],
-  ["sedih-kecil", "Movira sedikit sedih: alis turun di tengah, mulut kecil melengkung, antena menunduk, lampu dada redup."],
-  ["semangat", "Movira bersemangat: kedua lengan terangkat, mulut terbuka lebar, lampu dada kuning bersinar, kilau bintang di sekitarnya."],
-  ["berpikir", "Movira berpikir: tangan di dagu, mata melirik ke atas, tiga gelembung pikiran, lampu dada biru muda."],
+  ["senang", "Movira senang: mata melengkung tersenyum di layar, satu tangan melambai."],
+  ["penasaran", "Movira penasaran: satu mata membesar, mata lain melirik ke atas, kepala sedikit miring, tangan menunjuk."],
+  ["bingung-ramah", "Movira bingung tapi ramah: satu mata garis miring, satu mata bergelombang, kepala miring, menggaruk kepala."],
+  ["kaget-oleng", "Movira kaget dan oleng: kedua mata berbentuk huruf O, badan miring, kedua lengan terangkat."],
+  ["bangga", "Movira bangga: mata berbentuk tanda caping ke atas, tangan di pinggang, lambang petir di dada bersinar."],
+  ["sedih-kecil", "Movira sedikit sedih: mata layu miring ke tengah, antena menunduk, lengan lurus ke bawah."],
+  ["semangat", "Movira bersemangat: mata berbentuk bintang, kedua lengan terangkat, lambang dada bersinar, kilau di sekitarnya."],
+  ["berpikir", "Movira berpikir: satu mata garis datar, satu mata melirik ke atas, tangan di dagu, tiga gelembung pikiran."],
 ];
-for (const [n, alt] of EXPRS) moviraFile(n, `movira-ekspresi-${n}.svg`, alt, `Ekspresi Movira "${n}" dibuat dari rig yang sama (lapisan dan id identik dengan movira-rig.svg). Emosi terbaca dari wajah dan pose, lampu dada hanya tambahan.`);
+for (const [n, alt] of EXPRS) moviraFile(n, `movira-ekspresi-${n}.svg`, alt, `Ekspresi Movira "${n}" dari rig yang sama (lapisan dan id identik dengan movira-rig.svg). Ekspresi dibaca dari BENTUK MATA di layar visor dan pose tubuh, bukan dari warna.`);
 moviraFile("ups-lengan-kaku", "movira-pose-ups-lengan-kaku.svg", "Movira jalan di tempat dengan kedua lengan lurus kaku di samping badan (contoh gerak keliru).",
   "Pose kunci UPS untuk ANI-08 (jalan di tempat, lengan kaku) dan acuan ANI-13a (berlari lengan lurus kaku). Kaki berpita terangkat, lengan lurus tanpa tekukan siku, garis tanda kaku di samping lengan. Selalu diikuti versi benar.");
-moviraFile("ups-mendarat-oleng", "movira-pose-ups-mendarat-oleng.svg", "Movira mendarat dengan satu kaki lalu oleng, lengan terangkat, wajah kaget lucu (contoh gerak keliru).",
+moviraFile("ups-mendarat-oleng", "movira-pose-ups-mendarat-oleng.svg", "Movira mendarat dengan satu kaki lalu oleng, lengan terangkat, mata kaget berbentuk O (contoh gerak keliru).",
   "Pose kunci UPS untuk ANI-21 (melompat kecil, mendarat satu kaki lalu oleng). Badan miring, kaki berpita terangkat ke samping, garis oleng di dekat kaki tumpu. Selalu diikuti versi benar (mendarat dua kaki, lutut menekuk).");
+{
+  const { body, pivots } = MV.moviraSamping();
+  write("movira/movira-samping.svg", L.svgFile({ id: "movira-samping", vb: "60 20 200 370", w: 300, h: 555,
+    title: "Movira tampak samping menghadap kanan, sisi kiri berpita menghadap penonton.",
+    desc: `Rig berlapis tampak samping untuk animasi berjalan/berlari dari kiri ke kanan layar: ${BASE}. Lengan dan kaki kanan (jauh) diberi warna lebih gelap dan digambar di belakang badan.`,
+    comment: RIG_NOTE + "Tampak samping: -kiri = sisi dekat penonton, -kanan = sisi jauh. " + pivText(pivots), body }));
+}
+write("movira/movira-turnaround.svg", L.svgFile({ id: "movira-turnaround", w: 900, h: 430,
+  title: "Lembar putar Movira: tampak depan, samping, dan belakang.",
+  desc: `Turnaround Movira konsep B1 Oranye Semangat: ${BASE}. Dari belakang terlihat panel baterai oranye berlambang petir dan simpul ikat kepala; pita tampak di sisi kiri penonton karena itu sisi kiri Movira.`,
+  body: MV.turnaround() }));
 
 /* ---------- Kartu langkah & jejak ---------- */
 for (const k of K.KARTU) write(`kartu-langkah/${k.kode}.svg`, K.kartuLangkah(k));
