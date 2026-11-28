@@ -304,14 +304,14 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:6px}
   </div>
 
   <section class="panel" aria-labelledby="h-movira">
-    <div class="sumhead"><h2 id="h-movira">Movira, sketsa karakter</h2><p class="small">Rancangan orisinal sesuai lembar karakter 05-video-audio (bagian 3). Arah awal, belum dikunci.</p></div>
+    <div class="sumhead"><h2 id="h-movira">Movira, sketsa karakter</h2><p class="small">Wujud final konsep B1 "Movir Ramping", warna Oranye Semangat (keputusan pemilik 28-11-2026). Rancangan orisinal; ciri khas: ikat kepala, peluit, lambang petir di dada.</p></div>
     <div class="movira-grid">
       <figure class="movira-anat" style="margin:0">
-        <svg id="movira-anat" viewBox="0 0 480 250" role="img" aria-label="Sketsa anatomi Movira: robot dari kaleng biskuit bulat berwarna ungu terung dengan tutup kaleng miring sebagai dahi, wajah krem, dua mata dari tutup botol berbeda ukuran, mulut kisi pengeras suara, antena per dengan tutup pulpen merah, lampu dada dari tutup toples, lengan per dengan siku bulat dan sarung tangan karet tiga jari, kaki gulungan kardus dengan lutut bulat dan telapak sandal jepit hijau limau, serta gelang lakban merah bergaris putih di satu pergelangan tangan dan satu pergelangan kaki pada sisi yang sama."></svg>
+        <svg id="movira-anat" viewBox="0 0 480 250" role="img" aria-label="Lembar anatomi Movira (konsep B1 Movir Ramping, Oranye Semangat): robot ramping berbadan putih dengan kepala bulat, ikat kepala kuning, antena berujung bola kuning, layar visor biru tua dengan dua mata biru muda menyala yang berubah bentuk sesuai ekspresi, penutup telinga oranye, sendi bahu, siku, dan lutut oranye, lambang petir oranye di dada, peluit kuning pucat berkalung tali kuning, tangan bulat putih, sepatu oranye, serta pita merah bergaris putih di pergelangan tangan dan kaki kiri Movira (tampak di kanan penonton)."></svg>
       </figure>
       <div style="display:grid;gap:10px;min-width:0">
         <div class="expr" id="movira-expr"></div>
-        <p class="small">Lampu dada hanya tambahan; emosi selalu dibaca dari wajah dan pose (ramah buta warna). Siku dan lutut sengaja besar agar "lengan menekuk" vs "lengan kaku" dan "mendarat lutut menekuk" terbaca di TV dari 5–8 m. Mata kiri (dilihat penonton) dibuat lebih besar.</p>
+        <p class="small">Emosi dibaca dari bentuk mata di layar visor (lengkung, O, garis miring, bintang) ditambah pose tubuh, bukan dari warna (ramah buta warna). Sendi bahu, siku, dan lutut oranye sengaja besar agar "lengan menekuk" vs "lengan kaku" dan "mendarat lutut menekuk" terbaca di TV dari 5–8 m. Pita merah bergaris putih selalu di tangan dan kaki kiri Movira.</p>
       </div>
     </div>
   </section>
@@ -421,7 +421,7 @@ function movira(parent,x,y,sc,expr,pose,opt){
     var line=pose==="kaku"?[[sh[0],sh[1]],h]:[[sh[0],sh[1]],e,h];
     S("polyline",{points:pts(line)},g,"mv-arm-o");S("polyline",{points:pts(line)},g,"mv-arm");
     if(pose!=="kaku"){S("circle",{cx:e[0],cy:e[1],r:3},g,"mv-acc");}
-    if(i===1){var ang=Math.atan2(h[1]-e[1],h[0]-e[0])*180/Math.PI;ribbon(g,e[0]+(h[0]-e[0])*0.7,e[1]+(h[1]-e[1])*0.7,3.4,9,ang+90);}
+    if(i===1){var ang=Math.atan2(h[1]-e[1],h[0]-e[0])*180/Math.PI;ribbon(g,e[0]+(h[0]-e[0])*0.7,e[1]+(h[1]-e[1])*0.7,3.4,9,ang);}
     if(pose==="jempol"&&i===1){S("ellipse",{cx:h[0],cy:h[1]-5,rx:1.8,ry:3.4},g,"mv-white");}
     S("circle",{cx:h[0],cy:h[1],r:4.3},g,"mv-white");
     S("circle",{cx:sh[0],cy:sh[1],r:4.1},g,"mv-acc");
@@ -838,20 +838,23 @@ window.addEventListener("hashchange",function(){show(location.hash.slice(1));});
   movira(an,ox,oy,sc,"senang","diri");
   function P2(q){return [ox+q[0]*sc,oy+q[1]*sc];}
   var callouts=[
-    ["Antena per + tutup pulpen",[12,-112],"r",20],
-    ["Mata tutup botol (beda ukuran)",[10,-69],"r",62],
-    ["Mulut kisi speaker",[5,-57],"r",96],
-    ["Lampu dada tutup toples",[6,-41],"r",128],
-    ["Gelang lakban merah bergaris",[34,-41],"r",160],
-    ["(sisi yang sama: tangan & kaki)",null,"r",171],
-    ["Sendi lutut bulat",[13,-17],"r",200],
-    ["Telapak sandal jepit",[16,-3],"r",232],
-    ["Tutup kaleng miring (dahi)",[-22,-89],"l",22],
-    ["Kaleng biskuit ungu terung",[-26,-50],"l",72],
-    ["Lengan per + siku tutup botol",[-38,-50],"l",120],
-    ["Sarung tangan karet 3 jari",[-40,-36],"l",162],
-    ["Kaki gulungan kardus",[-12,-24],"l",204]
+    ["Antena berujung bola kuning",[0,-116],"r",20],
+    ["Ikat kepala kuning",[20,-103],"r",50],
+    ["Visor biru tua",[14,-90],"r",80],
+    ["Mata menyala (bentuk = ekspresi)",[6.7,-87],"r",104],
+    ["Peluit + tali kuning",[9.5,-65],"r",134],
+    ["Pita merah bergaris putih",[28,-39],"r",164],
+    ["(tangan & kaki kiri Movira)",null,"r",175],
+    ["Sendi lutut oranye",[7,-17],"r",204],
+    ["Sepatu oranye",[9,-2],"r",232],
+    ["Kepala bulat putih",[-18,-104],"l",22],
+    ["Penutup telinga oranye",[-24.2,-90],"l",56],
+    ["Sendi bahu & siku oranye",[-18.6,-63],"l",96],
+    ["Lambang petir di dada",[-6,-50],"l",134],
+    ["Tangan bulat putih",[-28.6,-35],"l",170],
+    ["Badan & kaki ramping putih",[-7.4,-24],"l",204]
   ];
+
   callouts.forEach(function(c){
     var tx=c[2]==="r"?472:8,anchor=c[2]==="r"?"end":"start";
     if(c[1]){var p=P2(c[1]);var lx=c[2]==="r"?Math.max(p[0]+12,330):Math.min(p[0]-12,150);
@@ -859,14 +862,14 @@ window.addEventListener("hashchange",function(){show(location.hash.slice(1));});
     T(an,tx,c[3]-6,c[0],c[1]?"an-text":"an-sub",10,anchor);
   });
   var ex=document.getElementById("movira-expr");
-  [["Senang","senang","lambai","Menyapa, \"Hebat!\". Lampu kuning."],
-   ["Penasaran","penasaran","dagu","Bertanya, Ingat-ingat. Lampu biru muda."],
-   ["Bingung ramah","bingung","garuk","\"Hampir! Lihat lagi, ya.\" Lampu biru muda."],
-   ["Kaget / oleng","kaget","angkat","Saat UPS: mendarat satu kaki. Lampu merah muda."]
+  [["Senang","senang","lambai","Menyapa, \"Hebat!\". Mata melengkung tersenyum."],
+   ["Penasaran","penasaran","dagu","Bertanya, Ingat-ingat. Satu mata besar, satu melirik ke atas."],
+   ["Bingung ramah","bingung","garuk","\"Hampir! Lihat lagi, ya.\" Mata garis miring + gelombang."],
+   ["Kaget / oleng","kaget","angkat","Saat UPS: mendarat satu kaki. Mata bulat O O."]
   ].forEach(function(e){
     var f=H("figure",null,null,ex);
-    var s=S("svg",{viewBox:"-62 -126 124 136",role:"img"});s.setAttribute("aria-label","Movira ekspresi "+e[0].toLowerCase()+": "+e[3]);
-    S("rect",{x:-62,y:-126,width:124,height:136,rx:6},s,"sk-screen");
+    var s=S("svg",{viewBox:"-62 -130 124 140",role:"img"});s.setAttribute("aria-label","Movira ekspresi "+e[0].toLowerCase()+": "+e[3]);
+    S("rect",{x:-62,y:-130,width:124,height:140,rx:6},s,"sk-screen");
     movira(s,0,4,0.98,e[1],e[2],e[1]==="kaget"?{tilt:12,legs:"satu"}:{});
     f.appendChild(s);H("b",null,e[0],f);H("span",null,e[3],f);
   });
