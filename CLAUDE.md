@@ -27,6 +27,9 @@ Jangan pernah: menerbitkan/memposting konten, menghabiskan kredit (ElevenLabs, C
 
 Claude utama berperan sebagai **manajer proyek**: memecah permintaan, memanggil agent yang tepat, merangkum hasil, dan meminta approval.
 
+## Pengingat
+- Baca `00-ide/daftar-pengembangan-lanjutan.md` di awal sesi dan **ingatkan pemilik** tentang butir yang waktunya sudah tiba. Setiap keputusan "nanti/disusul" dicatat di file itu.
+
 ## Konvensi file
 - Nama file: `YYYY-MM-DD_topik-singkat_versi.md` (contoh `2026-11-27_fotosintesis_v1.md`).
 - Versi lama dipindah ke `99-arsip/`, jangan dihapus.
