@@ -33,11 +33,44 @@ async function lanjut(page) { await page.click('.bilah-guru button.utama'); awai
 async function ke(page, n) { // pindah ke layar n (1-based)
   await page.evaluate(n => Kelas.pindah(n - 1), n); await tunggu(400);
 }
+/* log audio: setiap play() pada <audio> dicatat (narasi & efek bunyi), sfx lewat window.__logSfx */
+const PANTAU_AUDIO = () => {
+  window.__logAudio = []; window.__logSfx = [];
+  const asli = HTMLMediaElement.prototype.play;
+  HTMLMediaElement.prototype.play = function () {
+    try { window.__logAudio.push(decodeURIComponent((this.currentSrc || this.src || '').split('/').pop())); } catch (e) { /* */ }
+    return asli.apply(this, arguments);
+  };
+};
+async function kosongkanLog(page) { await page.evaluate(() => { window.__logAudio.length = 0; window.__logSfx.length = 0; }); }
+async function ambilLog(page) { return page.evaluate(() => ({ audio: window.__logAudio.slice(), sfx: window.__logSfx.slice() })); }
+async function tungguLog(page, fn, ms = 8000) {
+  const t0 = Date.now();
+  while (Date.now() - t0 < ms) { const l = await ambilLog(page); if (fn(l)) return l; await tunggu(200); }
+  return ambilLog(page);
+}
+async function kunciButir(page, game, i) {
+  return page.evaluate(([g, i]) => { const k = Store.data.pengaturan.kelas; return SOAL[g].butir.filter(b => !b.cadangan && (!b.kelas || b.kelas.indexOf(k) >= 0))[i].kunci; }, [game, i]);
+}
+/* skenario 2× belum tepat: tanpa bintang, GM-UMUM-L01 diputar, sfx coba-lagi */
+async function cekDibantu(page, pid, nama, aksiSalah) {
+  const b0 = await bintangTotal(page, pid);
+  await kosongkanLog(page);
+  await aksiSalah();
+  const l = await tungguLog(page, l => l.audio.includes('GM-UMUM-L01.mp3'));
+  cek(await bintangTotal(page, pid) === b0, `${nama}: 2× belum tepat → jawaban ditunjukkan tanpa bintang`);
+  cek(l.audio.includes('GM-UMUM-L01.mp3'), `${nama}: baris GM-UMUM-L01 diputar (${l.audio.filter(a => a.startsWith('GM') || a.startsWith('P')).join(',')})`);
+  cek(l.sfx.filter(x => x === 'coba-lagi').length >= 1 && !l.sfx.includes('bintang') && !l.sfx.includes('tepat'), `${nama}: sfx coba-lagi, tanpa sfx tepat/bintang (${l.sfx.join(',')})`);
+  cek(l.audio.includes('sfx-coba-lagi.mp3'), `${nama}: file sfx-coba-lagi.mp3 diputar`);
+  const balon = await page.textContent('#balon');
+  cek(balon.includes('Ayo kita lihat jawabannya bersama'), `${nama}: subtitle/balon GM-UMUM-L01 tampil`);
+}
 async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, nama) }); catatan.push('foto: uji/' + nama); }
 
 (async () => {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 1920, height: 1080 }, acceptDownloads: true });
+  await ctx.addInitScript(PANTAU_AUDIO);
   const page = await ctx.newPage();
   pantau(page, 'tv');
 
@@ -83,8 +116,11 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       await page.locator('.papan-tim button').nth(2).click();
       cek(await bintangTotal(page, 'p1') === b0 + 1, 'papan tim: +1 bintang');
       await page.click('.bilah-guru button[title="Beri bintang tim"]');
+      await kosongkanLog(page);
       await page.locator('.popup .tim-baris button').first().click();
       cek(await bintangTotal(page, 'p1') === b0 + 2, 'popup Poin: +1 bintang');
+      const lp = await tungguLog(page, l => l.audio.includes('sfx-bintang.mp3'), 3000);
+      cek(lp.sfx.includes('bintang') && lp.audio.includes('sfx-bintang.mp3'), 'popup Poin: sfx-bintang diputar');
       await page.click('.popup .tutup');
       /* misi: sentuh kepingan */
       await ke(page, 5);
@@ -97,9 +133,25 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       /* video: penanda + tombol Ulang/Lambat/Sudut */
       await ke(page, 8);
       cek(await page.locator('.kotak-video .label-kode').first().textContent().then(s => s.includes('V-01')), 'video penanda berlabel V-01');
-      await page.click('text=Lambat'); await page.click('text=Sudut'); await page.click('text=Ulang');
-      await tunggu(600);
-      cek(await page.locator('#penanda-audio:not(.tersembunyi)').count() === 1 || true, 'penanda audio tampil');
+      cek((await page.textContent('text=Sudut: samping')).length > 0, 'video: sudut bawaan = samping');
+      await page.click('text=Sudut: samping'); await tunggu(200);
+      cek(await page.locator('text=Sudut: depan').count() === 1, 'video: tombol Sudut → depan');
+      await page.click('text=Sudut: depan'); await tunggu(200);
+      await page.click('text=Lambat'); await page.click('text=Ulang');
+      await tunggu(4500);   // judul dulu memudar setelah 3 dtk; sekarang harus tetap jelas
+      const jd = await page.$eval('.kotak-video .judul-video', e => { const c = getComputedStyle(e); return { op: c.opacity, bg: c.backgroundColor, warna: c.color, teks: e.textContent }; });
+      cek(jd.teks === 'Berjalan' && jd.op === '1' && jd.bg === 'rgba(255, 255, 255, 0.92)' && jd.warna === 'rgb(29, 36, 51)', 'video: judul "Berjalan" label putih jelas (' + JSON.stringify(jd) + ')');
+      const kotakJudul = await page.locator('.kotak-video .judul-video').boundingBox();
+      const kotakFigur = await page.locator('.kotak-video .figur').boundingBox();
+      const isiFigur = { y: kotakFigur.y + kotakFigur.height * 0.12 };   // kepala figur ±12% dari atas gambar
+      cek(kotakJudul.y + kotakJudul.height < isiFigur.y, 'video: judul tidak menimpa figur');
+      cek(await page.locator('#penanda-audio:not(.tersembunyi)').count() === 1, 'penanda audio tampil');
+      const pa = await page.locator('#penanda-audio').boundingBox();
+      const bu = await page.locator('#layar .tbl-besar').first().boundingBox();
+      const tumpang = !(pa.x + pa.width <= bu.x || bu.x + bu.width <= pa.x || pa.y + pa.height <= bu.y || bu.y + bu.height <= pa.y);
+      cek(!tumpang, 'penanda audio tidak menimpa tombol Ulang');
+      const st = await page.locator('#subtitle').boundingBox();
+      cek(pa.y >= st.y - 1 && pa.y + pa.height <= st.y + st.height + 1, 'penanda audio berada di dalam pita subtitle');
       await foto(page, '03-p1-s08-video-penanda.png');
       /* kartu langkah */
       await ke(page, 9);
@@ -112,10 +164,28 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       /* TB */
       await ke(page, 16); await tunggu(1500);
       const sb = await bintangTotal(page, 'p1');
+      await kosongkanLog(page);
       await page.locator('[data-zona="kepala"]').first().click(); await tunggu(300);
       await page.locator('[data-zona="kaki"]').first().click(); await tunggu(500);
       cek(await bintangTotal(page, 'p1') === sb + 1, 'TB: tepat di percobaan 2 → +1 bintang');
+      const ltb = await tungguLog(page, l => l.audio.includes('sfx-bintang.mp3') && l.audio.includes('P1-S16-L03.mp3'), 4000);
+      cek(['klik', 'coba-lagi', 'tepat', 'bintang'].every(x => ltb.sfx.includes(x)), 'TB: sfx klik, coba-lagi, tepat, bintang (' + ltb.sfx.join(',') + ')');
+      cek(ltb.audio.includes('P1-S16-L08.mp3') && ltb.audio.includes('P1-S16-L03.mp3'), 'TB: suara Movira P1-S16-L08 (hampir) & L03 (tepat) diputar');
       await foto(page, '04-p1-s16-tubuhku-bekerja.png');
+      // butir 2: dua kali belum tepat
+      await page.click('text=Butir ▶'); await tunggu(1500);
+      const ktb = await kunciButir(page, 'TB', 1);
+      const salahTb = ['kepala', 'lengan', 'kaki'].filter(z => z !== ktb);
+      await cekDibantu(page, 'p1', 'TB', async () => {
+        await page.locator(`[data-zona="${salahTb[0]}"]`).first().click(); await tunggu(300);
+        await page.locator(`[data-zona="${salahTb[1]}"]`).first().click(); await tunggu(300);
+      });
+      // selesaikan game → sfx-sorak setelah baris penutup P1-S16-L09
+      await page.click('text=Butir ▶'); await tunggu(800);
+      await kosongkanLog(page);
+      await page.click('text=Selesai ▶');
+      const lso = await tungguLog(page, l => l.audio.includes('sfx-sorak.mp3'), 9000);
+      cek(lso.audio.indexOf('P1-S16-L09.mp3') >= 0 && lso.audio.indexOf('sfx-sorak.mp3') > lso.audio.indexOf('P1-S16-L09.mp3'), 'TB selesai: sfx-sorak setelah baris penutup (' + lso.audio.join(',') + ')');
       /* GM1 */
       await ke(page, 17); await tunggu(1500);
       const g1 = await bintangTotal(page, 'p1');
@@ -123,9 +193,12 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       await page.locator('[data-pilihan="jalan"]').click(); await tunggu(600);
       cek(await bintangTotal(page, 'p1') === g1 + 1, 'GM1: pilih gambar → +1 bintang');
       await page.click('text=Butir ▶'); await tunggu(1500);
-      await page.locator('[data-pilihan="jalan"]').click(); await tunggu(300);
-      await page.locator('[data-pilihan="jalan"]').click(); await tunggu(300);
-      cek(await page.locator('.sentuh.menyala').count() === 1, 'GM1: setelah 2 percobaan jawaban ditunjukkan (tanpa bintang)');
+      await cekDibantu(page, 'p1', 'GM1', async () => {
+        await page.locator('[data-pilihan="jalan"]').click(); await tunggu(300);
+        await page.locator('[data-pilihan="jalan"]').click(); await tunggu(300);
+      });
+      cek(await page.locator('.sentuh.menyala').count() === 1, 'GM1: setelah 2 percobaan jawaban ditunjukkan');
+      await tunggu(300);
       await foto(page, '05-p1-s17-tebak-gerak.png');
       /* GM2 */
       await ke(page, 18); await tunggu(2000);
@@ -133,6 +206,13 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       await page.locator('[data-jawab="ups"]').click(); await tunggu(600);
       cek(await bintangTotal(page, 'p1') === g2 + 1, 'GM2: tombol Ups (GM2-1) → +1 bintang');
       await foto(page, '06-p1-s18-benar-atau-ups.png');
+      await page.click('text=Butir ▶'); await tunggu(2500);
+      const kg2 = await kunciButir(page, 'GM2', 1);
+      const sg2 = kg2 === 'benar' ? 'ups' : 'benar';
+      await cekDibantu(page, 'p1', 'GM2', async () => {
+        await page.locator(`[data-jawab="${sg2}"]`).click(); await tunggu(300);
+        await page.locator(`[data-jawab="${sg2}"]`).click(); await tunggu(300);
+      });
       /* Peta pos */
       await ke(page, 20);
       for (let i = 0; i < 5; i++) { await page.locator('#layar button.sentuh').nth(i).click(); await tunggu(150); }
@@ -151,14 +231,31 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       const j0 = await bintangTotal(page, 'p2');
       await page.locator('[data-jejak="12"]').click(); await tunggu(600);
       cek(await bintangTotal(page, 'p2') === j0 + 1, 'Jejak Kakiku: sentuh jejak melompat → +1 bintang');
+      await page.click('text=Butir ▶'); await tunggu(1500);
+      const kjj = await kunciButir(page, 'JJ', 1);
+      const sjj = kjj === '12' ? '22' : '12';
+      await cekDibantu(page, 'p2', 'JJ', async () => {
+        await page.locator(`[data-jejak="${sjj}"]`).click(); await tunggu(300);
+        await page.locator(`[data-jejak="${sjj}"]`).click(); await tunggu(300);
+      });
       /* GM4 seret */
       await ke(page, 17); await tunggu(1500);
       const g4 = await bintangTotal(page, 'p2');
+      await kosongkanLog(page);
       await seret(page, '[data-token]', '[data-lepas="22"]'); await tunggu(1200);
       cek(await bintangTotal(page, 'p2') === g4, 'GM4: seret ke jejak yang belum cocok → kembali, tanpa bintang');
       await seret(page, '[data-token]', '[data-lepas="12"]'); await tunggu(600);
       cek(await bintangTotal(page, 'p2') === g4 + 1, 'GM4: seret klip ke jejak 1 → 2 → +1 bintang');
+      const lg4 = await ambilLog(page);
+      cek(lg4.sfx.includes('klik') && lg4.sfx.includes('letak'), 'GM4: sfx klik (mulai seret) & letak (diletakkan) (' + lg4.sfx.join(',') + ')');
       await foto(page, '09-p2-s17-pasangkan-jejak.png');
+      await page.click('text=Butir ▶'); await tunggu(1500);
+      const kg4 = await kunciButir(page, 'GM4', 1);
+      const sg4 = kg4 === '12' ? '22' : '12';
+      await cekDibantu(page, 'p2', 'GM4', async () => {
+        await seret(page, '[data-token]', `[data-lepas="${sg4}"]`); await tunggu(1100);
+        await seret(page, '[data-token]', `[data-lepas="${sg4}"]`); await tunggu(400);
+      });
       /* GM3 seret */
       await ke(page, 18); await tunggu(1500);
       const g3 = await bintangTotal(page, 'p2');
@@ -170,6 +267,13 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
       const log = await page.evaluate(() => Store.data.log.filter(l => l.game === 'GM3').map(l => l.hasil));
       cek(log[0] === 'tepat-2', 'GM3: dicatat tepat-2 (' + log.join(',') + ')');
       await foto(page, '10-p2-s18-susun-langkah.png');
+      await page.click('text=Butir ▶'); await tunggu(1500);
+      const kg3 = await kunciButir(page, 'GM3', 1);
+      await cekDibantu(page, 'p2', 'GM3', async () => {
+        await seret(page, `[data-kartu="${kg3[2]}"]`, '[data-lepas="0"]'); await tunggu(1100);
+        await seret(page, `[data-kartu="${kg3[1]}"]`, '[data-lepas="0"]'); await tunggu(400);
+      });
+      cek(await page.evaluate(() => Store.data.log.filter(l => l.game === 'GM3').map(l => l.hasil)[1]) === 'dibantu', 'GM3: dicatat dibantu');
       await ke(page, 8); await tunggu(800);
       await foto(page, '11-p2-s08-video-melompat.png');
     }
@@ -189,6 +293,15 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
   cek(!!(await dlJson.path()), 'Menu Guru: ekspor JSON');
   await page.click('text=Reset poin P1'); await page.click('.dialog .tbl:not(.sekunder)');
   cek(await bintangTotal(page, 'p1') === 0, 'Menu Guru: reset poin P1 (dengan konfirmasi)');
+  const selEfek = page.locator('label.bidang', { hasText: 'Efek bunyi' }).first().locator('select');
+  await selEfek.selectOption('0');
+  cek(await page.evaluate(() => Store.data.pengaturan.efekBunyi) === false, 'Menu Guru: Efek bunyi mati');
+  await page.evaluate(() => { window.__logSfx.length = 0; Sfx.putar('tepat'); });
+  cek((await ambilLog(page)).sfx.length === 0, 'Efek bunyi mati → tidak ada sfx');
+  await selEfek.selectOption('1');
+  cek(await page.evaluate(() => Store.data.pengaturan.efekBunyi) === true, 'Menu Guru: Efek bunyi nyala');
+  const vol = await page.evaluate(() => Store.data.pengaturan.volEfek);
+  cek(vol >= 0.5 && vol <= 0.6, 'volume efek bawaan 50–60% dari suara (' + vol + ')');
   await foto(page, '12-menu-guru-1920.png');
 
   /* ---------- Service worker ---------- */
@@ -196,6 +309,14 @@ async function foto(page, nama) { await page.screenshot({ path: path.join(DIR, n
   cek(sw === true, 'service worker terdaftar (http)');
   const man = await page.evaluate(async () => (await fetch('manifest.webmanifest')).json());
   cek(man.name === 'PJOK Gerak Ceria', 'manifest berisi nama dari config (' + man.name + ')');
+  await page.evaluate(() => navigator.serviceWorker.ready); await tunggu(2500);
+  const cacheInfo = await page.evaluate(async () => {
+    const ks = await caches.keys(); const k = ks.find(x => x === 'pjok-' + KONFIG.versi);
+    if (!k) return { ks };
+    const c = await caches.open(k); const isi = (await c.keys()).map(r => r.url);
+    return { k, audio: isi.filter(u => /\/audio\/[^/]+\.mp3$/.test(u)).length, sfx: isi.filter(u => /\/audio\/sfx\//.test(u)).length };
+  });
+  cek(cacheInfo.audio === 65 && cacheInfo.sfx === 6, 'service worker menyimpan 65 audio + 6 sfx (' + JSON.stringify(cacheInfo) + ')');
 
   /* ---------- Mode Lapangan (HP 390×844) ---------- */
   const hp = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, acceptDownloads: true });
