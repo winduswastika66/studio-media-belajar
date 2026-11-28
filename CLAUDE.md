@@ -23,6 +23,7 @@ Jangan pernah: menerbitkan/memposting konten, menghabiskan kredit (ElevenLabs, C
 | 6. Konten sosmed | `kreator-konten-ai` | `06-konten-sosmed/` |
 | 7. Evaluasi & QA | `penjamin-mutu` | `07-evaluasi/` |
 | Kapan saja | `peneliti-akademik` | `08-riset-referensi/` |
+| Aplikasi (PWA) | `pengembang-aplikasi` | `aplikasi/` |
 
 Claude utama berperan sebagai **manajer proyek**: memecah permintaan, memanggil agent yang tepat, merangkum hasil, dan meminta approval.
 
