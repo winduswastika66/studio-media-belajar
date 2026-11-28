@@ -61,8 +61,17 @@ p{margin:0}
   </article>
 
   <article class="card">
-    <div class="head"><span class="letter">B</span><h2>Movir Ramping (desain ulang)</h2></div>
-    <div class="stage"><svg id="sheet-b" viewBox="-20 0 940 420" role="img" aria-label="Lembar karakter B: robot ramping putih dengan aksen hijau toska dan oranye, kepala helm bulat dengan layar gelap dan dua mata menyala hijau mint, ikat kepala olahraga oranye, peluit di dada, sendi bulat toska, sepatu toska, pita merah di pergelangan kiri; tampak depan, samping, dan belakang."></svg></div>
+    <div class="head"><span class="letter">B</span><h2>Movir Ramping (dipilih) — 3 pilihan warna</h2><span class="badge">Dipilih pemilik</span></div>
+    <p class="note">Bentuk sama, warna berbeda. Pita merah bergaris putih tetap di sisi kiri dan tetap terlihat jelas di atas lengan dan kaki putih.</p>
+    <h3 style="margin:4px 0 0;font-size:16px">B1 · Oranye Semangat <span class="badge" style="margin-left:6px">Disarankan</span></h3>
+    <p class="note">Putih + oranye terang + ikat kepala kuning + layar biru tua. Oranye dan kuning umum dipakai untuk kesan energik, ceria, dan aktif; kontras tinggi di TV.</p>
+    <div class="stage"><svg id="sheet-b1" viewBox="-20 0 940 420" role="img" aria-label="Konsep B1: robot ramping putih dengan aksen oranye terang, ikat kepala kuning, layar biru tua dengan mata biru muda menyala; tampak depan, samping, belakang."></svg></div>
+    <h3 style="margin:4px 0 0;font-size:16px">B2 · Biru-Oranye Sporty</h3>
+    <p class="note">Putih + biru cerah + ikat kepala oranye. Kesan seperti seragam olahraga: sportif, percaya diri.</p>
+    <div class="stage"><svg id="sheet-b2" viewBox="-20 0 940 420" role="img" aria-label="Konsep B2: robot ramping putih dengan aksen biru cerah, ikat kepala oranye, layar biru tua dengan mata hijau mint; tampak depan, samping, belakang."></svg></div>
+    <h3 style="margin:4px 0 0;font-size:16px">B3 · Hijau-Kuning Segar</h3>
+    <p class="note">Putih + hijau segar + ikat kepala kuning. Kesan sehat, alam, lapangan.</p>
+    <div class="stage"><svg id="sheet-b3" viewBox="-20 0 940 420" role="img" aria-label="Konsep B3: robot ramping putih dengan aksen hijau segar, ikat kepala kuning, layar biru tua dengan mata hijau limau menyala; tampak depan, samping, belakang."></svg></div>
     <div class="cols">
       <div><h3 class="plus">+ Kelebihan</h3><ul><li>Modern, bersih, dan "keren" untuk konten medsos.</li><li>Mata di layar mudah dianimasikan untuk ekspresi.</li><li>Ikat kepala dan peluit memberi ciri khas guru olahraga.</li></ul></div>
       <div><h3 class="minus">− Kekurangan</h3><ul><li>Bentuk robot putih bermata layar sangat umum; risiko mirip robot lain lebih besar.</li><li>Cerita barang bekas hilang.</li><li>11 gambar tokoh, storyboard, dan halaman gaya harus digambar ulang.</li></ul></div>
@@ -240,7 +249,10 @@ function cBack(cx){var s=shadow(cx,66);
   return s;}
 
 document.getElementById("sheet-a").innerHTML=sheet()+aFront(150)+aSide(450)+aBack(750);
-document.getElementById("sheet-b").innerHTML=sheet()+bFront(150)+bSide(450)+bBack(750);
+function drawB(id,pal){Object.assign(B,pal);document.getElementById(id).innerHTML=sheet()+bFront(150)+bSide(450)+bBack(750);}
+drawB("sheet-b1",{teal:"#ff7a1a",tealD:"#c9560a",band:"#ffc928",whistle:"#ffe680",eye:"#7df3ff"});
+drawB("sheet-b2",{teal:"#2f7bf5",tealD:"#1d4fb0",band:"#ff7a1a",whistle:"#ffd24d",eye:"#7dffd0"});
+drawB("sheet-b3",{teal:"#2cb24a",tealD:"#1d7f33",band:"#ffc928",whistle:"#ffe680",eye:"#c6ff6a"});
 document.getElementById("sheet-c").innerHTML=sheet()+cFront(150)+cSide(450)+cBack(750);
 })();
 </script>
