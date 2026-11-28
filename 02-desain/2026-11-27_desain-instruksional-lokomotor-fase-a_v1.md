@@ -716,6 +716,7 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 | — | Wujud Movira (28-11-2026) | **Konsep B "Movir Ramping", warna B1 "Oranye Semangat"**: robot putih ramping, aksen oranye terang (#ff7a1a), ikat kepala kuning (#ffc928), kepala helm dengan layar biru tua dan mata biru muda menyala, peluit di dada, sendi bulat oranye, sepatu oranye; pita merah bergaris putih di pergelangan tangan & kaki kiri. Menggantikan desain kaleng biskuit. Referensi: 04-visual/konsep-movir/konsep-movir.html |
 | — | Kalimat perkenalan & uji suara (28-11-2026) | P1-S02-L02 "Namaku Movira. Panggil aku Movir! Aku robot kecil dari Pulau Gerak." **disetujui**. Hasil uji 4 kalimat beranotasi (Tio + R2, Mawar) dinilai **sudah pas**. |
 | 8 | Nama aplikasi | Tetap nama sementara **"PJOK Gerak Ceria"**; bisa diganti kapan saja (nama disimpan di satu tempat konfigurasi aplikasi). |
+| — | Aplikasi prototipe (28-11-2026) | Kartu Susun Langkah: **tidak perlu** versi khusus tanpa angka (aplikasi sudah menyembunyikan angka). Ganti nama tim di Menu Guru: **dibiarkan seperti sekarang** (suara Movira tetap menyebut nama tim bawaan); ditinjau lagi setelah uji coba. |
 | 3, 7, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
 
 ---
