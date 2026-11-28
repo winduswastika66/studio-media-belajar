@@ -19,3 +19,5 @@
 | lumo-robot-R1-ringan.mp3 | Nada sedikit dinaikkan, flanger + gema pendek: sentuhan logam tipis, sangat jelas |
 | lumo-robot-R2-sedang.mp3 | Ditambah modulasi cincin halus 55 Hz (bunyi "kaleng") + gema ganda |
 | lumo-robot-R3-kuat.mp3 | Modulasi cincin 80 Hz, bitcrush ringan, gema kaleng, band-pass: paling robotik |
+
+**Keputusan pemilik (28-11-2026):** Lumo memakai suara Tio + efek **R3 (kuat)**; narator memakai Mawar.
