@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="aturan-dengar-title aturan-dengar-desc" lang="id">
+<title id="aturan-dengar-title">Aturan Dengar: gambar telinga dan gelombang suara.</title>
+<desc id="aturan-dengar-desc">Ikon aturan kelas &quot;dengar&quot; untuk layar K-ATR; kata di bawah ikon ditampilkan aplikasi.</desc>
+<circle cx="80" cy="80" r="74" fill="#efe8f8" stroke="#2b2233" stroke-width="4"/><path d="M58,118 C40,112 44,94 50,86 C36,70 40,34 74,30 C106,26 120,56 106,78 C98,90 88,92 86,104 C84,120 72,124 58,118 Z" fill="#e0a878" stroke="#2b2233" stroke-width="5" stroke-linejoin="round"/><path d="M62,70 C60,52 92,48 92,66 C92,78 76,78 76,90" fill="none" stroke="#2b2233" stroke-width="4.5" stroke-linecap="round"/><path d="M122,63.6 q4.8,6.4 0,12.8" fill="none" stroke="#2b2233" stroke-width="3" stroke-linecap="round"/><path d="M126,57.2 q9.6,12.8 0,25.6" fill="none" stroke="#2b2233" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" width="360" height="160" role="img" aria-labelledby="tombol-ups-title tombol-ups-desc" lang="id">
+<title id="tombol-ups-title">Tombol Ups: wajah bingung di lingkaran oranye dengan tulisan Ups.</title>
+<desc id="tombol-ups-desc">Tombol game GM2 (UI-02). Wajah bingung ramah, bukan wajah sedih atau marah.</desc>
+<rect x="4" y="4" width="352" height="152" rx="34" fill="#ffe8d2" stroke="#9a4300" stroke-width="7"/><circle cx="84" cy="80" r="58" fill="#ef6c00" stroke="#2b2233" stroke-width="4"/><circle cx="84" cy="80" r="40" fill="#ffd9b0" stroke="#2b2233" stroke-width="4"/><rect x="62" y="56" width="16" height="5" rx="2" transform="rotate(14 70 58)" fill="#2b2233"/><rect x="90" y="52" width="16" height="5" rx="2" transform="rotate(-8 98 54)" fill="#2b2233"/><circle cx="70" cy="74" r="5.5" fill="#2b2233"/><circle cx="98" cy="72" r="4.5" fill="#2b2233"/><path d="M64,98 q5,-6 10,0 t10,0 t10,0 t10,0" fill="none" stroke="#2b2233" stroke-width="4" stroke-linecap="round"/><text x="250" y="102" font-family="Nunito, 'Nunito Sans', 'Segoe UI', Arial, sans-serif" font-weight="900" font-size="64" text-anchor="middle" fill="#6e2f00">Ups</text>
+</svg>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-labelledby="tim-2-title tim-2-desc" lang="id">
+<title id="tim-2-title">Tim 2, Daun.</title>
+<desc id="tim-2-desc">Ikon tim Daun bernomor 2; warna tim selalu disertai bentuk dan nomor.</desc>
+<circle cx="80" cy="80" r="74" fill="#ffffff" stroke="#2b2233" stroke-width="4"/><path d="M40.4,107.6 C30.8,59.6 69.2,26 112.4,35.6 C122,78.8 83.6,114.8 40.4,107.6 Z" fill="#52a447" stroke="#2b2233" stroke-width="4.3" stroke-linejoin="round"/><path d="M33.2,114.8 L95.6,52.4 M69.2,78.8 l16.8,2.4 M81.2,66.8 l-2.4,-14.4" stroke="#2b2233" stroke-width="3.8" stroke-linecap="round"/><g class="nomor-tim"><circle cx="124" cy="124" r="26" fill="#2b2233" stroke="#ffffff" stroke-width="3"/><text x="124" y="135" font-family="Nunito, 'Nunito Sans', 'Segoe UI', Arial, sans-serif" font-weight="900" font-size="32" text-anchor="middle" fill="#ffffff">2</text></g>
+</svg>
