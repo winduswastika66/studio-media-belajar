@@ -161,15 +161,18 @@ var Kelas = (function () {
       subtitle.appendChild(el('span', b.siapa === 'siswa' ? 'siswa-teks' : null, b.teks));
       if (b.siapa === 'movira') {
         balon.textContent = b.teks; balon.classList.remove('kosong');
-        var ek = ekspresiPaksa || (sc && sc.ekspresi && sc.ekspresi[info.id]) || Movira.dariEmosi(b);
+        var ek = ekspresiPaksa || (sc && sc.ekspresi && sc.ekspresi[info.id]) || b.ekspresi || Movira.dariEmosi(b);
         mov.ekspresi(ek);
       } else {
         balon.classList.add('kosong');
         if (b.siapa === 'siswa') mov.ekspresi('penasaran');
       }
       if (info.penanda) {
-        penandaAudio.innerHTML = IKON.speaker + '<span>' + (info.id || 'baris') + ' · audio belum ada</span>';
+        // penanda di dalam pita subtitle (sisi kiri), tidak menimpa tombol layar
+        penandaAudio.innerHTML = IKON.speaker + '<span><b>' + (info.id || 'baris') + '</b><small>audio belum ada</small></span>';
+        penandaAudio.title = (info.id || 'baris') + ' · audio belum ada';
         penandaAudio.classList.remove('tersembunyi');
+        subtitle.classList.add('ada-penanda');
       } else penandaAudio.classList.add('tersembunyi');
     } else {
       penandaAudio.classList.add('tersembunyi');
@@ -278,9 +281,9 @@ var Kelas = (function () {
   }
 
   /* ---------- bintang tim ---------- */
-  function tambahBintang(t) {
+  function tambahBintang(t, jeda) {
     Store.atur(function (d) { d.poin[P.id][t] = (d.poin[P.id][t] || 0) + 1; });
-    Efek.ting();
+    Sfx.putar('bintang', { jeda: jeda || 0 });
     document.querySelectorAll('[data-poin-tim="' + t + '"]').forEach(function (e) { e.textContent = Store.data.poin[P.id][t]; });
     var papan = document.querySelector('.papan-tim');
     if (papan) gambarPapanTim(papan, papan._opsi);
@@ -453,7 +456,7 @@ var Kelas = (function () {
         if (sc.isi.denyut === i + 1) b.classList.add('denyut');
         b.onclick = function () {
           lapis.querySelectorAll('.sentuh.aktif').forEach(function (e) { e.classList.remove('aktif'); e.classList.add('sudah'); });
-          b.classList.remove('denyut'); b.classList.add('aktif'); Efek.pop();
+          b.classList.remove('denyut'); b.classList.add('aktif'); Sfx.putar('klik');
           sentuhBenda(i, ikon.length, k.baris);
         };
         lapis.appendChild(b);
@@ -482,7 +485,7 @@ var Kelas = (function () {
           b.setAttribute('aria-label', NAMA_KEPINGAN[k]);
           b.onclick = function () {
             b.classList.remove('denyut'); b.classList.add('goyang'); setTimeout(function () { b.classList.remove('goyang'); }, 800);
-            Efek.pop(); sentuhBenda(k, target.length, sc.isi.keping[t].baris);
+            Sfx.putar('klik'); sentuhBenda(k, target.length, sc.isi.keping[t].baris);
           };
         } else { b.style.cursor = 'default'; if (on) b.classList.add('menyala'); }
         lapis.appendChild(b);
@@ -524,7 +527,7 @@ var Kelas = (function () {
         var lab = el('div', null, g.label); lab.style.cssText = 'font-size:30px;font-weight:800;';
         b.appendChild(lab);
         b.setAttribute('aria-label', 'Gambar: ' + g.label);
-        b.onclick = function () { lapis.querySelectorAll('.sentuh.aktif').forEach(function (e) { e.classList.remove('aktif'); }); b.classList.add('aktif'); Efek.pop(); };
+        b.onclick = function () { lapis.querySelectorAll('.sentuh.aktif').forEach(function (e) { e.classList.remove('aktif'); }); b.classList.add('aktif'); Sfx.putar('klik'); };
         lapis.appendChild(b);
       });
       modeMovira('pojok', 'berpikir');
@@ -555,7 +558,10 @@ var Kelas = (function () {
         letak(b, 190 + i * 390, 852, 360, 104); b.style.fontSize = '36px';
         if (t[1] === 'ulang') b.onclick = function () { v.ulang(); putar(); };
         if (t[1] === 'lambat') { b.setAttribute('aria-pressed', 'false'); b.onclick = function () { var on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); v.lambat(on); b.querySelector('span').textContent = on ? 'Lambat 0,5×' : 'Lambat'; }; }
-        if (t[1] === 'sudut') b.onclick = function () { var s = v.gantiSudut(); b.querySelector('span').textContent = 'Sudut: ' + s; };
+        if (t[1] === 'sudut') {
+          b.querySelector('span').textContent = 'Sudut: samping';   // acuan utama = samping
+          b.onclick = function () { var s = v.gantiSudut(); b.querySelector('span').textContent = 'Sudut: ' + s; };
+        }
         lapis.appendChild(b);
       });
       modeMovira('pojok', 'penasaran');
@@ -572,7 +578,7 @@ var Kelas = (function () {
         b.setAttribute('aria-label', window.SOAL.kartu[k.kode].alt);
         b.onclick = function () {
           lapis.querySelectorAll('.sentuh.aktif').forEach(function (e) { e.classList.remove('aktif'); e.classList.add('sudah'); });
-          b.classList.add('aktif'); Efek.pop();
+          b.classList.add('aktif'); Sfx.putar('klik');
           var lama = b.querySelector('.chip-klip'); if (lama) lama.remove();
           var chip = el('div', 'chip-klip', 'klip 3 dtk · ' + sc.isi.klip + ' (penanda)'); b.appendChild(chip);
           setTimeout(function () { chip.remove(); }, 3000);
@@ -615,7 +621,7 @@ var Kelas = (function () {
       var titik = [[92, 93], [342, 49], [592, 93], [527, 298], [157, 298]];
       function bukaPos(i) {
         var pos = data.pos[i];
-        Efek.pop();
+        Sfx.putar('klik');
         lapis.querySelectorAll('.kartu-pos-besar').forEach(function (e) { e.remove(); });
         var kp = el('div', 'kartu-pos-besar'); kp.setAttribute('role', 'dialog'); kp.setAttribute('aria-label', 'Kartu pos ' + pos.no + ' ' + pos.nama);
         var jd = el('div', 'kp-judul'); jd.appendChild(gambar('aset/ikon/pos/nomor-pos-' + pos.no + '.svg', 'Pos ' + pos.no));
@@ -677,7 +683,7 @@ var Kelas = (function () {
         b.setAttribute('aria-label', ['Satu bintang, mudah', 'Dua bintang, sedang', 'Tiga bintang, tantangan'][i] + ': ' + lv.kata);
         b.onclick = function () {
           lapis.querySelectorAll('.sentuh.aktif').forEach(function (e) { e.classList.remove('aktif'); e.classList.add('sudah'); });
-          b.classList.add('aktif'); v.ulang(); Efek.pop();
+          b.classList.add('aktif'); v.ulang(); Sfx.putar('klik');
           sentuhBenda(i, o.level.length, lv.baris);
         };
         lapis.appendChild(b);
@@ -695,7 +701,7 @@ var Kelas = (function () {
         b.setAttribute('aria-label', k.alt);
         b.onclick = function () {
           lapis.querySelectorAll('.sentuh.aktif').forEach(function (e) { e.classList.remove('aktif'); e.classList.add('sudah'); });
-          b.classList.add('aktif'); Efek.pop(); sentuhBenda(i, ik.length, k.baris);
+          b.classList.add('aktif'); Sfx.putar('klik'); sentuhBenda(i, ik.length, k.baris);
         };
         lapis.appendChild(b);
       });
@@ -768,7 +774,7 @@ var Kelas = (function () {
       modeMovira: modeMovira, aturBalon: aturBalon,
       posisiMovira: function (x, y, w, h, ek) { wadahMovira.className = ''; letak(wadahMovira, x, y, w, h); if (ek) mov.ekspresi(ek); },
       movira: function () { return mov; },
-      bintang: tambahBintang,
+      bintang: function (t, jeda) { tambahBintang(t, jeda); },
       skala: skalaKini,
       bersih: function (f) { bersih.push(f); },
       buatTimer: buatTimer
