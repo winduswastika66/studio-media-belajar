@@ -9,7 +9,7 @@
 var KONFIG = {
   namaAplikasi: 'PJOK Gerak Ceria',      // nama SEMENTARA (keputusan pemilik no. 8)
   namaPendek: 'Gerak Ceria',             // dipakai di bawah ikon HP/TV (maks. ±12 huruf)
-  versi: '0.1.3-prototipe',              // naikkan bila isi berubah agar cache offline diperbarui
+  versi: '0.1.4-prototipe',              // naikkan bila isi berubah agar cache offline diperbarui
   deskripsi: 'Media pembelajaran PJOK SD kelas 1–2: pola gerak dasar lokomotor bersama Movira.',
   warnaTema: '#1d2433',
   warnaLatar: '#fff6ea',
@@ -31,7 +31,10 @@ var KONFIG = {
   jumlahSiswaBawaan: 30,          // kode siswa S01–S30
   durasiRotasiMenitBawaan: 6,     // rotasi pos di lapangan (panduan guru: 5 pos × 6 menit)
   folderAudio: 'audio/',          // audio/<ID-baris>.mp3, mis. audio/P1-S02-L01.mp3
-  folderVideo: 'video/',          // video/<kode>.mp4, mis. video/V-01.mp4
+  folderVideo: 'video/',          // video/<kode>.mp4, mis. video/V-01.mp4 · sudut depan: video/<kode>-depan.mp4
+  // Tiru di tempat dua sudut: true = video depan dibalik kiri-kanan oleh aplikasi (efek cermin).
+  // Biarkan false bila file -depan sudah dicerminkan saat produksi (MENUNGGU KEPUTUSAN, lihat README).
+  cerminDepan: false,
   kunciPenyimpanan: 'pjok-gerak-ceria'  // awalan data di perangkat (jangan diubah setelah dipakai)
 };
 if (typeof self !== 'undefined') { self.KONFIG = KONFIG; }

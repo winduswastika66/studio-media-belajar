@@ -92,6 +92,7 @@ var Kelas = (function () {
   var tersentuh = {};
   var akhirDiputar = false;
   var hookBaris = null;
+  var tukarAktif = null;       // layar tiru dua sudut: tombol T menukar video besar/kecil
   var ekspresiPaksa = null;
   var siap = false;
 
@@ -142,6 +143,8 @@ var Kelas = (function () {
       if (document.querySelector('.dialog-latar')) return;   // dialog terbuka: panah tidak memindah layar
       if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); pindah(idx + 1); }
       else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); pindah(idx - 1); }
+      else if ((e.key === 't' || e.key === 'T') && tukarAktif && !e.ctrlKey && !e.metaKey && !e.altKey &&
+               !/^(INPUT|TEXTAREA|SELECT)$/.test((e.target && e.target.tagName) || '')) { e.preventDefault(); tukarAktif(); }
     });
   }
   function skala() {
@@ -600,9 +603,27 @@ var Kelas = (function () {
     },
     tiru: function () {
       var o = sc.isi;
-      var v = buatVideo(lapis, { kode: o.video, fig: o.fig, catatan: o.catatan + (o.ani ? ' · ' + o.ani : ''), loop: true, guruLangsung: o.guruLangsung, alt: sc.alt });
-      letak(v.el, 60, 130, 1280, 720);
-      bersih.push(v.hentikan);
+      var catatan = o.catatan + (o.ani ? ' · ' + o.ani : '');
+      var v = null;
+      // Dua sudut (desain bag. 13): hanya bila video samping DAN video -depan sudah ada; selain itu satu video seperti semula.
+      var pilihan = Store.data.pengaturan.tiruSudut || 'dua';
+      var adaDua = o.video && !o.guruLangsung && mediaAda('video', o.video) && mediaAda('video', o.video + '-depan');
+      if (adaDua && pilihan !== 'samping') {
+        v = buatVideoDuaSudut(lapis, { kode: o.video, mode: pilihan === 'depan' ? 'depan' : 'dua', fig: o.fig, catatan: catatan, alt: sc.alt });
+        bersih.push(v.hentikan);
+        if (pilihan === 'dua') {
+          // ±5 dtk pertama samping besar, lalu depan besar: saat baris narasi pertama layar ini selesai (atau paling lambat 5 dtk)
+          var tAuto = setTimeout(function () { v.otomatis(); }, 5000 / PERCEPAT);
+          var awal0 = sc.awal && sc.awal[0];
+          hookBaris = function (id, aktif) { if (!aktif && id === awal0) v.otomatis(); };
+          tukarAktif = function () { v.tukar(); };
+          bersih.push(function () { clearTimeout(tAuto); tukarAktif = null; });
+        }
+      } else {
+        v = buatVideo(lapis, { kode: o.video, fig: o.fig, catatan: catatan, loop: true, guruLangsung: o.guruLangsung, alt: sc.alt });
+        letak(v.el, 60, 116, 1280, 720);
+        bersih.push(v.hentikan);
+      }
       timerLayar = buatTimer(kolomKanan, o.timer, { ukuran: 300 });
       modeMovira('pojok');
     },

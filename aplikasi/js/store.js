@@ -12,7 +12,7 @@ var Store = (function () {
     return {
       pengaturan: {
         pertemuan: 'p1', kelas: 1, ukuranSubtitle: 'besar', volNarasi: 1, volEfek: 0.55, efekBunyi: true,
-        cariOtomatis: false, durasiRotasi: KONFIG.durasiRotasiMenitBawaan, jumlahSiswa: KONFIG.jumlahSiswaBawaan
+        cariOtomatis: false, tiruSudut: 'dua', durasiRotasi: KONFIG.durasiRotasiMenitBawaan, jumlahSiswa: KONFIG.jumlahSiswaBawaan
       },
       namaTim: KONFIG.tim.map(function (t) { return t.nama; }),
       poin: { p1: [0, 0, 0, 0, 0], p2: [0, 0, 0, 0, 0] },
@@ -163,5 +163,7 @@ var IKON = {
   rumah: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.2 12 3.5l9 7.7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 9.8V20h5v-5.5h3V20h5V9.8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>',
   keluar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>',
   info: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></svg>',
+  mata: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>',
+  tukar: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15M15 4l4 4-4 4M20 16H5M9 12l-4 4 4 4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   bicara: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>'
 };

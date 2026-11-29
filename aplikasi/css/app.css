@@ -428,6 +428,39 @@ details.panduan summary { font-weight: 900; cursor: pointer; min-height: 44px; d
   .kepala .nama-apl { font-size: 1.1rem; }
 }
 
+/* tiru di tempat dua sudut: DEPAN besar + SAMPING kecil (gambar-dalam-gambar) di pojok kanan atas */
+.tiru-dua { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.jendela-sudut {
+  position: absolute; box-sizing: border-box; overflow: hidden; background: var(--langit-1);
+  transition: left .4s ease, top .4s ease, width .4s ease, height .4s ease, border-width .4s ease, border-radius .4s ease, box-shadow .4s ease;
+}
+.jendela-sudut video { width: 100%; height: 100%; object-fit: cover; display: block; background: var(--langit-1); }
+.jendela-sudut video.cermin { transform: scaleX(-1); }
+.jendela-sudut.besar {
+  left: 60px; top: 116px; width: 1280px; height: 720px; z-index: 1;
+  border: 8px solid var(--oranye); border-radius: 34px; box-shadow: 0 16px 30px rgba(29, 36, 51, .22);
+}
+.jendela-sudut.kecil {
+  left: 932px; top: 136px; width: 384px; height: 216px; z-index: 3; cursor: pointer;
+  border: 6px solid #fff; border-radius: 20px; box-shadow: 0 0 0 4px var(--oranye), 0 10px 24px rgba(29, 36, 51, .28);
+}
+.jendela-sudut.kecil:focus-visible { outline: 6px solid #ffd24d; outline-offset: 4px; }
+.jendela-sudut .label-sudut {
+  position: absolute; left: 18px; top: 16px; z-index: 2; display: flex; align-items: center; gap: 8px;
+  background: rgba(255, 255, 255, .94); color: #1d2433; border-radius: 999px; padding: 4px 18px 5px 12px;
+  font-size: 28px; font-weight: 900; line-height: 1.15; box-shadow: 0 3px 10px rgba(29, 36, 51, .16); pointer-events: none;
+}
+.jendela-sudut .label-sudut svg { width: 30px; height: 30px; flex: none; }
+.jendela-sudut.kecil .label-sudut { left: 8px; top: 8px; font-size: 19px; padding: 2px 12px 3px 8px; gap: 5px; }
+.jendela-sudut.kecil .label-sudut svg { width: 20px; height: 20px; }
+.jendela-sudut .chip-tukar { display: none; }
+.jendela-sudut.kecil .chip-tukar {
+  position: absolute; right: 8px; bottom: 8px; z-index: 2; display: flex; align-items: center; gap: 6px; pointer-events: none;
+  background: var(--bilah); color: #fff; border-radius: 999px; padding: 4px 14px 5px 10px; font-size: 20px; font-weight: 900; line-height: 1.15;
+}
+.jendela-sudut.kecil .chip-tukar svg { width: 24px; height: 24px; flex: none; }
+.kurangi-gerak .jendela-sudut { transition: none !important; }
+
 /* Hormati pengaturan gerak dikurangi */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

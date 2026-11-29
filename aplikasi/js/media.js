@@ -177,7 +177,7 @@ function buatVideo(wadah, o) {
   // o: {kode, fig, gambar, judul, siluet, catatan, loop, guruLangsung}
   var kotak = el('div', 'kotak-video');
   var kode = o.kode;
-  var video = null, sudut = 'samping', lambat = false;
+  var video = null, sudut = o.sudut === 'depan' ? 'depan' : 'samping', lambat = false;
   var namaFile = function () { return sudut === 'depan' ? kode + '-depan' : kode; };
   function penanda() {
     kotak.innerHTML = '';
@@ -244,4 +244,138 @@ function buatVideo(wadah, o) {
     sorot: function (nyala) { var s = kotak.querySelector('.sorot'); if (s) s.classList.toggle('tampak', nyala); },
     hentikan: function () { clearTimeout(tJudul); if (video) { try { video.pause(); } catch (e) { /* */ } } }
   };
+}
+
+/* ---------- Tiru di tempat dua sudut (P1-S10, P1-S14, P2-S14) ----------
+   Desain bagian 13 "Tiru di tempat dua sudut" (disetujui pemilik).
+   - mode 'dua'  : tampak DEPAN besar (ditiru) + tampak SAMPING kecil (gambar-dalam-gambar)
+                   di pojok kanan atas; awal: samping besar, lalu .otomatis() menukar ke depan besar.
+   - mode 'depan': hanya tampak depan (bila gagal dimuat → tampak samping).
+   - Video samping (video/<kode>.mp4) = master; video depan (video/<kode>-depan.mp4)
+     mengikuti currentTime (koreksi bila selisih > 0,08 dtk), laju, jeda/putar, dan loop.
+   - Jendela kecil disentuh/diklik (atau Enter saat fokus, atau tombol T lewat Mode Kelas) = tukar.
+   - Bila video depan gagal dimuat → satu video saja (samping), tanpa error. */
+function buatVideoDuaSudut(wadah, o) {
+  // o: {kode, mode:'dua'|'depan', alt}
+  var kode = o.kode, mode = o.mode === 'depan' ? 'depan' : 'dua';
+  var akar = el('div', 'tiru-dua');
+  var jendela = {}, besar = mode === 'depan' ? 'depan' : 'samping';
+  var lambat = false, berhenti = false, sudahTukar = false, raf = 0;
+  var NAMA = { depan: 'Depan', samping: 'Samping' };
+
+  function main(v) { try { var pr = v.play(); if (pr && pr.catch) pr.catch(function () { /* diblokir/dihentikan: abaikan */ }); } catch (e) { /* */ } }
+  function buatJendela(sudut) {
+    var j = el('div', 'jendela-sudut');
+    j.dataset.sudut = sudut;
+    var v = document.createElement('video');
+    v.muted = true; v.playsInline = true; v.loop = true; v.preload = 'auto';
+    v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true');
+    v.playbackRate = lambat ? 0.5 : 1;
+    if (sudut === 'depan' && KONFIG.cerminDepan) v.classList.add('cermin');
+    v.onerror = function () { gagal(sudut); };
+    v.src = KONFIG.folderVideo + (sudut === 'depan' ? kode + '-depan' : kode) + '.mp4';
+    j.appendChild(v);
+    var lab = el('div', 'label-sudut'); lab.innerHTML = IKON.mata + '<span>' + NAMA[sudut] + '</span>';
+    j.appendChild(lab);
+    var tk = el('div', 'chip-tukar'); tk.innerHTML = IKON.tukar + '<span>Tukar</span>'; tk.setAttribute('aria-hidden', 'true');
+    j.appendChild(tk);
+    j.addEventListener('click', function () { if (j.classList.contains('kecil')) api.tukar(); });
+    j.addEventListener('keydown', function (e) {
+      if ((e.key === 'Enter' || e.key === ' ') && j.classList.contains('kecil')) { e.preventDefault(); e.stopPropagation(); api.tukar(); }
+    });
+    akar.appendChild(j);
+    jendela[sudut] = { el: j, video: v };
+    main(v);
+    return jendela[sudut];
+  }
+  function aturPeran() {
+    var dua = !!(jendela.depan && jendela.samping);
+    akar.classList.toggle('satu', !dua);
+    akar.dataset.besar = besar;
+    akar.dataset.jumlah = dua ? '2' : '1';
+    Object.keys(jendela).forEach(function (s) {
+      var J = jendela[s], kecil = dua && s !== besar;
+      J.el.classList.toggle('besar', !kecil); J.el.classList.toggle('kecil', kecil);
+      if (kecil) {
+        J.el.setAttribute('role', 'button'); J.el.tabIndex = 0;
+        J.el.setAttribute('aria-label', 'Tukar: tampilkan tampak ' + s + ' besar (tombol T)');
+        J.el.title = 'Tukar (T)';
+      } else {
+        J.el.setAttribute('role', 'img'); J.el.removeAttribute('tabindex'); J.el.removeAttribute('title');
+        J.el.setAttribute('aria-label', (o.alt || 'Video tiru di tempat') + ' — tampak ' + s + (dua ? ' (besar)' : ''));
+      }
+    });
+  }
+  function gagal(sudut) {
+    if (berhenti || !jendela[sudut]) return;
+    var J = jendela[sudut];
+    J.video.onerror = null; J.video.removeAttribute('src'); try { J.video.load(); } catch (e) { /* */ }
+    J.el.remove(); delete jendela[sudut];
+    if (sudut === 'depan' && !jendela.samping) buatJendela('samping');   // "Depan saja" gagal → samping
+    var sisa = Object.keys(jendela);
+    if (!sisa.length) { // kedua file gagal → kotak penanda biasa
+      var cad = buatVideo(akar, { kode: kode, fig: o.fig, catatan: o.catatan, alt: o.alt });
+      cad.el.classList.add('jendela-sudut', 'besar');
+      return;
+    }
+    besar = sisa[0];
+    aturPeran();
+  }
+  /* sinkron: video depan mengikuti video samping (master) */
+  function sinkron() {
+    raf = 0;
+    if (berhenti) return;
+    var m = jendela.samping && jendela.samping.video, s = jendela.depan && jendela.depan.video;
+    if (m && s) {
+      if (s.playbackRate !== m.playbackRate) s.playbackRate = m.playbackRate;
+      if (m.paused && !s.paused) s.pause();
+      else if (!m.paused && s.paused) main(s);
+      if (!s.seeking && m.readyState >= 1 && s.readyState >= 1) {
+        var t = m.currentTime, d = s.duration;
+        if (d && isFinite(d) && t >= d) t = t % d;
+        if (Math.abs(s.currentTime - t) > 0.08) { try { s.currentTime = t; } catch (e) { /* */ } }
+      }
+    }
+    raf = (window.requestAnimationFrame || function (f) { return setTimeout(f, 50); })(sinkron);
+  }
+  function semua(fn) { Object.keys(jendela).forEach(function (s) { fn(jendela[s].video); }); }
+
+  if (mode === 'dua') { buatJendela('samping'); buatJendela('depan'); }
+  else buatJendela('depan');
+  aturPeran();
+  wadah.appendChild(akar);
+  sinkron();
+
+  var api = {
+    el: akar,
+    besar: function () { return besar; },
+    jumlah: function () { return Object.keys(jendela).length; },
+    video: function (s) { return jendela[s] ? jendela[s].video : null; },
+    tukar: function (otomatis) {
+      if (!(jendela.depan && jendela.samping)) return besar;
+      var fokusDiSini = akar.contains(document.activeElement);
+      besar = besar === 'samping' ? 'depan' : 'samping';
+      if (!otomatis) { sudahTukar = true; Sfx.putar('klik'); }
+      aturPeran();
+      if (fokusDiSini) { var k = akar.querySelector('.jendela-sudut.kecil'); if (k) k.focus({ preventScroll: true }); }
+      return besar;
+    },
+    /* alur awal otomatis: samping besar → depan besar (sekali, kecuali guru sudah menukar sendiri) */
+    otomatis: function () {
+      if (sudahTukar) return;
+      sudahTukar = true;
+      if (besar === 'samping') api.tukar(true);
+    },
+    ulang: function () { semua(function (v) { try { v.currentTime = 0; } catch (e) { /* */ } main(v); }); },
+    lambat: function (nyala) { lambat = !!nyala; semua(function (v) { v.playbackRate = lambat ? 0.5 : 1; }); },
+    jeda: function () { semua(function (v) { try { v.pause(); } catch (e) { /* */ } }); },
+    putar: function () { semua(main); },
+    hentikan: function () {
+      berhenti = true;
+      if (raf) { (window.cancelAnimationFrame || clearTimeout)(raf); raf = 0; }
+      semua(function (v) { try { v.pause(); } catch (e) { /* */ } });
+    }
+  };
+  akar._kendali = api;   // untuk uji otomatis
+  return api;
 }
