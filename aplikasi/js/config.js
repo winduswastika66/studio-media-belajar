@@ -33,7 +33,7 @@ var KONFIG = {
   folderAudio: 'audio/',          // audio/<ID-baris>.mp3, mis. audio/P1-S02-L01.mp3
   folderVideo: 'video/',          // video/<kode>.mp4, mis. video/V-01.mp4 · sudut depan: video/<kode>-depan.mp4
   // Tiru di tempat dua sudut: true = video depan dibalik kiri-kanan oleh aplikasi (efek cermin).
-  // Biarkan false bila file -depan sudah dicerminkan saat produksi (MENUNGGU KEPUTUSAN, lihat README).
+  // false = sesuai keputusan desainer (cermin alami, file -depan tidak dibalik); menunggu konfirmasi pemilik (README 4b).
   cerminDepan: false,
   kunciPenyimpanan: 'pjok-gerak-ceria'  // awalan data di perangkat (jangan diubah setelah dipakai)
 };
