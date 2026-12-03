@@ -718,6 +718,7 @@ Rujukan di bawah diketahui ada; detail yang ditandai perlu dicek oleh agent `pen
 | 8 | Nama aplikasi | Tetap nama sementara **"PJOK Gerak Ceria"**; bisa diganti kapan saja (nama disimpan di satu tempat konfigurasi aplikasi). |
 | — | Aplikasi prototipe (28-11-2026) | Kartu Susun Langkah: **tidak perlu** versi khusus tanpa angka (aplikasi sudah menyembunyikan angka). Ganti nama tim di Menu Guru: **dibiarkan seperti sekarang** (suara Movira tetap menyebut nama tim bawaan); ditinjau lagi setelah uji coba. |
 | — | Tiru di tempat dua sudut (29-11-2026) | Layar tiru di tempat (P1-S10, P1-S14, P2-S14): **tampak DEPAN besar (±70%, dicerminkan, untuk ditiru) + tampak SAMPING kecil di pojok kanan atas**; awal otomatis samping besar ±5 dtk lalu bertukar ke depan besar; **jendela kecil bisa disentuh untuk menukar (⇄ Tukar)**, keduanya tetap sinkron; label Depan/Samping; pilihan Menu Guru: Depan + samping / Depan saja / Samping saja. Diuji saat uji coba perorangan/kelompok kecil. |
+| — | Detail aplikasi (29-11-2026) | Disetujui: (a) video depan **tidak dibalik** (cermin alami, guru menghadap anak; pita di kaki kiri guru tampil di sisi kanan layar); (b) layar tiru di tempat **tanpa** tombol Ulang/Lambat (cukup timer); (c) kalimat dialog Beranda "Pelajaran akan berhenti. Poin tim tetap tersimpan." Pemilik akan mencoba aplikasi layar demi layar lalu mengajukan revisi. |
 | 3, 7, 10 | Nama level, definisi melompat/meloncat, nama tim, nama aplikasi, Mode Super Cepat | Belum diputuskan — memakai usulan sementara, bisa diubah kapan saja |
 
 ---

@@ -18,3 +18,4 @@
 | 8 | **Cek nama "Movira"/"Movir"** di PDKI (pdki-indonesia.dgip.go.id) dan pencatatan hak cipta di DJKI / Sentra HKI kampus. | Tugas pemilik | Sebelum publikasi/komersialisasi |
 | 9 | **Teks resmi CP PJOK** (Keputusan BSKAP 046/H/KR/2025) atau ATP sekolah untuk mengganti tanda [perlu verifikasi]. | Tugas pemilik | Sebelum menulis bab tesis |
 | 10 | **Rekaman video guru** (52 klip) menggantikan video animasi sementara. | Tugas pemilik | Saat video animasi sementara selesai dipasang |
+| 11 | **Revisi dari pemilik** setelah mencoba aplikasi layar demi layar (v0.1.4). Catat setiap masukan di sini sebelum dikerjakan. | Pemilik sedang mencoba (29-11-2026) | Setiap kali pemilik kembali ke sesi |
